@@ -1,0 +1,9 @@
+CREATE CONSTRAINT place_iso3 IF NOT EXISTS
+FOR (p:Place) REQUIRE p.iso3 IS UNIQUE;
+
+CREATE CONSTRAINT crisis_id IF NOT EXISTS
+FOR (e:CrisisEvent) REQUIRE e.id IS UNIQUE;
+
+CREATE INDEX crisis_type IF NOT EXISTS
+FOR (e:CrisisEvent) ON (e.type);
+

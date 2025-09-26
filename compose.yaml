@@ -1,0 +1,48 @@
+services:
+  neo4j:
+    image: neo4j:5.15.0
+    container_name: kg-neo4j
+    restart: unless-stopped
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    environment:
+      NEO4J_AUTH: "neo4j/cuya2025!"
+      NEO4J_PLUGINS: '["apoc","apoc-extended"]'
+      NEO4J_server_directories_import: "/import"
+      NEO4J_dbms_security_procedures_unrestricted: "apoc.*"
+      NEO4J_apoc_import_file_enabled: "true"
+      # ✅ correct v5 listen key (double underscores)
+      NEO4J_server_default__listen__address: "0.0.0.0"
+    volumes:
+      - neo4j_data:/data
+      - ./neo4j/import:/import
+    networks:
+      - kg_network
+    healthcheck:
+      test: ["CMD-SHELL", "cypher-shell -u neo4j -p 'cuya2025!' 'RETURN 1'"]
+      interval: 10s
+      timeout: 10s
+      retries: 30
+      start_period: 120s
+
+  neodash:
+    image: neo4jlabs/neodash:latest
+    platform: linux/amd64
+    container_name: neodash
+    ports:
+      - "5005:5005"
+    environment:
+      - NEODASH_SERVER_PORT=5005
+    depends_on:
+      - neo4j
+    networks:
+      - kg_network
+
+volumes:
+  neo4j_data:
+
+networks:
+  kg_network:
+    driver: bridge
+    name: kg-crisis-wellbeing-network

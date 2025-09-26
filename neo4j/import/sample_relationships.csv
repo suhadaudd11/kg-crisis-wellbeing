@@ -1,0 +1,5 @@
+from,to,type
+1,4,"RELATES_TO"
+2,5,"PROVIDES"
+3,1,"INCLUDES"
+4,5,"REQUIRES"

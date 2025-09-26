@@ -1,0 +1,897 @@
+id,name,status,glide,type,eventDate,created,changed,url,source
+52416,Lao PDR: Floods - Jul 2025,ongoing,FL-2025-000126-LAO,Flood,2025-07-30,2025-08-14,2025-08-14,https://reliefweb.int/disaster/fl-2025-000126-lao,ReliefWeb
+52415,Congo: Cholera Outbreak - Jul 2025,ongoing,EP-2025-000130-COG,Epidemic,2025-07-26,2025-08-12,2025-08-12,https://reliefweb.int/disaster/ep-2025-000130-cog,ReliefWeb
+52414,Nepal: Drought - Jul 2025,ongoing,DR-2025-000125-NPL,Drought,2025-07-23,2025-08-07,2025-08-12,https://reliefweb.int/disaster/dr-2025-000125-npl,ReliefWeb
+52406,Guatemala: Earthquake - Jul 2025,ongoing,EQ-2025-000111-GTM,Earthquake,2025-07-08,2025-07-29,2025-07-30,https://reliefweb.int/disaster/eq-2025-000111-gtm,ReliefWeb
+52400,Honduras: Floods - Jun 2025,ongoing,FL-2025-000112-HND,Flood,2025-06-17,2025-07-11,2025-07-11,https://reliefweb.int/disaster/fl-2025-000112-hnd,ReliefWeb
+52399,Venezuela: Floods and Landslides - Jun 2025,ongoing,FL-2025-000110-VEN,Flood,2025-06-07,2025-07-10,2025-07-10,https://reliefweb.int/disaster/fl-2025-000110-ven,ReliefWeb
+52397,Syria: Wild Fires - Jul 2025,ongoing,WF-2025-000109-SYR,Wild Fire,2025-07-02,2025-07-09,2025-07-25,https://reliefweb.int/disaster/wf-2025-000109-syr,ReliefWeb
+52396,Kyrgyzstan: Measles and Rubella Outbreak - Mar 2025,ongoing,EP-2025-000105-KGZ,Epidemic,2025-03-17,2025-07-04,2025-07-04,https://reliefweb.int/disaster/ep-2025-000105-kgz,ReliefWeb
+52395,Pakistan: Flash Floods - Jun 2025,ongoing,FL-2025-000100-PAK,Flash Flood,2025-06-26,2025-07-02,2025-08-06,https://reliefweb.int/disaster/fl-2025-000100-pak,ReliefWeb
+52392,Panama: River Pollution - Jun 2025,ongoing,AC-2025-000098-PAN,Technological Disaster,2025-06-10,2025-06-26,2025-06-26,https://reliefweb.int/disaster/ac-2025-000098-pan,ReliefWeb
+52391,Guinea-Bissau: Severe Local Storm - Jun 2025,ongoing,ST-2025-000097-GNB,Severe Local Storm,2025-06-10,2025-06-24,2025-06-24,https://reliefweb.int/disaster/st-2025-000097-gnb,ReliefWeb
+52388,Côte d'Ivoire: Cholera Outbreak - Jun 2025,ongoing,EP-2025-000087-CIV,Epidemic,2025-06-05,2025-06-18,2025-06-18,https://reliefweb.int/disaster/ep-2025-000087-civ,ReliefWeb
+52376,Bangladesh: Floods and Landslides - May 2025,ongoing,FL-2025-000076-BGD,Flood,2025-05-29,2025-06-03,2025-08-13,https://reliefweb.int/disaster/fl-2025-000076-bgd,ReliefWeb
+52375,Papua New Guinea: Polio Outbreak - May 2025,ongoing,EP-2025-000107-PNG,Epidemic,2025-05-16,2025-06-02,2025-07-07,https://reliefweb.int/disaster/ep-2025-000107-png,ReliefWeb
+52374,Nigeria: Floods - May 2025,ongoing,FL-2025-000078-NGA,Flood,2025-05-29,2025-05-30,2025-06-03,https://reliefweb.int/disaster/fl-2025-000078-nga,ReliefWeb
+52373,Algeria: Floods - May 2025,ongoing,FL-2025-000068-DZA,Flood,2025-05-14,2025-05-30,2025-05-30,https://reliefweb.int/disaster/fl-2025-000068-dza,ReliefWeb
+52372,Zimbabwe: Malaria Outbreak - May 2025,ongoing,EP-2025-000075-ZWE,Epidemic,2025-05-03,2025-05-29,2025-05-29,https://reliefweb.int/disaster/ep-2025-000075-zwe,ReliefWeb
+52371,Kenya: Floods - May 2025,alert,FL-2025-000073-KEN,Flood,2025-05-14,2025-05-29,2025-05-29,https://reliefweb.int/disaster/fl-2025-000073-ken,ReliefWeb
+52363,Ecuador: Yellow Fever Outbreak - May 2025,ongoing,EP-2025-000062-ECU,Epidemic,2025-05-15,2025-05-15,2025-05-15,https://reliefweb.int/disaster/ep-2025-000062-ecu,ReliefWeb
+52354,Tajikistan: Earthquake - Apr 2025,past,EQ-2025-000049-TJK,Earthquake,2025-04-13,2025-04-28,2025-07-16,https://reliefweb.int/disaster/eq-2025-000049-tjk,ReliefWeb
+52349,Somalia: Floods - Apr 2025,alert,FF-2025-000055-SOM,Flash Flood,2025-04-15,2025-04-24,2025-06-17,https://reliefweb.int/disaster/ff-2025-000055-som,ReliefWeb
+52344,Tanzania: Floods - Mar 2025,ongoing,FL-2025-000047-TZA,Flood,2025-03-21,2025-04-11,2025-04-11,https://reliefweb.int/disaster/fl-2025-000047-tza,ReliefWeb
+52342,Kenya: Cholera Outbreak - Apr 2025,alert,EP-2025-000074-KEN,Epidemic,2025-04-08,2025-04-09,2025-05-29,https://reliefweb.int/disaster/ep-2025-000074-ken,ReliefWeb
+52340,DR Congo: Floods - Apr 2025,ongoing,FL-2025-000045-COD,Flood,2025-04-04,2025-04-09,2025-06-20,https://reliefweb.int/disaster/fl-2025-000045-cod,ReliefWeb
+52326,Afghanistan: Measles Outbreak - Jan 2025,ongoing,EP-2025-000052-AFG,Epidemic,2025-01-01,2025-03-31,2025-08-13,https://reliefweb.int/disaster/ep-2025-000052-afg,ReliefWeb
+52325,Papua New Guinea: Drought - Nov 2024,ongoing,DR-2024-000234-PNG,Drought,2024-11-01,2025-03-31,2025-07-01,https://reliefweb.int/disaster/dr-2024-000234-png,ReliefWeb
+52324,Myanmar: Earthquake - Mar 2025,ongoing,EQ-2025-000043-MMR,Earthquake,2025-03-28,2025-03-28,2025-08-15,https://reliefweb.int/disaster/eq-2025-000043-mmr,ReliefWeb
+52322,Iraq: Floods - Mar 2025,ongoing,FL-2025-000032-IRQ,Flood,2025-03-07,2025-03-26,2025-03-26,https://reliefweb.int/disaster/fl-2025-000032-irq,ReliefWeb
+52321,Zimbabwe: Cholera Outbreak - Dec 2024,ongoing,EP-2024-000233-ZWE,Epidemic,2024-12-06,2025-03-24,2025-04-29,https://reliefweb.int/disaster/ep-2024-000233-zwe,ReliefWeb
+52319,Bolivia: Heavy Rains and Floods - Mar 2025,ongoing,FL-2025-000038-BOL,Flood,2025-03-17,2025-03-21,2025-05-09,https://reliefweb.int/disaster/fl-2025-000038-bol,ReliefWeb
+52318,Ecuador: Oil Spill - Mar 2025,ongoing,AC-2025-000037-ECU,Technological Disaster,2025-03-13,2025-03-21,2025-03-31,https://reliefweb.int/disaster/ac-2025-000037-ecu,ReliefWeb
+52316,Argentina: Floods - Mar 2025,ongoing,FL-2025-000036-ARG,Flood,2025-03-06,2025-03-19,2025-04-14,https://reliefweb.int/disaster/fl-2025-000036-arg,ReliefWeb
+52306,Tropical Cyclone Jude - Mar 2025,ongoing,TC-2025-000027-MOZ,Tropical Cyclone,2025-03-07,2025-03-10,2025-04-29,https://reliefweb.int/disaster/tc-2025-000027-moz,ReliefWeb
+52305,Botswana: Floods - Feb 2025,ongoing,FL-2025-000029-BWA,Flood,2025-02-16,2025-03-10,2025-03-12,https://reliefweb.int/disaster/fl-2025-000029-bwa,ReliefWeb
+52304,Tropical Cyclone Honde - Feb 2025,ongoing,TC-2025-000025-MDG,Tropical Cyclone,2025-02-27,2025-03-04,2025-03-28,https://reliefweb.int/disaster/tc-2025-000025-mdg,ReliefWeb
+52302,Georgia: Heavy Snowfall and Cold Wave - Feb 2025,ongoing,CW-2025-000024-GEO,Severe Local Storm,2025-02-20,2025-02-28,2025-03-17,https://reliefweb.int/disaster/cw-2025-000024-geo,ReliefWeb
+52301,Ecuador: Floods and Landslides - Jan 2025,ongoing,FL-2025-000026-ECU,Flood,2025-01-01,2025-02-27,2025-03-25,https://reliefweb.int/disaster/fl-2025-000026-ecu,ReliefWeb
+52300,Peru: Floods and Landslides - Jan 2025,ongoing,FL-2025-000022-PER,Flood,2025-01-19,2025-02-27,2025-03-19,https://reliefweb.int/disaster/fl-2025-000022,ReliefWeb
+52299,Pacific: Dengue Outbreak - Feb 2025,ongoing,EP-2025-000053-TON,Epidemic,2025-02-03,2025-02-27,2025-08-15,https://reliefweb.int/disaster/ep-2025-000053-ton,ReliefWeb
+52281,Uganda: Ebola Outbreak - Jan 2025,past,EP-2025-000017-UGA,Epidemic,2025-01-30,2025-01-31,2025-04-26,https://reliefweb.int/disaster/ep-2025-000017-uga,ReliefWeb
+52271,Tanzania: Marburg Virus Disease Outbreak - Jan 2025,past,EP-2025-000015-TZA,Epidemic,2025-01-09,2025-01-21,2025-03-13,https://reliefweb.int/disaster/ep-2025-000015-tza,ReliefWeb
+52270,Ghana: Cholera Outbreak - Oct 2024,ongoing,EP-2024-000231-GHA,Epidemic,2024-10-04,2025-01-19,2025-03-03,https://reliefweb.int/disaster/ep-2024-000231-gha,ReliefWeb
+52267,Gabon: Floods - Nov 2024,past,FL-2024-000230-GAB,Flood,2024-11-25,2025-01-15,2025-02-28,https://reliefweb.int/disaster/fl-2024-000230-gab,ReliefWeb
+52263,Tropical Cyclone Dikeledi - Jan 2025,ongoing,TC-2025-000009-MDG,Tropical Cyclone,2025-01-11,2025-01-12,2025-03-21,https://reliefweb.int/disaster/tc-2025-000009-mdg,ReliefWeb
+52262,Angola: Cholera Outbreak - Jan 2025,ongoing,EP-2025-000013-AGO,Epidemic,2025-01-07,2025-01-10,2025-04-29,https://reliefweb.int/disaster/ep-2025-000013-ago,ReliefWeb
+52259,Ethiopia: Earthquakes - Jan 2025,ongoing,EQ-2025-000001-ETH,Earthquake,2025-01-04,2025-01-08,2025-03-18,https://reliefweb.int/disaster/eq-2025-000001-eth,ReliefWeb
+52246,Vanuatu: Earthquake - Dec 2024,ongoing,EQ-2024-000227-VUT,Earthquake,2024-12-17,2024-12-17,2025-02-28,https://reliefweb.int/disaster/eq-2024-000227-vut,ReliefWeb
+52243,Tropical Cyclone Chido - Dec 2024,ongoing,TC-2024-000224-MOZ,Tropical Cyclone,2024-12-10,2024-12-13,2025-03-21,https://reliefweb.int/disaster/tc-2024-000224-moz,ReliefWeb
+52241,Libya: Floods - Dec 2024,past,FL-2024-000223-LBY,Flood,2024-12-05,2024-12-11,2025-02-03,https://reliefweb.int/disaster/fl-2024-000223-lby,ReliefWeb
+52237,Tropical Cyclone Fengal - Nov 2024,past,TC-2024-000219-LKA,Tropical Cyclone,2024-12-01,2024-12-09,2025-02-24,https://reliefweb.int/disaster/tc-2024-000219-lka,ReliefWeb
+52236,Malaysia: Floods - Nov 2024,past,FL-2024-000218-MYS,Flood,2024-11-28,2024-12-09,2025-07-03,https://reliefweb.int/disaster/fl-2024-000218-mys,ReliefWeb
+52219,Syria: Wild Fires - Oct 2024,past,FR-2024-000210-SYR,Wild Fire,2024-10-29,2024-11-25,2025-02-03,https://reliefweb.int/disaster/fr-2024-000210-syr,ReliefWeb
+52218,Dominican Republic: Floods - Nov 2024,past,FL-2024-000216-DOM,Flood,2024-11-14,2024-11-25,2025-02-03,https://reliefweb.int/disaster/fl-2024-000216-dom,ReliefWeb
+52217,Cuba: Earthquakes - Nov 2024,past,EQ-2024-000207-CUB,Earthquake,2024-11-10,2024-11-22,2025-03-25,https://reliefweb.int/disaster/eq-2024-000207-cub,ReliefWeb
+52215,Colombia: Floods - Nov 2024,ongoing,FL-2024-000214-COL,Flood,2024-11-07,2024-11-21,2025-07-08,https://reliefweb.int/disaster/fl-2024-000214-col,ReliefWeb
+52209,Costa Rica: Floods - Nov 2024,past,FL-2024-000215-CRI,Flood,2024-11-07,2024-11-18,2025-02-03,https://reliefweb.int/disaster/fl-2024-000215-cri,ReliefWeb
+52208,Typhoon Man-Yi - Nov 2024,past,TC-2024-000213-PHL,Tropical Cyclone,2024-11-14,2024-11-18,2025-06-02,https://reliefweb.int/disaster/tc-2024-000213-phl,ReliefWeb
+52207,Haiti: Floods - Nov 2024,past,FL-2024-000212-HTI,Flood,2024-11-10,2024-11-16,2025-02-27,https://reliefweb.int/disaster/fl-2024-000212-hti,ReliefWeb
+52206,Tropical Storm Sara - Nov 2024,past,TC-2024-000211-HND,Tropical Cyclone,2024-11-13,2024-11-15,2025-02-03,https://reliefweb.int/disaster/tc-2024-000211-hnd,ReliefWeb
+52205,Panama: Floods - Nov 2024,past,FL-2024-000209-PAN,Flood,2024-11-02,2024-11-15,2025-02-03,https://reliefweb.int/disaster/fl-2024-000209-pan,ReliefWeb
+52198,Burundi: Mpox Outbreak - Aug 2024,past,EP-2024-000206-BDI,Epidemic,2024-08-08,2024-11-08,2025-02-03,https://reliefweb.int/disaster/ep-2024-000206-bdi,ReliefWeb
+52196,Algeria: Malaria and Diphtheria Outbreaks - Oct 2024,past,EP-2024-000205-DZA,Epidemic,2024-10-03,2024-11-07,2025-02-03,https://reliefweb.int/disaster/ep-2024-000205-dza,ReliefWeb
+52195,Hurricane Rafael - Nov 2024,past,TC-2024-000203-CUB,Tropical Cyclone,2024-11-05,2024-11-05,2025-02-03,https://reliefweb.int/disaster/tc-2024-000203-cub,ReliefWeb
+52190,Typhoon Kong-Rey - Oct 2024,past,TC-2024-000200-CHN,Tropical Cyclone,2024-10-25,2024-10-31,2025-06-02,https://reliefweb.int/disaster/tc-2024-000200-chn,ReliefWeb
+52188,Senegal: Floods - Oct 2024,past,FL-2024-000198-SEN,Flood,2024-10-22,2024-10-29,2025-02-03,https://reliefweb.int/disaster/fl-2024-000198-sen,ReliefWeb
+52187,South Sudan: Cholera Outbreak - Oct 2024,ongoing,EP-2024-000201-SSD,Epidemic,2024-10-28,2024-10-28,2025-03-27,https://reliefweb.int/disaster/ep-2024-000201-ssd,ReliefWeb
+52184,Tropical Storm Trami - Oct 2024,past,TC-2024-000193-PHL,Tropical Cyclone,2024-10-21,2024-10-24,2025-06-02,https://reliefweb.int/disaster/tc-2024-000193-phl,ReliefWeb
+52181,Hurricane Oscar - Oct 2024,past,TC-2024-000192-CUB,Tropical Cyclone,2024-10-19,2024-10-22,2025-02-03,https://reliefweb.int/disaster/tc-2024-000192-cub,ReliefWeb
+52178,Sri Lanka: Floods - Oct 2024,past,FL-2024-000189-LKA,Flood,2024-10-12,2024-10-16,2024-12-31,https://reliefweb.int/disaster/fl-2024-000189-lka,ReliefWeb
+52171,Sierra Leone: Floods - Sep 2024,past,FL-2024-000182-SLE,Flood,2024-09-23,2024-10-08,2025-02-03,https://reliefweb.int/disaster/fl-2024-000182-sle,ReliefWeb
+52169,Cabo Verde: Dengue Outbreak - Jun 2024,past,EP-2024-000181-CPV,Epidemic,2024-06-01,2024-10-08,2024-11-21,https://reliefweb.int/disaster/ep-2024-000181-cpv,ReliefWeb
+52163,Nepal: Floods and Landslides - Sep 2024,past,FL-2024-000177-NPL,Flood,2024-09-26,2024-09-30,2025-02-03,https://reliefweb.int/disaster/fl-2024-000177-npl,ReliefWeb
+52161,Central Europe: Floods - Sep 2024,past,FL-2024-000169-AUT,Flood,2024-09-13,2024-09-27,2025-02-03,https://reliefweb.int/disaster/fl-2024-000169-aut,ReliefWeb
+52160,Kenya: Polio Outbreak - Sep 2024,past,EP-2024-000175-KEN,Epidemic,2024-09-08,2024-09-27,2025-02-03,https://reliefweb.int/disaster/ep-2024-000175-ken,ReliefWeb
+52154,Algeria: Floods - Sep 2024,past,FL-2024-000168-DZA,Flood,2024-09-05,2024-09-24,2025-02-03,https://reliefweb.int/disaster/fl-2024-000168-dza,ReliefWeb
+52147,Typhoon Yagi - Sep 2024,ongoing,TC-2024-000161-PHL,Tropical Cyclone,2024-09-01,2024-09-10,2025-08-08,https://reliefweb.int/disaster/tc-2024-000161-phl,ReliefWeb
+52146,Central African Republic: Floods - Aug 2024,past,FL-2024-000165-CAF,Flood,2024-08-01,2024-09-09,2025-02-03,https://reliefweb.int/disaster/fl-2024-000165-caf,ReliefWeb
+52143,Yemen: Cholera Outbreak - Mar 2024,ongoing,EP-2024-000164-YEM,Epidemic,2024-03-15,2024-09-05,2025-03-03,https://reliefweb.int/disaster/ep-2024-000164-yem,ReliefWeb
+52142,Cameroon: Floods - Aug 2024,ongoing,FL-2024-000162-CMR,Flood,2024-08-29,2024-09-04,2025-03-03,https://reliefweb.int/disaster/fl-2024-000162-cmr,ReliefWeb
+52130,Thailand: Floods and Landslides - Aug 2024,past,FL-2024-000167-THA,Flood,2024-08-01,2024-08-28,2024-11-15,https://reliefweb.int/disaster/fl-2024-000167-tha,ReliefWeb
+52128,Lao PDR: Floods - Jul 2024,past,FF-2024-000156-LAO,Flood,2024-07-23,2024-08-26,2024-10-23,https://reliefweb.int/disaster/ff-2024-000156-lao,ReliefWeb
+52127,Nigeria: Floods - Aug 2024,past,FL-2024-000159-NGA,Flood,2024-08-20,2024-08-26,2025-06-03,https://reliefweb.int/disaster/fl-2024-000159-nga,ReliefWeb
+52120,Panama: Dengue Outbreak - Aug 2024,past,EP-2024-000152-PAN,Epidemic,2024-08-09,2024-08-21,2024-11-21,https://reliefweb.int/disaster/ep-2024-000152-pan,ReliefWeb
+52115,Guinea: Floods - Jul 2024,past,FL-2024-000148-GIN,Flood,2024-07-29,2024-08-19,2025-02-21,https://reliefweb.int/disaster/fl-2024-000148-gin,ReliefWeb
+52111,Mali: Floods - Jul 2024,ongoing,FL-2024-000144-MLI,Flood,2024-07-22,2024-08-13,2025-03-03,https://reliefweb.int/disaster/fl-2024-000144-mli,ReliefWeb
+52108,Chad: Floods - Aug 2024,ongoing,FL-2024-000139-TCD,Flood,2024-08-01,2024-08-09,2024-10-03,https://reliefweb.int/disaster/fl-2024-000139-tcd,ReliefWeb
+52100,South Sudan: Floods - Jul 2024,past,FL-2024-000145-SSD,Flood,2024-07-26,2024-08-02,2025-05-12,https://reliefweb.int/disaster/fl-2024-000145-ssd,ReliefWeb
+52095,Bolivia: Wild Fires - Jul 2024,past,WF-2024-000134-BOL,Wild Fire,2024-07-24,2024-07-31,2025-02-21,https://reliefweb.int/disaster/wf-2024-000134-bol,ReliefWeb
+52092,Sudan: Floods - Jul 2024,past,FL-2024-000128-SDN,Flood,2024-07-25,2024-07-29,2025-07-16,https://reliefweb.int/disaster/fl-2024-000128-sdn,ReliefWeb
+52091,Typhoon Gaemi - Jul 2024,past,TC-2024-000127-CHN,Tropical Cyclone,2024-07-24,2024-07-24,2024-11-15,https://reliefweb.int/disaster/tc-2024-000127-chn,ReliefWeb
+52089,Ethiopia: Landslides - Jul 2024,past,LS-2024-000125-ETH,Land Slide,2024-07-21,2024-07-24,2025-03-25,https://reliefweb.int/disaster/ls-2024-000125-eth,ReliefWeb
+52086,Burkina Faso: Floods - May 2024,past,FL-2024-000123-BFA,Flood,2024-05-29,2024-07-22,2025-02-27,https://reliefweb.int/disaster/fl-2024-000123-bfa,ReliefWeb
+52082,Niger: Floods - Jun 2024,ongoing,FL-2024-000120-NER,Flood,2024-06-11,2024-07-18,2024-09-20,https://reliefweb.int/disaster/fl-2024-000120-ner,ReliefWeb
+52080,Myanmar: Acute Watery Diarrhoea (AWD) Outbreak - May 2024,past,EP-2024-000119-MMR,Epidemic,2024-05-27,2024-07-17,2025-07-30,https://reliefweb.int/disaster/ep-2024-000119-mmr,ReliefWeb
+52076,Colombia: Floods - Apr 2024,past,FL-2024-000117-COL,Flood,2024-04-21,2024-07-16,2024-11-21,https://reliefweb.int/disaster/fl-2024-000117-col,ReliefWeb
+52075,Liberia: Floods - Jun 2024,past,FL-2024-000116-LBR,Flood,2024-06-12,2024-07-16,2025-02-27,https://reliefweb.int/disaster/fl-2024-000116-lbr,ReliefWeb
+52072,India: Floods and Landslides - Jul 2024,past,FL-2024-000109-IND,Flood,2024-07-02,2024-07-11,2024-11-15,https://reliefweb.int/disaster/fl-2024-000109-ind,ReliefWeb
+52069,Myanmar: Floods - Jul 2024,past,FL-2024-000104-MMR,Flood,2024-07-01,2024-07-09,2025-02-03,https://reliefweb.int/disaster/fl-2024-000104-mmr,ReliefWeb
+52067,Pakistan: Floods and Landslides - Jun 2024,past,FL-2024-000118-PAK,Flood,2024-06-10,2024-07-05,2024-11-15,https://reliefweb.int/disaster/fl-2024-000118-pak,ReliefWeb
+52063,Hurricane Beryl - Jun 2024,past,TC-2024-000105-VCT,Tropical Cyclone,2024-06-30,2024-07-01,2025-03-25,https://reliefweb.int/disaster/tc-2024-000105-vct,ReliefWeb
+52051,Nepal: Floods and Landslides - Jun 2024,past,FL-2024-000103-NPL,Flood,2024-06-12,2024-06-26,2024-09-03,https://reliefweb.int/disaster/fl-2024-000103-npl,ReliefWeb
+52048,Guatemala: Dengue Outbreak - May 2024,past,EP-2024-000099-GTM,Epidemic,2024-05-13,2024-06-20,2024-11-21,https://reliefweb.int/disaster/ep-2024-000099-gtm,ReliefWeb
+52047,Bangladesh: Floods and Landslides - Jun 2024,past,FL-2024-000088-BGD,Flood,2024-06-18,2024-06-20,2025-06-25,https://reliefweb.int/disaster/fl-2024-000088-bgd,ReliefWeb
+52045,El Salvador: Floods and Landslides - Jun 2024,past,FL-2024-000098-SLV,Flood,2024-06-15,2024-06-19,2024-11-21,https://reliefweb.int/disaster/fl-2024-000098-slv,ReliefWeb
+52040,Angola: Drought - May 2024,ongoing,DR-2024-000095-AGO,Drought,2024-05-22,2024-06-18,2024-09-04,https://reliefweb.int/disaster/dr-2024-000095-ago,ReliefWeb
+52038,Honduras: Dengue Outbreak - May 2024,past,EP-2024-000093-HND,Epidemic,2024-05-31,2024-06-14,2024-08-22,https://reliefweb.int/disaster/ep-2024-000093-hnd,ReliefWeb
+52036,Armenia: Floods - May 2024,past,FF-2024-000087-ARM,Flood,2024-05-26,2024-06-13,2024-07-30,https://reliefweb.int/disaster/ff-2024-000087-arm,ReliefWeb
+52034,Botswana: Drought - May 2024,past,DR-2024-000091-BWA,Drought,2024-05-24,2024-06-12,2024-08-22,https://reliefweb.int/disaster/dr-2024-000091-bwa,ReliefWeb
+52032,Sri Lanka: Floods and Landslides - May 2024,past,FL-2024-000077-LKA,Flood,2024-05-10,2024-06-12,2024-08-22,https://reliefweb.int/disaster/fl-2024-000077-lka,ReliefWeb
+52030,Belize: Wild Fires - May 2024,past,WF-2024-000090-BLZ,Wild Fire,2024-05-16,2024-06-11,2024-07-30,https://reliefweb.int/disaster/wf-2024-000090-blz,ReliefWeb
+52019,Namibia: Drought - May 2024,ongoing,DR-2024-000094-NAM,Drought,2024-05-22,2024-05-29,2024-09-06,https://reliefweb.int/disaster/dr-2024-000094-nam,ReliefWeb
+52015,Mozambique: Drought - May 2024,ongoing,DR-2024-000073-MOZ,Drought,2024-05-23,2024-05-27,2024-08-22,https://reliefweb.int/disaster/dr-2024-000073-moz,ReliefWeb
+52013,Tropical Cyclone Remal - May 2024,past,TC-2024-000083-BGD,Tropical Cyclone,2024-05-26,2024-05-26,2025-02-27,https://reliefweb.int/disaster/tc-2024-000083-bgd,ReliefWeb
+52011,Grenada: Drought - May 2024,past,DR-2024-000079-GRD,Drought,2024-05-10,2024-05-25,2024-07-30,https://reliefweb.int/disaster/dr-2024-000079-grd,ReliefWeb
+52009,Angola: Polio Outbreak - May 2024,past,EP-2024-000078-AGO,Epidemic,2024-05-03,2024-05-24,2024-09-12,https://reliefweb.int/disaster/ep-2024-000078-ago,ReliefWeb
+52008,Papua New Guinea: Landslide - May 2024,past,LS-2024-000080-PNG,Land Slide,2024-05-23,2024-05-24,2024-08-22,https://reliefweb.int/disaster/ls-2024-000080-png,ReliefWeb
+52004,Ethiopia: Floods - May 2024,past,FL-2024-000074-ETH,Flood,2024-05-08,2024-05-17,2025-02-27,https://reliefweb.int/disaster/fl-2024-000074-eth,ReliefWeb
+52003,Lesotho: Drought - Apr 2024,ongoing,DR-2024-000071-LSO,Drought,2024-04-29,2024-05-17,2024-07-12,https://reliefweb.int/disaster/dr-2024-000071-lso,ReliefWeb
+52002,Uganda: Floods - May 2024,past,FL-2024-000075-UGA,Flood,2024-05-01,2024-05-15,2025-02-27,https://reliefweb.int/disaster/fl-2024-000075-uga,ReliefWeb
+52000,Malawi: Drought - Mar 2024,ongoing,DR-2024-000069-MWI,Drought,2024-03-25,2024-05-14,2025-03-03,https://reliefweb.int/disaster/dr-2024-000069-mwi,ReliefWeb
+51995,Zimbabwe: Drought - Apr 2024,ongoing,DR-2024-000066-ZWE,Drought,2024-04-03,2024-05-09,2024-11-01,https://reliefweb.int/disaster/dr-2024-000066-zwe,ReliefWeb
+51992,Yemen: Floods - Apr 2024,past,FL-2024-000059-YEM,Flood,2024-04-16,2024-05-07,2025-02-27,https://reliefweb.int/disaster/fl-2024-000059-yem,ReliefWeb
+51991,Rwanda: Floods - Apr 2024,past,FL-2024-000064-RWA,Flood,2024-04-20,2024-05-06,2024-08-22,https://reliefweb.int/disaster/fl-2024-000064-rwa,ReliefWeb
+51990,Bangladesh: Heat Wave - Apr 2024,past,HT-2024-000056-BGD,Heat Wave,2024-04-21,2024-05-06,2024-07-02,https://reliefweb.int/disaster/ht-2024-000056-bgd,ReliefWeb
+51982,Tanzania: Floods - Apr 2024,past,FL-2024-000058-TZA,Flood,2024-04-07,2024-04-26,2024-11-21,https://reliefweb.int/disaster/fl-2024-000058-tza,ReliefWeb
+51981,Kyrgyzstan: Floods and Landslides - Apr 2024,past,FL-2024-000053-KGZ,Flood,2024-04-20,2024-04-26,2024-09-17,https://reliefweb.int/disaster/fl-2024-000053-kgz,ReliefWeb
+51980,Somalia: Floods - Apr 2024,past,FL-2024-000055-SOM,Flood,2024-04-19,2024-04-25,2025-03-04,https://reliefweb.int/disaster/fl-2024-000055-som,ReliefWeb
+51977,Bosnia and Herzegovina: Measles Outbreak - Apr 2024,past,EP-2024-000050-BIH,Epidemic,2024-04-09,2024-04-23,2024-06-10,https://reliefweb.int/disaster/ep-2024-000050-bih,ReliefWeb
+51963,Kenya: Floods - Apr 2024,past,FL-2024-000045-KEN,Flood,2024-04-09,2024-04-15,2024-09-04,https://reliefweb.int/disaster/fl-2024-000045-ken,ReliefWeb
+51957,Kazakhstan: Floods - Mar 2024,past,FL-2024-000039-KAZ,Flood,2024-03-29,2024-04-10,2024-07-15,https://reliefweb.int/disaster/fl-2024-000039-kaz,ReliefWeb
+51953,Cuba: Floods - Mar 2024,past,FL-2024-000043-CUB,Flood,2024-03-23,2024-04-06,2024-06-10,https://reliefweb.int/disaster/fl-2024-000043-cub,ReliefWeb
+51951,Uruguay: Floods - Mar 2024,past,FL-2024-000048-URY,Flood,2024-03-26,2024-04-04,2024-06-10,https://reliefweb.int/disaster/fl-2024-000048-ury,ReliefWeb
+51950,Iraq: Floods - Mar 2024,past,FL-2024-000035-IRQ,Flood,2024-03-19,2024-04-03,2024-06-18,https://reliefweb.int/disaster/fl-2024-000035-irq,ReliefWeb
+51948,Mali: Dengue Outbreak - Sep 2023,past,EP-2023-000268-MLI,Epidemic,2023-09-09,2024-04-03,2024-08-22,https://reliefweb.int/disaster/ep-2023-000268-mli,ReliefWeb
+51941,Afghanistan: Floods - Mar 2024,past,FL-2024-000038-AFG,Flood,2024-03-20,2024-03-30,2025-02-03,https://reliefweb.int/disaster/fl-2024-000038-afg,ReliefWeb
+51939,Tropical Cyclone Gamane - Mar 2024,past,TC-2024-000042-MDG,Tropical Cyclone,2024-03-27,2024-03-28,2024-08-20,https://reliefweb.int/disaster/tc-2024-000042-mdg,ReliefWeb
+51937,Burkina Faso: Measles Outbreak - Jan 2024,past,EP-2024-000037-BFA,Epidemic,2024-01-26,2024-03-28,2024-11-21,https://reliefweb.int/disaster/ep-2024-000037-bfa,ReliefWeb
+51936,Algeria: Floods - Feb 2024,past,FL-2024-000024-DZA,Flood,2024-02-29,2024-03-27,2024-04-22,https://reliefweb.int/disaster/fl-2024-000024-dza,ReliefWeb
+51932,Iran: Floods - Feb 2024,past,FL-2024-000019-IRN,Flood,2024-02-26,2024-03-25,2024-06-10,https://reliefweb.int/disaster/fl-2024-000019-irn,ReliefWeb
+51930,Afghanistan: Cold Wave - Mar 2024,past,CW-2024-000025-AFG,Cold Wave,2024-03-21,2024-03-21,2024-06-18,https://reliefweb.int/disaster/cw-2024-000025-afg,ReliefWeb
+51926,Argentina: Floods - Mar 2024,past,FL-2024-000027-ARG,Flood,2024-03-03,2024-03-19,2024-04-25,https://reliefweb.int/disaster/fl-2024-000027-arg,ReliefWeb
+51925,Tropical Storm Filipo: Mar 2024,past,TC-2024-000032-MOZ,Tropical Cyclone,2024-03-12,2024-03-15,2024-08-20,https://reliefweb.int/disaster/tc-2024-000032-moz,ReliefWeb
+51924,Malawi: Floods - Feb 2024,past,FL-2024-000031-MWI,Flood,2024-02-27,2024-03-15,2024-06-18,https://reliefweb.int/disaster/fl-2024-000031-mwi,ReliefWeb
+51918,Peru: Dengue Outbreak - Feb 2024,past,EP-2024-000023-PER,Epidemic,2024-02-28,2024-03-08,2024-04-25,https://reliefweb.int/disaster/ep-2024-000023,ReliefWeb
+51917,Peru: Floods - Feb 2024,past,FL-2024-000022-PER,Flood,2024-02-26,2024-03-08,2024-04-25,https://reliefweb.int/disaster/fl-2024-000022,ReliefWeb
+51913,Pakistan: Floods - Feb 2024,past,FL-2024-000020-PAK,Flood,2024-02-27,2024-03-07,2024-06-04,https://reliefweb.int/disaster/fl-2024-000020-pak,ReliefWeb
+51912,Bolivia: Floods and Landslides - Feb 2024,past,FL-2024-000021-BOL,Flood,2024-02-19,2024-03-06,2024-04-25,https://reliefweb.int/disaster/fl-2024-000021-bol,ReliefWeb
+51911,Zambia: Drought - 2024-2025,ongoing,DR-2024-000018-ZMB,Drought,2024-01-15,2024-03-06,2025-02-04,https://reliefweb.int/disaster/dr-2024-000018-zmb,ReliefWeb
+51903,Ecuador: Floods - Feb 2024,past,FL-2024-000015-ECU,Flood,2024-01-30,2024-02-22,2024-07-30,https://reliefweb.int/disaster/fl-2024-000015-ecu,ReliefWeb
+51902,Zimbabwe: Polio Outbreak - Oct 2023,past,EP-2023-000265-ZWE,Epidemic,2023-10-31,2024-02-22,2024-09-12,https://reliefweb.int/disaster/ep-2023-000265-zwe,ReliefWeb
+51899,Comoros: Cholera Outbreak - Feb 2024,past,EP-2024-000014-COM,Epidemic,2024-02-02,2024-02-21,2024-09-10,https://reliefweb.int/disaster/ep-2024-000014-com,ReliefWeb
+51894,Colombia: Drought and Wild Fires - Jan 2024,past,DR-2024-000013-COL,Drought,2024-01-27,2024-02-13,2024-07-30,https://reliefweb.int/disaster/dr-2024-000013-col,ReliefWeb
+51880,Chile: Wild Fires - Jan 2024,past,WF-2024-000010-CHL,Wild Fire,2024-01-26,2024-02-05,2024-04-25,https://reliefweb.int/disaster/wf-2024-000010-chl,ReliefWeb
+51879,Lebanon: Cold Wave - Jan 2024,past,CW-2024-000007-LBN,Cold Wave,2024-01-26,2024-02-05,2024-04-18,https://reliefweb.int/disaster/cw-2024-000007-lbn,ReliefWeb
+51876,Marshall Islands: Storm Surge - Jan 2024,past,SS-2024-000006-MHL,Storm Surge,2024-01-22,2024-02-01,2024-02-29,https://reliefweb.int/disaster/ss-2024-000006-mhl,ReliefWeb
+51873,South Sudan: Hepatitis E Outbreak - Sep 2023,ongoing,EP-2023-000263-SSD,Epidemic,2023-09-26,2024-01-30,2024-09-08,https://reliefweb.int/disaster/ep-2023-000263-ssd,ReliefWeb
+51872,South Africa: Floods - Jan 2024,past,FL-2024-000008-ZAF,Flood,2024-01-07,2024-01-29,2024-04-18,https://reliefweb.int/disaster/fl-2024-000008-zaf,ReliefWeb
+51871,Mongolia: Dzud - Dec 2023,past,CW-2023-000262-MNG,Cold Wave,2023-12-30,2024-01-25,2025-02-03,https://reliefweb.int/disaster/cw-2023-000262-mng,ReliefWeb
+51869,Philippines: Floods and Landslides - Jan 2024,past,LS-2024-000003-PHL,Land Slide,2024-01-18,2024-01-23,2024-08-21,https://reliefweb.int/disaster/ls-2024-000003-phl,ReliefWeb
+51867,Lesotho: Severe Local Storm - Dec 2023,past,ST-2023-000261-LSO,Severe Local Storm,2023-12-22,2024-01-22,2024-03-01,https://reliefweb.int/disaster/st-2023-000261-lso,ReliefWeb
+51862,Congo: Floods - Dec 2023,past,FL-2023-000259-COG,Flood,2023-12-29,2024-01-16,2024-04-22,https://reliefweb.int/disaster/fl-2023-000259-cog,ReliefWeb
+51859,Brazil: Floods - Jan 2024,past,FL-2024-000036-BRA,Flood,2024-01-13,2024-01-15,2024-09-12,https://reliefweb.int/disaster/fl-2024-000036-bra,ReliefWeb
+51858,Zambia: Cholera Outbreak - Oct 2023,past,EP-2024-000002-ZMB,Epidemic,2023-10-15,2024-01-15,2024-11-21,https://reliefweb.int/disaster/ep-2024-000002-zmb,ReliefWeb
+51857,DR Congo: Floods - Jan 2024,past,FL-2024-000009-COD,Flood,2024-01-03,2024-01-12,2025-01-08,https://reliefweb.int/disaster/fl-2024-000009-cod,ReliefWeb
+51849,Argentina: Severe Local Storm - Dec 2023,past,ST-2023-000256-ARG,Severe Local Storm,2023-12-18,2023-12-31,2024-02-16,https://reliefweb.int/disaster/st-2023-000256-arg,ReliefWeb
+51846,Eswatini: Drought - Jun 2023,past,DR-2023-000254-SWZ,Drought,2023-06-01,2023-12-27,2024-04-25,https://reliefweb.int/disaster/dr-2023-000254-swz,ReliefWeb
+51841,Angola: Floods - Nov 2023,past,FL-2023-000249-AGO,Flood,2023-11-30,2023-12-15,2024-04-18,https://reliefweb.int/disaster/fl-2023-000249-ago,ReliefWeb
+51840,Uganda: Anthrax Outbreak - Nov 2023,past,EP-2023-000251-UGA,Epidemic,2023-11-29,2023-12-15,2024-04-18,https://reliefweb.int/disaster/ep-2023-000251-uga,ReliefWeb
+51830,Jordan: Cold Wave - Nov 2023,past,CW-2023-000242-JOR,Cold Wave,2023-11-19,2023-12-06,2024-02-16,https://reliefweb.int/disaster/cw-2023-000242-jor,ReliefWeb
+51829,Philippines: Earthquake - Dec 2023,past,EQ-2023-000245-PHL,Earthquake,2023-12-02,2023-12-03,2023-12-27,https://reliefweb.int/disaster/eq-2023-000245-phl,ReliefWeb
+51819,Dominican Republic: Floods and Landslides - Nov 2023,past,FL-2023-000236-DOM,Flood,2023-11-17,2023-11-21,2024-01-11,https://reliefweb.int/disaster/fl-2023-000236-dom,ReliefWeb
+51816,Colombia: Floods - Oct 2023,past,FL-2023-000232-COL,Flood,2023-10-30,2023-11-20,2024-04-25,https://reliefweb.int/disaster/fl-2023-000232-col,ReliefWeb
+51815,Burundi: Floods and Landslides - Oct 2023,past,FL-2023-000231-BDI,Flood,2023-10-26,2023-11-20,2025-03-04,https://reliefweb.int/disaster/fl-2023-000231-bdi,ReliefWeb
+51813,Malaysia: Dengue Outbreak - Nov 2023,past,EP-2023-000221-MYS,Epidemic,2023-11-16,2023-11-17,2024-02-02,https://reliefweb.int/disaster/ep-2023-000221-mys,ReliefWeb
+51811,Tanzania: Floods - Nov 2023,past,FL-2023-000241-TZA,Flood,2023-11-11,2023-11-16,2024-04-25,https://reliefweb.int/disaster/fl-2023-000241-tza,ReliefWeb
+51810,Tropical Cyclone Mal - Nov 2023,past,TC-2023-000219-FJI,Tropical Cyclone,2023-11-15,2023-11-15,2023-11-30,https://reliefweb.int/disaster/tc-2023-000219-fji,ReliefWeb
+51809,Tanzania: Cholera Outbreak - Jul 2023,ongoing,EP-2023-000224-TZA,Epidemic,2023-07-01,2023-11-15,2025-03-27,https://reliefweb.int/disaster/ep-2023-000224-tza,ReliefWeb
+51808,Timor-Leste: Drought - 2023-2024,past,DR-2023-000266-TLS,Drought,2023-10-31,2023-11-15,2024-10-23,https://reliefweb.int/disaster/dr-2023-000266-tls,ReliefWeb
+51807,Tonga: Drought - Sep 2023,past,DR-2023-000238-TON,Drought,2023-09-29,2023-11-14,2024-02-02,https://reliefweb.int/disaster/dr-2023-000238-ton,ReliefWeb
+51805,Niger: Diphtheria Outbreak - Oct 2023,ongoing,EP-2023-000223-NER,Epidemic,2023-10-20,2023-11-11,2025-03-27,https://reliefweb.int/disaster/ep-2023-000223-ner,ReliefWeb
+51804,Paraguay: Floods - Oct 2023,past,FL-2023-000217-PRY,Flood,2023-10-30,2023-11-11,2024-02-16,https://reliefweb.int/disaster/fl-2023-000217-pry,ReliefWeb
+51802,Ghana: Floods - Oct 2023,past,FL-2023-000215-GHA,Flood,2023-10-13,2023-11-08,2023-12-27,https://reliefweb.int/disaster/fl-2023-000215-gha,ReliefWeb
+51801,Ethiopia: Floods - Nov 2023,past,FL-2023-000229-ETH,Flood,2023-11-02,2023-11-07,2024-05-16,https://reliefweb.int/disaster/fl-2023-000229-eth,ReliefWeb
+51799,Kenya: Floods - Oct 2023,past,FL-2023-000216-KEN,Flood,2023-10-15,2023-11-06,2024-04-12,https://reliefweb.int/disaster/fl-2023-000216-ken,ReliefWeb
+51797,Nepal: Earthquake - Nov 2023,past,EQ-2023-000214-NPL,Earthquake,2023-11-03,2023-11-04,2024-10-08,https://reliefweb.int/disaster/eq-2023-000214-npl,ReliefWeb
+51780,Tropical Cyclone Tej - Oct 2023,past,TC-2023-000212-YEM,Tropical Cyclone,2023-10-22,2023-10-27,2024-05-23,https://reliefweb.int/disaster/tc-2023-000212-yem,ReliefWeb
+51779,Tropical Cyclone Lola - Oct 2023,past,TC-2023-000207-VUT,Tropical Cyclone,2023-10-21,2023-10-27,2024-08-20,https://reliefweb.int/disaster/tc-2023-000207-vut,ReliefWeb
+51778,Hurricane Otis - Oct 2023,past,TC-2023-000209-MEX,Tropical Cyclone,2023-10-22,2023-10-27,2024-05-17,https://reliefweb.int/disaster/tc-2023-000209-mex,ReliefWeb
+51771,Costa Rica: Dengue Outbreak - Oct 2023,past,EP-2023-000205-CRI,Epidemic,2023-10-11,2023-10-21,2023-11-27,https://reliefweb.int/disaster/ep-2023-000205-cri,ReliefWeb
+51769,Sri Lanka: Floods and Landslides - Oct 2023,past,FL-2023-000196-LKA,Flood,2023-10-06,2023-10-20,2024-06-12,https://reliefweb.int/disaster/fl-2023-000196-lka,ReliefWeb
+51766,Guinea: Diphtheria Outbreak - Sep 2023,past,EP-2023-000202-GIN,Epidemic,2023-09-05,2023-10-18,2025-03-04,https://reliefweb.int/disaster/ep-2023-000202-gin,ReliefWeb
+51765,South Africa: Floods - Sep 2023,past,FL-2023-000200-ZAF,Flood,2023-09-23,2023-10-17,2023-11-27,https://reliefweb.int/disaster/fl-2023-000200-zaf,ReliefWeb
+51763,Chad: Floods - Aug 2023,past,FL-2023-000198-TCD,Flood,2023-08-01,2023-10-16,2024-01-26,https://reliefweb.int/disaster/fl-2023-000198-tcd,ReliefWeb
+51761,Nepal: Earthquake - Oct 2023,past,EQ-2023-000182-NPL,Earthquake,2023-10-03,2023-10-13,2024-03-11,https://reliefweb.int/disaster/eq-2023-000182-npl,ReliefWeb
+51759,Sudan: Floods - Sep 2023,past,FL-2023-000199-SDN,Flood,2023-09-15,2023-10-13,2024-05-29,https://reliefweb.int/disaster/fl-2023-000199-sdn,ReliefWeb
+51757,Somalia: Floods - Oct 2023,past,FL-2023-000190-SOM,Flood,2023-10-04,2023-10-11,2024-04-26,https://reliefweb.int/disaster/fl-2023-000190-som,ReliefWeb
+51756,Myanmar: Floods and Landslides - Sep 2023,past,FL-2023-000189-MMR,Flood,2023-09-08,2023-10-11,2024-02-02,https://reliefweb.int/disaster/fl-2023-000189-mmr,ReliefWeb
+51754,Afghanistan: Earthquakes - Oct 2023,past,EQ-2023-000184-AFG,Earthquake,2023-10-07,2023-10-07,2024-09-12,https://reliefweb.int/disaster/eq-2023-000184-afg,ReliefWeb
+51753,Cameroon: Floods - Jul 2023,past,FL-2023-000135-CMR,Flood,2023-07-18,2023-10-06,2023-12-14,https://reliefweb.int/disaster/fl-2023-000135-cmr,ReliefWeb
+51751,Bolivia: Drought - Sep 2023,past,DR-2023-000191-BOL,Drought,2023-09-29,2023-10-03,2024-08-20,https://reliefweb.int/disaster/dr-2023-000191-bol,ReliefWeb
+51744,Sudan: Cholera Outbreak - Sep 2023,ongoing,EP-2023-000181-SDN,Epidemic,2023-09-26,2023-09-29,2024-11-22,https://reliefweb.int/disaster/ep-2023-000181-sdn,ReliefWeb
+51741,Pacific: Drought - 2023-2024,past,DR-2023-000130-FSM,Drought,2023-09-22,2023-09-26,2024-08-22,https://reliefweb.int/disaster/dr-2023-000130-fsm,ReliefWeb
+51734,Guatemala: Dengue Outbreak - Aug 2023,past,EP-2023-000173-GTM,Epidemic,2023-08-31,2023-09-15,2023-11-16,https://reliefweb.int/disaster/ep-2023-000173-gtm,ReliefWeb
+51733,Liberia: Floods - Sep 2023,past,FL-2023-000167-LBR,Flood,2023-09-01,2023-09-15,2023-11-06,https://reliefweb.int/disaster/fl-2023-000167-lbr,ReliefWeb
+51730,Brazil: Floods - Sep 2023,past,FL-2023-000169-BRA,Flood,2023-09-04,2023-09-12,2023-10-03,https://reliefweb.int/disaster/fl-2023-000169-bra,ReliefWeb
+51727,Tropical Storm Daniel - Sep 2023,past,FL-2023-000168-LBY,Flood,2023-09-10,2023-09-12,2024-11-18,https://reliefweb.int/disaster/fl-2023-000168-lby,ReliefWeb
+51725,Morocco: Earthquake - Sep 2023,past,EQ-2023-000166-MAR,Earthquake,2023-09-08,2023-09-09,2024-08-20,https://reliefweb.int/disaster/eq-2023-000166-mar,ReliefWeb
+51723,Nigeria: Floods - Aug 2023,past,FL-2023-000193-NGA,Flood,2023-08-28,2023-09-07,2023-12-14,https://reliefweb.int/disaster/fl-2023-000193-nga,ReliefWeb
+51716,Kyrgyzstan: Measles and Rubella Outbreak - Aug 2023,past,EP-2023-000162-KGZ,Epidemic,2023-08-14,2023-09-04,2023-11-16,https://reliefweb.int/disaster/ep-2023-000162-kgz,ReliefWeb
+51714,Guinea: Floods - Aug 2023,past,FL-2023-000158-GIN,Flood,2023-08-06,2023-09-01,2023-10-03,https://reliefweb.int/disaster/fl-2023-000158-gin,ReliefWeb
+51713,Mauritania: Floods - Jul 2023,past,FL-2023-000146-MRT,Flood,2023-07-31,2023-08-31,2023-10-03,https://reliefweb.int/disaster/fl-2023-000146-mrt,ReliefWeb
+51710,Kyrgyzstan: Floods and Mudslides - Aug 2023,past,FL-2023-000155-KGZ,Flood,2023-08-07,2023-08-29,2023-09-27,https://reliefweb.int/disaster/fl-2023-000155-kgz,ReliefWeb
+51703,Indonesia: Drought - 2023-2024,past,DR-2023-000154-IDN,Drought,2023-07-03,2023-08-24,2024-06-25,https://reliefweb.int/disaster/dr-2023-000154-idn,ReliefWeb
+51691,Slovenia: Floods - Aug 2023,past,FL-2023-000144-SVN,Flood,2023-08-03,2023-08-18,2023-09-29,https://reliefweb.int/disaster/fl-2023-000144-svn,ReliefWeb
+51686,Indonesia: Floods and Landslides - Aug 2023,past,FL-2023-000176-IDN,Flood,2023-08-01,2023-08-16,2023-11-16,https://reliefweb.int/disaster/fl-2023-000176-idn,ReliefWeb
+51683,Syria: Wild Fires - Jul 2023,past,WF-2023-000129-SYR,Wild Fire,2023-07-25,2023-08-14,2023-11-06,https://reliefweb.int/disaster/wf-2023-000129-syr,ReliefWeb
+51682,Bangladesh: Floods and Landslides - Aug 2023,past,FL-2023-000157-BGD,Flood,2023-08-07,2023-08-11,2023-12-20,https://reliefweb.int/disaster/fl-2023-000157-bgd,ReliefWeb
+51681,Viet Nam: Floods and Landslides - Aug 2023,past,FF-2023-000136-VNM,Flood,2023-08-02,2023-08-10,2024-01-03,https://reliefweb.int/disaster/ff-2023-000136-vnm,ReliefWeb
+51680,Lao PDR: Floods and Landslides - Aug 2023,past,FL-2023-000139-LAO,Flood,2023-08-04,2023-08-10,2023-12-20,https://reliefweb.int/disaster/fl-2023-000139-lao,ReliefWeb
+51679,Sri Lanka: Drought - Aug 2023,past,DR-2023-000151-LKA,Drought,2023-08-03,2023-08-09,2023-10-17,https://reliefweb.int/disaster/dr-2023-000151-lka,ReliefWeb
+51676,Honduras: Dengue Outbreak - Jul 2023,past,EP-2023-000165-HND,Epidemic,2023-07-17,2023-08-08,2023-11-27,https://reliefweb.int/disaster/ep-2023-000165-hnd,ReliefWeb
+51675,Afghanistan: Floods - Jul 2023,past,FF-2023-000133-AFG,Flood,2023-07-22,2023-08-07,2023-11-30,https://reliefweb.int/disaster/ff-2023-000133-afg,ReliefWeb
+51674,Algeria: Wild Fires - Jul 2023,past,WF-2023-000124-DZA,Wild Fire,2023-07-24,2023-08-07,2023-09-29,https://reliefweb.int/disaster/wf-2023-000124-dza,ReliefWeb
+51671,Republic of Congo: Cholera Outbreak - Jul 2023,past,EP-2023-000127-COG,Epidemic,2023-07-17,2023-08-02,2023-11-06,https://reliefweb.int/disaster/ep-2023-000127-cog,ReliefWeb
+51670,Guatemala: Floods - Jul 2023,past,FL-2023-000131-GTM,Flood,2023-07-27,2023-08-01,2024-01-11,https://reliefweb.int/disaster/fl-2023-000131-gtm,ReliefWeb
+51662,Typhoon Doksuri - Jul 2023,past,TC-2023-000121-CHN,Tropical Cyclone,2023-07-21,2023-07-26,2023-11-06,https://reliefweb.int/disaster/tc-2023-000121-chn,ReliefWeb
+51658,Bangladesh: Dengue Outbreak - Jul 2023,past,EP-2023-000117-BGD,Epidemic,2023-07-18,2023-07-25,2023-12-20,https://reliefweb.int/disaster/ep-2023-000117-bgd,ReliefWeb
+51656,Niger: Floods - Jul 2023,past,FL-2023-000160-NER,Flood,2023-07-10,2023-07-20,2024-05-29,https://reliefweb.int/disaster/fl-2023-000160-ner,ReliefWeb
+51647,Mongolia: Floods - Jul 2023,past,FL-2023-000111-MNG,Flood,2023-07-03,2023-07-09,2023-08-31,https://reliefweb.int/disaster/fl-2023-000111-mng,ReliefWeb
+51646,Chile: Floods - Jun 2023,past,FL-2023-000110-CHL,Flood,2023-06-21,2023-07-07,2023-10-03,https://reliefweb.int/disaster/fl-2023-000110-chl,ReliefWeb
+51645,Peru: Dengue Outbreak - Jun 2023,past,EP-2023-000109-PER,Epidemic,2023-06-01,2023-07-06,2023-11-06,https://reliefweb.int/disaster/ep-2023-000109,ReliefWeb
+51644,Serbia: Floods - Jun 2023,past,FL-2023-000108-SRB,Flood,2023-06-16,2023-07-04,2023-09-29,https://reliefweb.int/disaster/fl-2023-000108-srb,ReliefWeb
+51642,Armenia: Hailstorms - Jun 2023,past,ST-2023-000106-ARM,Severe Local Storm,2023-06-15,2023-07-03,2023-09-29,https://reliefweb.int/disaster/st-2023-000106-arm,ReliefWeb
+51641,Georgia: Flash Floods - Jun 2023,past,FF-2023-000107-GEO,Flash Flood,2023-06-15,2023-07-03,2023-09-27,https://reliefweb.int/disaster/ff-2023-000107-geo,ReliefWeb
+51639,Pakistan: Floods - Jun 2023,past,FL-2023-000119-PAK,Flood,2023-06-01,2023-06-30,2023-12-20,https://reliefweb.int/disaster/fl-2023-000119-pak,ReliefWeb
+51637,India: Floods and Landslides - Jun 2023,past,FL-2023-000104-IND,Flash Flood,2023-06-17,2023-06-28,2023-12-20,https://reliefweb.int/disaster/fl-2023-000104-ind,ReliefWeb
+51628,Dominican Republic: Floods - Jun 2023,past,FL-2023-000103-DOM,Flood,2023-06-02,2023-06-20,2023-10-24,https://reliefweb.int/disaster/fl-2023-000103-dom,ReliefWeb
+51627,Zimbabwe: Cholera Outbreak - Feb 2023,past,EP-2023-000105-ZWE,Epidemic,2023-02-12,2023-06-19,2024-08-09,https://reliefweb.int/disaster/ep-2023-000105-zwe,ReliefWeb
+51625,Nepal: Dengue Outbreak - Jun 2023,past,EP-2023-000092-NPL,Epidemic,2023-06-04,2023-06-14,2023-12-20,https://reliefweb.int/disaster/ep-2023-000092-npl,ReliefWeb
+51619,Philippines: Mayon Volcano - Jun 2023,past,VO-2023-000099-PHL,Volcano,2023-06-08,2023-06-12,2023-10-09,https://reliefweb.int/disaster/vo-2023-000099-phl,ReliefWeb
+51618,Ecuador: Floods - Jun 2023,past,FL-2023-000094-ECU,Flood,2023-06-03,2023-06-09,2023-09-29,https://reliefweb.int/disaster/fl-2023-000094-ecu,ReliefWeb
+51614,Argentina: Floods - Jun 2023,past,FL-2023-000089-ARG,Flood,2023-05-23,2023-06-08,2023-09-29,https://reliefweb.int/disaster/fl-2023-000089-arg,ReliefWeb
+51606,Italy: Floods - May 2023,past,FL-2023-000088-ITA,Flood,2023-05-21,2023-06-05,2023-07-26,https://reliefweb.int/disaster/fl-2023-000088-ita,ReliefWeb
+51605,Haiti: Floods and Landslides - Jun 2023,past,FL-2023-000085-HTI,Flood,2023-06-03,2023-06-05,2023-10-03,https://reliefweb.int/disaster/fl-2023-000085-hti,ReliefWeb
+51604,Gabon: Severe Local Storm - May 2023,past,ST-2023-000087-GAB,Severe Local Storm,2023-05-15,2023-06-05,2023-09-05,https://reliefweb.int/disaster/st-2023-000087-gab,ReliefWeb
+51601,Bosnia and Herzegovina: Floods - May 2023,past,FL-2023-000079-BIH,Flood,2023-05-14,2023-06-01,2023-09-05,https://reliefweb.int/disaster/fl-2023-000079-bih,ReliefWeb
+51598,Mongolia: Cold Wave - May 2023,past,CW-2023-000078-MNG,Cold Wave,2023-05-19,2023-05-31,2023-07-31,https://reliefweb.int/disaster/cw-2023-000078-mng,ReliefWeb
+51592,Sri Lanka: Dengue Outbreak - May 2023,past,EP-2023-000084-LKA,Epidemic,2023-05-14,2023-05-29,2023-11-02,https://reliefweb.int/disaster/ep-2023-000084-lka,ReliefWeb
+51590,DR Congo: Floods and Landslides - May 2023,past,FL-2023-000067-COD,Flood,2023-05-02,2023-05-24,2023-11-15,https://reliefweb.int/disaster/fl-2023-000067-cod,ReliefWeb
+51578,Tropical Cyclone Mocha - May 2023,past,TC-2023-000069-MMR,Tropical Cyclone,2023-05-11,2023-05-11,2024-02-02,https://reliefweb.int/disaster/tc-2023-000069-mmr,ReliefWeb
+51569,Rwanda: Floods and Landslides - May 2023,past,FL-2023-000064-RWA,Flood,2023-05-02,2023-05-04,2023-09-29,https://reliefweb.int/disaster/fl-2023-000064-rwa,ReliefWeb
+51568,Yemen: Floods - Apr 2023,past,FL-2023-000068-YEM,Flood,2023-04-11,2023-05-04,2023-09-05,https://reliefweb.int/disaster/fl-2023-000068-yem,ReliefWeb
+51549,Tanzania: Floods - Apr 2023,past,FL-2023-000056-TZA,Flood,2023-04-01,2023-04-17,2023-09-29,https://reliefweb.int/disaster/fl-2023-000056-tza,ReliefWeb
+51547,Tajikistan: Earthquake - Mar 2023,past,EQ-2023-000043-TJK,Earthquake,2023-03-23,2023-04-13,2023-05-19,https://reliefweb.int/disaster/eq-2023-000043-tjk,ReliefWeb
+51543,Kenya: Floods - Mar 2023,past,FF-2023-000051-KEN,Flood,2023-03-30,2023-04-06,2023-09-05,https://reliefweb.int/disaster/ff-2023-000051-ken,ReliefWeb
+51542,Ethiopia: Floods - Mar 2023,past,FL-2023-000052-ETH,Flood,2023-03-01,2023-04-06,2023-10-03,https://reliefweb.int/disaster/fl-2023-000052-eth,ReliefWeb
+51541,Cameroon: Floods - Mar 2023,past,FL-2023-000063-CMR,Flood,2023-03-18,2023-04-05,2023-09-05,https://reliefweb.int/disaster/fl-2023-000063-cmr,ReliefWeb
+51539,Sao Tome and Principe: Dengue Fever Outbreak - May 2022,past,EP-2022-000388-STP,Epidemic,2022-05-13,2023-03-31,2023-05-12,https://reliefweb.int/disaster/ep-2022-000388-stp,ReliefWeb
+51538,South Sudan: Measles - Dec 2022,ongoing,EP-2023-000048-SSD,Epidemic,2022-12-10,2023-03-31,2023-12-14,https://reliefweb.int/disaster/ep-2023-000048-ssd,ReliefWeb
+51537,Tanzania: Marburg Virus Disease Outbreak - Mar 2023,past,EP-2023-000047-TZA,Epidemic,2023-03-16,2023-03-30,2023-06-02,https://reliefweb.int/disaster/ep-2023-000047-tza,ReliefWeb
+51536,Ecuador: Floods and Landslides - Feb 2023,past,FL-2023-000053-ECU,Flood,2023-02-18,2023-03-29,2023-05-12,https://reliefweb.int/disaster/fl-2023-000053-ecu,ReliefWeb
+51530,Somalia: Floods - Mar 2023,past,FF-2023-000044-SOM,Flood,2023-03-12,2023-03-24,2023-09-29,https://reliefweb.int/disaster/ff-2023-000044-som,ReliefWeb
+51529,Türkiye: Floods - Mar 2023,past,FL-2023-000040-TUR,Flood,2023-03-15,2023-03-21,2023-09-29,https://reliefweb.int/disaster/fl-2023-000040-tur,ReliefWeb
+51528,Paraguay: Floods - Feb 2023,past,FL-2023-000041-PRY,Flood,2023-02-17,2023-03-21,2023-05-12,https://reliefweb.int/disaster/fl-2023-000041-pry,ReliefWeb
+51526,Ecuador/Peru: Earthquake - Mar 2023,past,EQ-2023-000038-ECU,Earthquake,2023-03-18,2023-03-20,2023-05-12,https://reliefweb.int/disaster/eq-2023-000038-ecu,ReliefWeb
+51520,Nigeria: Diphtheria Outbreak - Jan 2023,past,EP-2023-000034-NGA,Epidemic,2023-01-20,2023-03-16,2024-07-12,https://reliefweb.int/disaster/ep-2023-000034-nga,ReliefWeb
+51516,Peru: Floods and Landslides - Mar 2023,past,FL-2023-000036-PER,Flood,2023-03-11,2023-03-14,2023-10-24,https://reliefweb.int/disaster/fl-2023-000036,ReliefWeb
+51514,Vanuatu: Earthquake - Mar 2023,past,EQ-2023-000035-VUT,Earthquake,2023-03-03,2023-03-10,2023-06-29,https://reliefweb.int/disaster/eq-2023-000035-vut,ReliefWeb
+51508,Bangladesh: Cox’s Bazar Camp Settlement Fire - Mar 2023,past,FR-2023-000031-BGD,Fire,2023-03-05,2023-03-07,2023-08-09,https://reliefweb.int/disaster/fr-2023-000031-bgd,ReliefWeb
+51506,Tropical Cyclone Kevin - Mar 2023,past,TC-2023-000030-VUT,Tropical Cyclone,2023-03-03,2023-03-03,2023-07-07,https://reliefweb.int/disaster/tc-2023-000030-vut,ReliefWeb
+51505,Equatorial Guinea: Marburg Virus Disease Outbreak - Jan 2023,past,EP-2023-000027-GNQ,Epidemic,2023-01-07,2023-03-01,2023-06-08,https://reliefweb.int/disaster/ep-2023-000027-gnq,ReliefWeb
+51504,Tropical Cyclone Judy - Feb 2023,past,EC-2023-000028-VUT,Tropical Cyclone,2023-02-27,2023-03-01,2023-07-07,https://reliefweb.int/disaster/ec-2023-000028-vut,ReliefWeb
+51499,Lebanon: Cold Wave - Jan 2023,past,CW-2023-000026-LBN,Cold Wave,2023-01-31,2023-02-24,2023-04-11,https://reliefweb.int/disaster/cw-2023-000026-lbn,ReliefWeb
+51492,Syria: Floods - Feb 2023,past,FL-2023-000042-SYR,Flood,2023-02-09,2023-02-22,2023-05-24,https://reliefweb.int/disaster/fl-2023-000042-syr,ReliefWeb
+51487,Namibia: Floods - Jan 2023,past,FL-2023-000021-NAM,Flood,2023-01-13,2023-02-20,2023-05-12,https://reliefweb.int/disaster/fl-2023-000021-nam,ReliefWeb
+51486,Tropical Cyclone Freddy - Feb 2023,past,TC-2023-000023-MDG,Tropical Cyclone,2023-02-17,2023-02-17,2023-10-24,https://reliefweb.int/disaster/tc-2023-000023-mdg,ReliefWeb
+51479,Mozambique: Floods - Feb 2023,past,FL-2023-000018-MOZ,Flood,2023-02-07,2023-02-11,2023-10-03,https://reliefweb.int/disaster/fl-2023-000018-moz,ReliefWeb
+51475,Nigeria: Lassa Fever Outbreak - Jan 2023,ongoing,EP-2023-000090-NGA,Epidemic,2023-01-20,2023-02-08,2025-03-27,https://reliefweb.int/disaster/ep-2023-000090-nga,ReliefWeb
+51474,Iran: Earthquake - Jan 2023,past,EQ-2023-000007-IRN,Earthquake,2023-01-18,2023-02-08,2023-05-12,https://reliefweb.int/disaster/eq-2023-000007-irn,ReliefWeb
+51470,Türkiye/Syria: Earthquakes - Feb 2023,past,EQ-2023-000015-TUR,Earthquake,2023-02-06,2023-02-06,2024-08-20,https://reliefweb.int/disaster/eq-2023-000015-tur,ReliefWeb
+51469,Zambia: Cholera Outbreak - Jan 2023,past,EP-2023-000013-ZMB,Epidemic,2023-01-26,2023-02-03,2023-07-06,https://reliefweb.int/disaster/ep-2023-000013-zmb,ReliefWeb
+51465,Guinea-Bissau: Fire - Jan 2023,past,FR-2023-000008-GNB,Fire,2023-01-14,2023-02-01,2023-03-09,https://reliefweb.int/disaster/fr-2023-000008-gnb,ReliefWeb
+51464,Zambia: Floods - Jan 2023,past,FL-2023-000014-ZMB,Flood,2023-01-11,2023-01-31,2023-05-17,https://reliefweb.int/disaster/fl-2023-000014-zmb,ReliefWeb
+51463,Uruguay: Drought - Jan 2023,past,DR-2023-000010-URY,Drought,2023-01-20,2023-01-31,2023-08-31,https://reliefweb.int/disaster/dr-2023-000010-ury,ReliefWeb
+51453,Mozambique: Cholera Outbreak - Dec 2022,ongoing,EP-2023-000006-MOZ,Epidemic,2022-12-21,2023-01-25,2025-04-18,https://reliefweb.int/disaster/ep-2023-000006-moz,ReliefWeb
+51450,Tropical Cyclone Cheneso - Jan 2023,past,TC-2023-000012-MDG,Tropical Cyclone,2023-01-19,2023-01-24,2023-09-29,https://reliefweb.int/disaster/tc-2023-000012-mdg,ReliefWeb
+51448,Republic of Congo: Floods - Dec 2022,past,FL-2023-000001-COG,Flood,2022-12-30,2023-01-21,2023-03-09,https://reliefweb.int/disaster/fl-2023-000001-cog,ReliefWeb
+51442,Burundi: Cholera Outbreak - Jan 2023,ongoing,EP-2023-000075-BDI,Epidemic,2023-01-01,2023-01-13,2025-03-27,https://reliefweb.int/disaster/ep-2023-000075-bdi,ReliefWeb
+51440,Chile: Wild Fires - Dec 2022,past,FR-2022-000384-CHL,Wild Fire,2022-12-22,2023-01-11,2023-05-10,https://reliefweb.int/disaster/fr-2022-000384-chl,ReliefWeb
+51427,South Africa: Floods - Dec 2022,past,FL-2022-000382-ZAF,Flood,2022-12-10,2022-12-28,2023-05-12,https://reliefweb.int/disaster/fl-2022-000382-zaf,ReliefWeb
+51426,Bosnia and Herzegovina: Floods - Dec 2022,past,FL-2022-000378-BIH,Flood,2022-12-12,2022-12-28,2023-02-10,https://reliefweb.int/disaster/fl-2022-000378-bih,ReliefWeb
+51424,Malaysia: Floods and Landslides - Dec 2022,past,FL-2022-000379-MYS,Flood,2022-12-12,2022-12-21,2023-05-02,https://reliefweb.int/disaster/fl-2022-000379-mys,ReliefWeb
+51420,DR Congo: Floods and Landslides - Dec 2022,past,FL-2022-000376-COD,Flood,2022-12-13,2022-12-14,2023-09-05,https://reliefweb.int/disaster/fl-2022-000376-cod,ReliefWeb
+51417,Trinidad and Tobago: Floods - Nov 2022,past,FL-2022-000374-TTO,Flood,2022-11-26,2022-12-10,2023-02-10,https://reliefweb.int/disaster/fl-2022-000374-tto,ReliefWeb
+51413,Mongolia: Dzud - Dec 2022,past,CW-2022-000372-MNG,Cold Wave,2022-12-01,2022-12-09,2023-05-12,https://reliefweb.int/disaster/cw-2022-000372-mng,ReliefWeb
+51402,Kenya: Cholera Outbreak - Oct 2022,past,EP-2022-000367-KEN,Epidemic,2022-10-08,2022-11-25,2023-12-14,https://reliefweb.int/disaster/ep-2022-000367-ken,ReliefWeb
+51397,Panama: Floods - Nov 2022,past,FL-2022-000365-PAN,Flood,2022-11-09,2022-11-23,2022-12-21,https://reliefweb.int/disaster/fl-2022-000365-pan,ReliefWeb
+51394,Eswatini: Hailstorms - Nov 2022,past,OT-2022-000361-SWZ,Severe Local Storm,2022-11-05,2022-11-22,2022-12-21,https://reliefweb.int/disaster/ot-2022-000361-swz,ReliefWeb
+51392,Indonesia: Earthquake - Nov 2022,past,EQ-2022-000363-IDN,Earthquake,2022-11-21,2022-11-21,2023-04-05,https://reliefweb.int/disaster/eq-2022-000363-idn,ReliefWeb
+51391,Nepal: Earthquake - Nov 2022,past,EQ-2022-000358-NPL,Earthquake,2022-11-09,2022-11-21,2023-03-09,https://reliefweb.int/disaster/eq-2022-000358-npl,ReliefWeb
+51390,Saint Lucia: Flash Floods - Nov 2022,past,FL-2022-000362-LCA,Flash Flood,2022-11-06,2022-11-20,2022-12-21,https://reliefweb.int/disaster/fl-2022-000362-lca,ReliefWeb
+51376,Ethiopia: Floods - Jul 2022,past,FL-2022-000356-ETH,Flood,2022-07-15,2022-11-03,2023-03-13,https://reliefweb.int/disaster/fl-2022-000356-eth,ReliefWeb
+51374,Hurricane Lisa - Nov 2022,past,TC-2022-000357-BLZ,Tropical Cyclone,2022-11-01,2022-11-01,2023-03-09,https://reliefweb.int/disaster/tc-2022-000357-blz,ReliefWeb
+51372,Tropical Storm Nalgae - Oct 2022,past,TC-2022-000352-PHL,Tropical Cyclone,2022-10-29,2022-10-29,2023-04-12,https://reliefweb.int/disaster/tc-2022-000352-phl,ReliefWeb
+51369,Cameroon: Floods - Aug 2022,past,FL-2022-000349-CMR,Flood,2022-08-15,2022-10-26,2023-03-13,https://reliefweb.int/disaster/fl-2022-000349-cmr,ReliefWeb
+51368,Costa Rica: Floods - Oct 2022,past,FL-2022-000348-CRI,Flood,2022-10-08,2022-10-26,2022-12-30,https://reliefweb.int/disaster/fl-2022-000348-cri,ReliefWeb
+51362,Benin: Floods - Sep 2022,past,FL-2022-000332-BEN,Flood,2022-09-30,2022-10-22,2023-03-09,https://reliefweb.int/disaster/fl-2022-000332-ben,ReliefWeb
+51359,Thailand: Floods - Oct 2022,past,FL-2022-000333-THA,Flood,2022-10-06,2022-10-20,2023-02-09,https://reliefweb.int/disaster/fl-2022-000333-tha,ReliefWeb
+51358,Iran: Earthquake - Oct 2022,past,EQ-2022-000326-IRN,Earthquake,2022-10-05,2022-10-19,2022-12-21,https://reliefweb.int/disaster/eq-2022-000326-irn,ReliefWeb
+51357,Viet Nam: Floods and Landslides - Oct 2022,past,FL-2022-000336-VNM,Flood,2022-10-11,2022-10-19,2023-02-01,https://reliefweb.int/disaster/fl-2022-000336-vnm,ReliefWeb
+51351,Lebanon: Cholera Outbreak - Oct 2022,past,EP-2022-000334-LBN,Epidemic,2022-10-06,2022-10-17,2023-06-13,https://reliefweb.int/disaster/ep-2022-000334-lbn,ReliefWeb
+51347,El Salvador: Floods and Landslides - Sep 2022,past,FL-2022-000331-SLV,Flood,2022-09-02,2022-10-13,2022-12-15,https://reliefweb.int/disaster/fl-2022-000331-slv,ReliefWeb
+51343,Nepal: Dengue Outbreak - Aug 2022,past,EP-2022-000368-NPL,Epidemic,2022-08-08,2022-10-11,2022-12-22,https://reliefweb.int/disaster/ep-2022-000368-npl,ReliefWeb
+51339,Honduras: Floods - Sep 2022,past,FL-2022-000328-HND,Flood,2022-09-29,2022-10-05,2022-12-29,https://reliefweb.int/disaster/fl-2022-000328-hnd,ReliefWeb
+51337,Ethiopia: Cholera Outbreak - Sep 2022,ongoing,EP-2022-000323-ETH,Epidemic,2022-09-16,2022-10-05,2025-03-27,https://reliefweb.int/disaster/ep-2022-000323-eth,ReliefWeb
+51336,Haiti: Cholera Outbreak - Sep 2022,past,EP-2022-000325-HTI,Epidemic,2022-10-02,2022-10-04,2023-11-27,https://reliefweb.int/disaster/ep-2022-000325-hti,ReliefWeb
+51333,Hurricane Ian - Sep 2022,past,TC-2022-000320-CUB,Tropical Cyclone,2022-09-24,2022-09-28,2023-02-17,https://reliefweb.int/disaster/tc-2022-000320-cub,ReliefWeb
+51328,Typhoon Noru - Sep 2022,past,TC-2022-000318-PHL,Tropical Cyclone,2022-09-22,2022-09-26,2023-02-09,https://reliefweb.int/disaster/tc-2022-000318-phl,ReliefWeb
+51326,Bulgaria: Floods - Sep 2022,past,FL-2022-000312-BGR,Flood,2022-09-02,2022-09-23,2022-12-15,https://reliefweb.int/disaster/fl-2022-000312-bgr,ReliefWeb
+51322,Hurricane Fiona - Sep 2022,past,TC-2022-000314-DOM,Tropical Cyclone,2022-09-16,2022-09-21,2022-12-15,https://reliefweb.int/disaster/tc-2022-000314-dom,ReliefWeb
+51321,Uganda: Ebola Outbreak - Sep 2022,past,EP-2022-000315-UGA,Epidemic,2022-09-20,2022-09-20,2023-01-11,https://reliefweb.int/disaster/ep-2022-000315-uga,ReliefWeb
+51320,Sierra Leone: Flash Floods - Aug 2022,past,FF-2022-000309-SLE,Flash Flood,2022-08-28,2022-09-20,2022-12-15,https://reliefweb.int/disaster/ff-2022-000309-sle,ReliefWeb
+51313,Guinea: Floods - Aug 2022,past,FL-2022-000305-GIN,Flood,2022-08-25,2022-09-17,2022-12-15,https://reliefweb.int/disaster/fl-2022-000305-gin,ReliefWeb
+51311,Zimbabwe: Measles Outbreak - Apr 2022,past,EP-2022-000304-ZWE,Epidemic,2022-04-10,2022-09-15,2022-12-15,https://reliefweb.int/disaster/ep-2022-000304-zwe,ReliefWeb
+51310,Syria: Cholera Outbreak - Aug 2022,past,EP-2022-000310-SYR,Epidemic,2022-08-25,2022-09-14,2024-05-29,https://reliefweb.int/disaster/ep-2022-000310-syr,ReliefWeb
+51309,Senegal: Floods - Aug 2022,past,FL-2022-000290-SEN,Flood,2022-08-05,2022-09-13,2022-12-15,https://reliefweb.int/disaster/fl-2022-000290-sen,ReliefWeb
+51308,Papua New Guinea: Earthquake - Sep 2022,past,EQ-2022-000308-PNG,Earthquake,2022-09-11,2022-09-11,2022-12-15,https://reliefweb.int/disaster/eq-2022-000308-png,ReliefWeb
+51303,Central African Republic: Floods - Jul 2022,past,FL-2022-000321-CAF,Flood,2022-07-27,2022-09-02,2022-12-15,https://reliefweb.int/disaster/fl-2022-000321-caf,ReliefWeb
+51292,Lao PDR: Floods and Landslides - Aug 2022,past,FL-2022-000292-LAO,Flood,2022-08-06,2022-08-24,2022-12-15,https://reliefweb.int/disaster/fl-2022-000292-lao,ReliefWeb
+51291,Mauritania: Floods - Jul 2022,past,FL-2022-000286-MRT,Flood,2022-07-25,2022-08-24,2022-12-21,https://reliefweb.int/disaster/fl-2022-000286-mrt,ReliefWeb
+51290,DR Congo: Ebola Outbreak - Aug 2022,past,EP-2022-000302-COD,Epidemic,2022-08-15,2022-08-23,2022-09-27,https://reliefweb.int/disaster/ep-2022-000302-cod,ReliefWeb
+51288,Algeria: Wild Fires - Aug 2022,past,FR-2022-000297-DZA,Wild Fire,2022-08-15,2022-08-19,2022-09-27,https://reliefweb.int/disaster/fr-2022-000297-dza,ReliefWeb
+51286,Chad: Floods - Jul 2022,past,FL-2022-000287-TCD,Flood,2022-07-26,2022-08-17,2023-10-13,https://reliefweb.int/disaster/fl-2022-000287-tcd,ReliefWeb
+51282,Niger: Floods - Sep 2022,past,FL-2022-000316-NER,Flood,2022-09-05,2022-08-12,2023-03-09,https://reliefweb.int/disaster/fl-2022-000316-ner,ReliefWeb
+51278,Gambia: Floods - Jul 2022,past,FL-2022-000276-GMB,Flood,2022-07-30,2022-08-09,2022-09-22,https://reliefweb.int/disaster/fl-2022-000276-gmb,ReliefWeb
+51277,Mongolia: Flash Floods - Jul 2022,past,FF-2022-000278-MNG,Flash Flood,2022-07-19,2022-08-09,2022-09-20,https://reliefweb.int/disaster/ff-2022-000278-mng,ReliefWeb
+51268,Sri Lanka: Floods and Landslides - Aug 2022,past,LS-2022-000283-LKA,Flood,2022-08-01,2022-08-03,2023-01-16,https://reliefweb.int/disaster/ls-2022-000283-lka,ReliefWeb
+51266,Uganda: Floods - Jul 2022,past,FL-2022-000275-UGA,Flood,2022-07-30,2022-08-01,2022-10-12,https://reliefweb.int/disaster/fl-2022-000275-uga,ReliefWeb
+51265,Nigeria: Floods - Jun 2022,past,FL-2022-000271-NGA,Flood,2022-07-17,2022-08-01,2023-09-07,https://reliefweb.int/disaster/fl-2022-000271-nga,ReliefWeb
+51264,Iran: Flash Floods - Jul 2022,past,FF-2022-000274-IRN,Flash Flood,2022-07-22,2022-07-29,2022-09-20,https://reliefweb.int/disaster/ff-2022-000274-irn,ReliefWeb
+51260,Philippines: Earthquake - Jul 2022,past,EQ-2022-000273-PHL,Earthquake,2022-07-27,2022-07-27,2022-08-15,https://reliefweb.int/disaster/eq-2022-000273-phl,ReliefWeb
+51253,Yemen: Floods - Jun 2022,past,FL-2022-000265-YEM,Flood,2022-06-05,2022-07-14,2022-12-15,https://reliefweb.int/disaster/fl-2022-000265-yem,ReliefWeb
+51252,Sudan: Floods - Jun 2022,past,FL-2022-000277-SDN,Flood,2022-06-15,2022-07-14,2023-08-22,https://reliefweb.int/disaster/fl-2022-000277-sdn,ReliefWeb
+51251,Cote d'Ivoire: Floods - Jun 2022,past,FL-2022-000249-CIV,Flood,2022-06-09,2022-07-14,2022-12-15,https://reliefweb.int/disaster/fl-2022-000249-civ,ReliefWeb
+51248,Iran: Earthquake - Jul 2022,past,EQ-2022-000248-IRN,Earthquake,2022-07-02,2022-07-13,2022-09-20,https://reliefweb.int/disaster/eq-2022-000248-irn,ReliefWeb
+51233,Mauritania: Drought - Jun 2022,past,OT-2022-000240-MRT,Drought,2022-06-28,2022-06-28,2022-09-29,https://reliefweb.int/disaster/ot-2022-000240-mrt,ReliefWeb
+51247,Georgia: Floods - Jun 2022,past,FL-2022-000261-GEO,Flood,2022-06-21,2022-06-21,2022-09-20,https://reliefweb.int/disaster/fl-2022-000261-geo,ReliefWeb
+51214,Afghanistan: Earthquake - Jun 2022,past,EQ-2022-000232-AFG,Earthquake,2022-06-21,2022-06-21,2022-11-22,https://reliefweb.int/disaster/eq-2022-000232-afg,ReliefWeb
+51236,Iraq: Cholera Outbreak - Jun 2022,past,OT-2022-000241-IRQ,Epidemic,2022-06-19,2022-06-19,2022-09-26,https://reliefweb.int/disaster/ot-2022-000241-irq,ReliefWeb
+51246,Nepal: Cholera Outbreak - Jun 2022,past,EP-2022-000253-NPL,Epidemic,2022-06-16,2022-06-16,2022-10-12,https://reliefweb.int/disaster/ep-2022-000253-npl,ReliefWeb
+51234,Pakistan: Floods - Jul 2022,past,FL-2022-000254-PAK,Flood,2022-07-01,2022-06-14,2023-08-31,https://reliefweb.int/disaster/fl-2022-000254-pak,ReliefWeb
+51221,Pacific: Drought - May 2022,past,DR-2002-000244-KIR,Drought,2022-05-01,2022-06-11,2022-12-15,https://reliefweb.int/disaster/dr-2002-000244-kir,ReliefWeb
+51198,Guatemala: Floods and Landslides - May 2022,past,LS-2022-000224-GTM,Flood,2022-05-23,2022-05-27,2022-12-15,https://reliefweb.int/disaster/ls-2022-000224-gtm,ReliefWeb
+51183,Bangladesh: Floods and Landslides - May 2022,past,FL-2022-000217-BGD,Flood,2022-05-17,2022-05-17,2023-05-12,https://reliefweb.int/disaster/fl-2022-000217-bgd,ReliefWeb
+51184,India: Floods and Landslides - May 2022,past,FL-2022-000213-IND,Flood,2022-05-13,2022-05-13,2022-12-15,https://reliefweb.int/disaster/fl-2022-000213-ind,ReliefWeb
+51179,Somalia: Rain and Windstorms - May 2022,past,VW-2022-000214-SOM,Severe Local Storm,2022-05-10,2022-05-10,2022-09-14,https://reliefweb.int/disaster/vw-2022-000214-som,ReliefWeb
+51170,Niger: Drought - May 2022,past,DR-2022-000210-NER,Drought,2022-05-10,2022-05-10,2024-07-15,https://reliefweb.int/disaster/dr-2022-000210-ner,ReliefWeb
+51167,South Sudan: Cholera Outbreak - May 2022,past,EP-2022-000236-SSD,Epidemic,2022-05-07,2022-05-07,2023-06-07,https://reliefweb.int/disaster/ep-2022-000236-ssd,ReliefWeb
+51166,Afghanistan: Flash Floods - May 2022,past,FF-2022-000209-AFG,Flash Flood,2022-05-03,2022-05-03,2022-12-19,https://reliefweb.int/disaster/ff-2022-000209-afg,ReliefWeb
+51215,Venezuela: Floods - Apr 2022,past,FL-2022-000207-VEN,Flood,2022-04-27,2022-04-27,2022-12-15,https://reliefweb.int/disaster/fl-2022-000207-ven,ReliefWeb
+51177,Tanzania: Cholera Outbreak - Apr 2022,past,EP-2022-000211-TZA,Epidemic,2022-04-23,2022-04-23,2022-09-14,https://reliefweb.int/disaster/ep-2022-000211-tza,ReliefWeb
+51154,DR Congo: Ebola Outbreak - Apr 2022,past,EP-2022-000205-COD,Epidemic,2022-04-23,2022-04-23,2022-07-04,https://reliefweb.int/disaster/ep-2022-000205-cod,ReliefWeb
+51169,Liberia: Measles Outbreak - Apr 2022,past,EP-2022-000208-LBR,Epidemic,2022-04-21,2022-04-21,2022-09-22,https://reliefweb.int/disaster/ep-2022-000208-lbr,ReliefWeb
+51157,Zambia: Cholera Outbreak - Apr 2022,past,EP-2022-000203-ZMB,Epidemic,2022-04-11,2022-04-11,2022-09-20,https://reliefweb.int/disaster/ep-2022-000203-zmb,ReliefWeb
+51147,South Africa: Floods and Landslides - Apr 2022,past,FL-2022-000201-ZAF,Flood,2022-04-11,2022-04-11,2022-09-15,https://reliefweb.int/disaster/fl-2022-000201-zaf,ReliefWeb
+51138,Tropical Storm Megi - Apr 2022,past,TC-2022-000197-PHL,Tropical Cyclone,2022-04-09,2022-04-09,2022-11-28,https://reliefweb.int/disaster/tc-2022-000197-phl,ReliefWeb
+51163,DR Congo: Plague Outbreak - Apr 2022,past,EP-2022-000202-COD,Epidemic,2022-04-04,2022-04-04,2022-09-20,https://reliefweb.int/disaster/ep-2022-000202-cod,ReliefWeb
+51137,Somalia: Urban Fire Incident - Apr 2022,past,FR-2022-000191-SOM,Fire,2022-04-01,2022-04-01,2022-09-20,https://reliefweb.int/disaster/fr-2022-000191-som,ReliefWeb
+51202,Sri Lanka: Food Security Crisis - 2022-2023,past,CE-2022-000199-LKA,Other,2022-04-01,2022-04-01,2023-09-25,https://reliefweb.int/disaster/ce-2022-000199-lka,ReliefWeb
+51141,Ecuador: Earthquake - Mar 2022,past,EQ-2022-000194-ECU,Earthquake,2022-03-26,2022-03-26,2022-09-01,https://reliefweb.int/disaster/eq-2022-000194-ecu,ReliefWeb
+51128,Tunisia: Flash Floods - Mar 2022,past,FL-2022-000190-TUN,Flash Flood,2022-03-19,2022-03-19,2022-05-24,https://reliefweb.int/disaster/fl-2022-000190-tun,ReliefWeb
+51129,Colombia: Floods and Landslides - Mar 2022,past,FL-2022-000196-COL,Land Slide,2022-03-15,2022-03-15,2023-05-12,https://reliefweb.int/disaster/fl-2022-000196-col,ReliefWeb
+51086,Tropical Cyclone Gombe - Mar 2022,past,TC-2022-000184-MOZ,Tropical Cyclone,2022-03-07,2022-03-07,2022-10-03,https://reliefweb.int/disaster/tc-2022-000184-moz,ReliefWeb
+51197,Djibouti: Drought - Mar 2022,past,DR-2022-000238-DJI,Drought,2022-03-03,2022-03-03,2023-10-24,https://reliefweb.int/disaster/dr-2022-000238-dji,ReliefWeb
+51162,Malawi: Cholera Outbreak - Mar 2022,past,EP-2022-000298-MWI,Epidemic,2022-03-03,2022-03-03,2024-07-18,https://reliefweb.int/disaster/ep-2022-000298-mwi,ReliefWeb
+51094,Central African Republic: Fires - Feb 2022,past,FR-2022-000179-CAF,Fire,2022-02-24,2022-02-24,2022-05-24,https://reliefweb.int/disaster/fr-2022-000179-caf,ReliefWeb
+51065,Malawi: Polio Outbreak - Feb 2022,past,EP-2022-000181-MWI,Epidemic,2022-02-17,2022-02-17,2022-09-20,https://reliefweb.int/disaster/ep-2022-000181-mwi,ReliefWeb
+51160,Cabo Verde: Drought - Feb 2022,past,CE-2022-000200-CPV,Drought,2022-02-16,2022-02-16,2022-09-20,https://reliefweb.int/disaster/ce-2022-000200-cpv,ReliefWeb
+51066,Tropical Cyclone Emnati - Feb 2022,past,TC-2022-000175-MDG,Tropical Cyclone,2022-02-16,2022-02-16,2022-09-20,https://reliefweb.int/disaster/tc-2022-000175-mdg,ReliefWeb
+51085,Sudan: Kala-azar Outbreak - Feb 2022,past,EP-2022-000177-SDN,Epidemic,2022-02-12,2022-02-12,2022-05-24,https://reliefweb.int/disaster/ep-2022-000177-sdn,ReliefWeb
+51039,Tropical Cyclone Batsirai - Feb 2022,past,TC-2022-000160-MDG,Tropical Cyclone,2022-02-02,2022-02-02,2022-07-13,https://reliefweb.int/disaster/tc-2022-000160-mdg,ReliefWeb
+51040,Haiti: Floods - Feb 2022,past,FL-2022-000158-HTI,Flood,2022-02-01,2022-02-01,2022-03-31,https://reliefweb.int/disaster/fl-2022-000158-hti,ReliefWeb
+51037,Ecuador: Floods and Landslides - Feb 2022,past,FL-2022-000164-ECU,Flood,2022-02-01,2022-02-01,2022-05-24,https://reliefweb.int/disaster/fl-2022-000164-ecu,ReliefWeb
+51017,Peru: Oil Spill - Jan 2022,past,AC-2022-000151-PER,Technological Disaster,2022-01-23,2022-01-23,2022-02-24,https://reliefweb.int/disaster/ac-2022-000151,ReliefWeb
+51016,Tropical Storm Ana - Jan 2022,past,ST-2022-000088-MOZ,Tropical Cyclone,2022-01-22,2022-01-22,2022-07-13,https://reliefweb.int/disaster/st-2022-000088-moz,ReliefWeb
+51029,Ghana: Explosion in Apeate - Jan 2022,past,OT-2022-000152-GHA,Technological Disaster,2022-01-20,2022-01-20,2022-02-24,https://reliefweb.int/disaster/ot-2022-000152-gha,ReliefWeb
+51052,occupied Palestinian territory: Cold Wave - Jan 2022,past,CW-2022-000163-PSE,Cold Wave,2022-01-20,2022-01-20,2022-03-20,https://reliefweb.int/disaster/cw-2022-000163-pse,ReliefWeb
+51012,Syria: Cold Wave - Jan 2022,past,CW-2022-000067-SYR,Cold Wave,2022-01-18,2022-01-18,2022-03-20,https://reliefweb.int/disaster/cw-2022-000067-syr,ReliefWeb
+51018,Madagascar: Floods and Landslides - Jan 2022,past,ST-2022-000138-MDG,Flood,2022-01-17,2022-01-17,2022-09-22,https://reliefweb.int/disaster/st-2022-000138-mdg,ReliefWeb
+51008,Afghanistan: Earthquake - Jan 2022,past,EQ-2022-000008-AFG,Earthquake,2022-01-17,2022-01-17,2022-05-02,https://reliefweb.int/disaster/eq-2022-000008-afg,ReliefWeb
+51028,Zambia: Flash Floods - Jan 2022,past,FL-2022-000135-ZMB,Flash Flood,2022-01-16,2022-01-16,2022-05-24,https://reliefweb.int/disaster/fl-2022-000135-zmb,ReliefWeb
+51047,Timor-Leste: Dengue Outbreak - Jan 2022,past,EP-2022-000162-TLS,Epidemic,2022-01-15,2022-01-15,2024-10-23,https://reliefweb.int/disaster/ep-2022-000162-tls,ReliefWeb
+51005,Tonga: Volcanic Eruption and Tsunami - Jan 2022,past,VO-2022-000005-TON,Volcano,2022-01-15,2022-01-15,2022-08-10,https://reliefweb.int/disaster/vo-2022-000005-ton,ReliefWeb
+51110,Kenya: Yellow Fever and Chikungunya Outbreaks - Jan 2022,past,EP-2022-000183-KEN,Epidemic,2022-01-12,2022-01-12,2022-05-24,https://reliefweb.int/disaster/ep-2022-000183-ken,ReliefWeb
+51014,Tropical Cyclone Cody - Jan 2022,past,TC-2022-000007-FJI,Tropical Cyclone,2022-01-10,2022-01-10,2022-05-02,https://reliefweb.int/disaster/tc-2022-000007-fji,ReliefWeb
+51079,Marshall Islands: Drought - Jan 2022,past,DR-2022-000176-MHL,Drought,2022-01-06,2022-01-06,2022-05-24,https://reliefweb.int/disaster/dr-2022-000176-mhl,ReliefWeb
+51007,Iran: Floods - Jan 2022,past,FL-2022-000002-IRN,Flood,2022-01-01,2022-01-01,2022-02-24,https://reliefweb.int/disaster/fl-2022-000002-irn,ReliefWeb
+51015,Sao Tome and Principe: Floods and Landslides - Dec 2021,past,FL-2021-000213-STP,Flood,2021-12-30,2021-12-30,2022-02-24,https://reliefweb.int/disaster/fl-2021-000213-stp,ReliefWeb
+51044,Afghanistan: Measles Outbreak - Dec 2021,past,EP-2021-000214-AFG,Epidemic,2021-12-21,2021-12-21,2022-10-18,https://reliefweb.int/disaster/ep-2021-000214-afg,ReliefWeb
+50981,Malaysia: Flash Floods - Dec 2021,past,FL-2021-000209-MYS,Flash Flood,2021-12-17,2021-12-17,2022-05-24,https://reliefweb.int/disaster/fl-2021-000209-mys,ReliefWeb
+50984,Iraq: Flash Floods - Dec 2021,past,FL-2021-000208-IRQ,Flash Flood,2021-12-16,2021-12-16,2022-02-24,https://reliefweb.int/disaster/fl-2021-000208-irq,ReliefWeb
+50971,Haiti: Fuel Truck Explosion - Dec 2021,past,AC-2021-000203-HTI,Technological Disaster,2021-12-14,2021-12-14,2022-02-07,https://reliefweb.int/disaster/ac-2021-000203-hti,ReliefWeb
+50966,Typhoon Rai - Dec 2021,past,TC-2021-000202-PHL,Tropical Cyclone,2021-12-13,2021-12-13,2023-11-15,https://reliefweb.int/disaster/tc-2021-000202-phl,ReliefWeb
+50993,South Africa: Severe Thunderstorms - Dec 2021,past,OT-2021-000210-ZAF,Severe Local Storm,2021-12-12,2021-12-12,2022-03-20,https://reliefweb.int/disaster/ot-2021-000210-zaf,ReliefWeb
+50979,Brazil: Floods - Dec 2021,past,FL-2021-000204-BRA,Flood,2021-12-10,2021-12-10,2022-05-24,https://reliefweb.int/disaster/fl-2021-000204-bra,ReliefWeb
+50957,Indonesia: Semeru Volcano - Dec 2021,past,VO-2021-000194-IDN,Volcano,2021-12-04,2021-12-04,2022-05-24,https://reliefweb.int/disaster/vo-2021-000194-idn,ReliefWeb
+50963,Republic of Congo: Floods - Nov 2021,past,FF-2021-000198-COG,Flood,2021-11-29,2021-11-29,2022-03-20,https://reliefweb.int/disaster/ff-2021-000198-cog,ReliefWeb
+50948,Peru: Earthquake - Nov 2021,past,EQ-2021-000192-PER,Earthquake,2021-11-28,2021-11-28,2022-01-19,https://reliefweb.int/disaster/eq-2021-000192,ReliefWeb
+50961,Malawi: Strong Winds and Heavy Rains - Dec 2021,past,SS-2021-000196-MWI,Severe Local Storm,2021-11-24,2021-11-24,2022-03-20,https://reliefweb.int/disaster/ss-2021-000196-mwi,ReliefWeb
+50938,Iran: Earthquake - Nov 2021,past,EQ-2021-000177-IRN,Earthquake,2021-11-14,2021-11-14,2021-12-29,https://reliefweb.int/disaster/eq-2021-000177-irn,ReliefWeb
+50954,Egypt: Floods - Nov 2021,past,FL-2021-000190-EGY,Flood,2021-11-12,2021-11-12,2021-12-21,https://reliefweb.int/disaster/fl-2021-000190-egy,ReliefWeb
+50944,Bosnia and Herzegovina: Floods - Nov 2021,past,FF-2021-000189-BIH,Flood,2021-11-05,2021-11-05,2021-12-21,https://reliefweb.int/disaster/ff-2021-000189-bih,ReliefWeb
+50927,Sierra Leone: Oil Tanker Explosion - Nov 2021,past,FR-2021-000169-SLE,Technological Disaster,2021-11-05,2021-11-05,2021-12-29,https://reliefweb.int/disaster/fr-2021-000169-sle,ReliefWeb
+51075,Vanuatu: Yasur Volcano - Oct 2021,past,VO-2021-000174-VUT,Volcano,2021-10-22,2021-10-22,2022-03-08,https://reliefweb.int/disaster/vo-2021-000174-vut,ReliefWeb
+50907,Pakistan: Dengue Outbreak - Oct 2021,past,EP-2021-000160-PAK,Epidemic,2021-10-08,2021-10-08,2022-02-01,https://reliefweb.int/disaster/ep-2021-000160-pak,ReliefWeb
+50892,DR Congo: Ebola Outbreak - Oct 2021,past,EP-2021-000157-COD,Epidemic,2021-10-08,2021-10-08,2021-12-16,https://reliefweb.int/disaster/ep-2021-000157-cod,ReliefWeb
+50902,Severe Tropical Storm Kompasu - Oct 2021,past,FL-2021-000158-PHL,Tropical Cyclone,2021-10-07,2021-10-07,2022-03-20,https://reliefweb.int/disaster/fl-2021-000158-phl-0,ReliefWeb
+50887,Pakistan: Earthquake - Oct 2021,past,EQ-2021-000156-PAK,Earthquake,2021-10-07,2021-10-07,2021-12-07,https://reliefweb.int/disaster/eq-2021-000156-pak,ReliefWeb
+50894,Honduras: Wildfires - Oct 2021,past,WF-2021-000154-HND,Wild Fire,2021-10-02,2021-10-02,2021-12-07,https://reliefweb.int/disaster/wf-2021-000154-hnd,ReliefWeb
+50901,India: Floods and Landslides - Oct 2021,past,FL-2021-000161-IND,Flood,2021-10-01,2021-10-01,2021-11-30,https://reliefweb.int/disaster/fl-2021-000161-ind,ReliefWeb
+50891,Georgia: Floods - Sep 2021,past,FL-2021-000152-GEO,Flood,2021-09-22,2021-09-22,2021-11-12,https://reliefweb.int/disaster/fl-2021-000152-geo,ReliefWeb
+50895,Uganda: Floods and Landslides - Sep 2021,past,FL-2021-000153-UGA,Flood,2021-09-17,2021-09-17,2021-12-21,https://reliefweb.int/disaster/fl-2021-000153-uga,ReliefWeb
+50848,DR Congo: Meningitis Outbreak - Sep 2021,past,EP-2021-000138-COD,Epidemic,2021-09-08,2021-09-08,2021-12-27,https://reliefweb.int/disaster/ep-2021-000138-cod,ReliefWeb
+50910,Benin: Floods - Sep 2021,past,FL-2021-000145-BEN,Flood,2021-09-06,2021-09-06,2021-12-07,https://reliefweb.int/disaster/fl-2021-000145-ben,ReliefWeb
+50854,Guinea: Floods - Aug 2021,past,FL-2021-000135-GIN,Flood,2021-08-30,2021-08-30,2021-11-12,https://reliefweb.int/disaster/fl-2021-000135-gin,ReliefWeb
+50860,Lesotho: Windstorms - Aug 2021,past,VW-2021-000139-LSO,Severe Local Storm,2021-08-27,2021-08-27,2021-11-12,https://reliefweb.int/disaster/vw-2021-000139-lso,ReliefWeb
+50840,Thailand: Floods and Landslides - Aug 2021,past,FL-2021-000147-THA,Flood,2021-08-27,2021-08-27,2021-11-30,https://reliefweb.int/disaster/fl-2021-000147-tha,ReliefWeb
+50833,Venezuela: Floods - Aug 2021,past,FL-2021-000129-VEN,Flood,2021-08-25,2021-08-25,2021-10-29,https://reliefweb.int/disaster/fl-2021-000129-ven,ReliefWeb
+50819,Iraq: Drought - Aug 2021,past,DR-2021-000119-IRQ,Drought,2021-08-18,2021-08-18,2022-12-21,https://reliefweb.int/disaster/dr-2021-000119-irq,ReliefWeb
+50839,Malaysia: Floods - Aug 2021,past,FL-2021-000126-MYS,Flood,2021-08-17,2021-08-17,2021-11-12,https://reliefweb.int/disaster/fl-2021-000126-mys,ReliefWeb
+50830,Niger: Cholera Outbreak - Aug 2021,past,EP-2021-000130-NER,Epidemic,2021-08-16,2021-08-16,2022-02-03,https://reliefweb.int/disaster/ep-2021-000130-ner,ReliefWeb
+50807,Haiti: Earthquake - Aug 2021,past,EQ-2021-000116-HTI,Earthquake,2021-08-14,2021-08-14,2023-11-27,https://reliefweb.int/disaster/eq-2021-000116-hti,ReliefWeb
+50801,Algeria: Wild Fires - Aug 2021,past,WF-2021-000115-DZA,Wild Fire,2021-08-09,2021-08-09,2021-11-30,https://reliefweb.int/disaster/wf-2021-000115-dza,ReliefWeb
+50834,Central African Republic: Floods - Aug 2021,past,FL-2021-000123-CAF,Flood,2021-08-07,2021-08-07,2021-10-29,https://reliefweb.int/disaster/fl-2021-000123-caf,ReliefWeb
+50827,Tuvalu: Drought - Aug 2021,past,DR-2021-000120-TUV,Drought,2021-08-01,2021-08-01,2021-10-29,https://reliefweb.int/disaster/dr-2021-000120-tuv,ReliefWeb
+50799,Indonesia: Floods and Landslides - Aug 2021,past,FL-2021-000173-IDN,Flood,2021-08-01,2021-08-01,2022-04-15,https://reliefweb.int/disaster/fl-2021-000173-idn,ReliefWeb
+50823,North Macedonia: Wild Fires - Jul 2021,past,WF-2021-000109-MKD,Wild Fire,2021-07-30,2021-07-30,2021-09-21,https://reliefweb.int/disaster/wf-2021-000109-mkd,ReliefWeb
+50776,Yemen: Floods - Jul 2021,past,FL-2021-000110-YEM,Flood,2021-07-28,2021-07-28,2021-11-17,https://reliefweb.int/disaster/fl-2021-000110-yem,ReliefWeb
+50777,Bangladesh: Floods and Landslides - Jul 2021,past,FL-2021-000097-BGD,Flood,2021-07-27,2021-07-27,2021-09-30,https://reliefweb.int/disaster/fl-2021-000097-bgd,ReliefWeb
+50775,Kazakhstan: Drought - Jul 2021,past,DR-2021-000085-KAZ,Drought,2021-07-27,2021-07-27,2021-10-01,https://reliefweb.int/disaster/dr-2021-000085-kaz,ReliefWeb
+50778,Myanmar: Floods and Landslides - Jul 2021,past,FL-2021-000095-MMR,Flood,2021-07-25,2021-07-25,2021-11-22,https://reliefweb.int/disaster/fl-2021-000095-mmr,ReliefWeb
+50800,Tunisia: Wild Fires - Jul 2021,past,WF-2021-000106-TUN,Wild Fire,2021-07-24,2021-07-24,2021-09-21,https://reliefweb.int/disaster/wf-2021-000106-tun,ReliefWeb
+50793,Mongolia: Flash Floods - Jul 2021,past,FF-2021-000098-MNG,Flash Flood,2021-07-24,2021-07-24,2021-09-30,https://reliefweb.int/disaster/ff-2021-000098-mng,ReliefWeb
+50782,Panama: Floods and Landslides - Jul 2021,past,FL-2021-000096-PAN,Flood,2021-07-23,2021-07-23,2021-10-29,https://reliefweb.int/disaster/fl-2021-000096-pan,ReliefWeb
+50772,Sudan: Floods - Jul 2021,past,FF-2021-000090-SDN,Flood,2021-07-23,2021-07-23,2022-01-19,https://reliefweb.int/disaster/ff-2021-000090-sdn,ReliefWeb
+50774,Costa Rica: Floods - Jul 2021,past,FL-2021-000092-CRI,Flood,2021-07-22,2021-07-22,2021-09-21,https://reliefweb.int/disaster/fl-2021-000092-cri,ReliefWeb
+50794,South Sudan: Floods 2021-2022,past,FL-2021-000108-SSD,Flood,2021-07-15,2021-07-15,2023-08-01,https://reliefweb.int/disaster/fl-2021-000108-ssd,ReliefWeb
+50758,Philippines: Floods and Landslides - Jul 2021,past,FL-2021-000091-PHL,Flood,2021-07-08,2021-07-08,2021-08-24,https://reliefweb.int/disaster/fl-2021-000091-phl,ReliefWeb
+50761,Gambia: Windstorm - Jul 2021,past,WV-2021-000080-GMB,Severe Local Storm,2021-07-07,2021-07-07,2021-10-29,https://reliefweb.int/disaster/wv-2021-000080-gmb,ReliefWeb
+50749,Philippines: Taal Volcano - Jul 2021,past,VO-2021-000071-PHL,Volcano,2021-07-01,2021-07-01,2021-08-04,https://reliefweb.int/disaster/vo-2021-000071-phl,ReliefWeb
+50790,Iran: Drought - Jul 2021,past,DR-2021-000089-IRN,Drought,2021-07-01,2021-07-01,2022-12-21,https://reliefweb.int/disaster/dr-2021-000089-irn,ReliefWeb
+50755,Chad: Floods - Jun 2021,past,FL-2021-000084-TCD,Flood,2021-06-26,2021-06-26,2021-11-17,https://reliefweb.int/disaster/fl-2021-000084-tcd,ReliefWeb
+50752,Nepal: Floods and Landslides - Jun 2021,past,FL-2021-000134-NPL,Flood,2021-06-18,2021-06-18,2022-01-19,https://reliefweb.int/disaster/fl-2021-000134-npl,ReliefWeb
+50808,Niger: Floods - Jun 2021,past,FL-2021-000127-NER,Flood,2021-06-14,2021-06-14,2021-11-17,https://reliefweb.int/disaster/fl-2021-000127-ner,ReliefWeb
+50824,Syria: Drought - 2021-2025,ongoing,DR-2021-000125-SYR,Drought,2021-06-01,2021-06-01,2025-08-13,https://reliefweb.int/disaster/dr-2021-000125-syr,ReliefWeb
+50712,Tropical Cyclone Yaas - May 2021,past,TC-2021-000058-BGD,Tropical Cyclone,2021-05-24,2021-05-24,2021-07-22,https://reliefweb.int/disaster/tc-2021-000058-bgd,ReliefWeb
+50710,DR Congo: Volcano Nyiragongo - May 2021,past,VO-2021-000059-COD,Volcano,2021-05-22,2021-05-22,2022-01-13,https://reliefweb.int/disaster/vo-2021-000059-cod,ReliefWeb
+50733,Guyana: Floods - May 2021,past,FL-2021-000066-GUY,Flood,2021-05-20,2021-05-20,2021-08-06,https://reliefweb.int/disaster/fl-2021-000066-guy,ReliefWeb
+50724,Malaysia: Floods - May 2021,past,FL-2021-000061-MYS,Flood,2021-05-20,2021-05-20,2021-06-29,https://reliefweb.int/disaster/fl-2021-000061-mys,ReliefWeb
+50707,Sri Lanka: Floods and Landslides - May 2021,past,FL-2021-000057-LKA,Flood,2021-05-17,2021-05-17,2021-10-15,https://reliefweb.int/disaster/fl-2021-000057-lka,ReliefWeb
+50702,Tropical Cyclone Tauktae - May 2021,past,TC-2021-000056-IND,Tropical Cyclone,2021-05-15,2021-05-15,2021-06-17,https://reliefweb.int/disaster/tc-2021-000056-ind,ReliefWeb
+50708,Tajikistan: Floods and Mudslides - May 2021,past,FL-2021-000055-TJK,Flood,2021-05-07,2021-05-07,2021-06-18,https://reliefweb.int/disaster/fl-2021-000055-tjk,ReliefWeb
+50696,Somalia: Floods - May 2021,past,FL-2021-000051-SOM,Flood,2021-05-05,2021-05-05,2021-07-02,https://reliefweb.int/disaster/fl-2021-000051-som,ReliefWeb
+50692,Afghanistan: Floods - May 2021,past,FL-2021-000050-AFG,Flood,2021-05-02,2021-05-02,2021-12-21,https://reliefweb.int/disaster/fl-2021-000050-afg,ReliefWeb
+50701,Rwanda: Floods and Windstorm - Apr 2021,past,FL-2021-000049-RWA,Flood,2021-04-28,2021-04-28,2021-06-18,https://reliefweb.int/disaster/fl-2021-000049-rwa,ReliefWeb
+50735,Suriname: Floods - Apr 2021,past,FL-2021-000068-SUR,Flood,2021-04-24,2021-04-24,2021-07-21,https://reliefweb.int/disaster/fl-2021-000068-sur,ReliefWeb
+50699,Tropical Storm Jobo - Apr 2021,past,TC-2021-000036-TZA,Tropical Cyclone,2021-04-21,2021-04-21,2021-05-14,https://reliefweb.int/disaster/tc-2021-000036-tza,ReliefWeb
+50687,Burundi: Floods - Apr 2021,past,FL-2021-000039-BDI,Flood,2021-04-20,2021-04-20,2021-07-02,https://reliefweb.int/disaster/fl-2021-000039-bdi,ReliefWeb
+50727,Guatemala: Floods and Landslides - Apr 2021,past,FL-2021-000078-GTM,Flood,2021-04-18,2021-04-18,2021-12-21,https://reliefweb.int/disaster/fl-2021-000078-gtm,ReliefWeb
+50691,Yemen: Floods - Apr 2021,past,FL-2021-000043-YEM,Flood,2021-04-15,2021-04-15,2021-06-04,https://reliefweb.int/disaster/fl-2021-000043-yem,ReliefWeb
+50676,Typhoon Surigae - Apr 2021,past,TC-2021-000040-PLW,Tropical Cyclone,2021-04-13,2021-04-13,2021-06-18,https://reliefweb.int/disaster/tc-2021-000040-plw,ReliefWeb
+50685,Kenya: Floods - Apr 2021,past,FL-2021-000038-KEN,Flood,2021-04-07,2021-04-07,2021-07-02,https://reliefweb.int/disaster/fl-2021-000038-ken,ReliefWeb
+50664,Tropical Cyclone Seroja - Apr 2021,past,TC-2021-000033-IDN,Tropical Cyclone,2021-04-04,2021-04-04,2021-05-25,https://reliefweb.int/disaster/tc-2021-000033-idn,ReliefWeb
+50677,Pakistan: Drought - 2021-2022,past,DR-2021-000064-PAK,Drought,2021-04-02,2021-04-02,2022-07-28,https://reliefweb.int/disaster/dr-2021-000064-pak,ReliefWeb
+50659,Timor-Leste: Flash Floods - Mar 2021,past,FF-2021-000032-TLS,Flash Flood,2021-03-29,2021-03-29,2024-10-23,https://reliefweb.int/disaster/ff-2021-000032-tls,ReliefWeb
+50652,Bangladesh: Cox’s Bazar Camp Settlement Fire - Mar 2021,past,FR-2021-000027-BGD,Fire,2021-03-22,2021-03-22,2022-04-13,https://reliefweb.int/disaster/fr-2021-000027-bgd,ReliefWeb
+50647,Mongolia: Sandstorm - Mar 2021,past,ST-2021-000024-MNG,Severe Local Storm,2021-03-14,2021-03-14,2021-05-18,https://reliefweb.int/disaster/st-2021-000024-mng,ReliefWeb
+50630,Equatorial Guinea: Bata Explosions - Mar 2021,past,AC-2021-000020-GNQ,Technological Disaster,2021-03-07,2021-03-07,2021-06-09,https://reliefweb.int/disaster/ac-2021-000020-gnq,ReliefWeb
+50643,Algeria: Floods - Mar 2021,past,FL-2021-000023-DZA,Flood,2021-03-06,2021-03-06,2021-05-18,https://reliefweb.int/disaster/fl-2021-000023-dza,ReliefWeb
+50703,Kenya: Dengue Outbreak - May 2021,past,EP-2021-000047-KEN,Epidemic,2021-03-01,2021-03-01,2021-06-18,https://reliefweb.int/disaster/ep-2021-000047-ken,ReliefWeb
+50617,Iran: Earthquake - Feb 2021,past,EQ-2021-000018-IRN,Earthquake,2021-02-17,2021-02-17,2021-04-14,https://reliefweb.int/disaster/eq-2021-000018-irn,ReliefWeb
+50621,Peru: Floods - Feb 2021,past,FL-2021-000019-PER,Flood,2021-02-15,2021-02-15,2021-07-14,https://reliefweb.int/disaster/fl-2021-000019,ReliefWeb
+50594,DR Congo: Ebola Outbreak - Feb 2021,past,EP-2021-000014-COD,Epidemic,2021-02-07,2021-02-07,2021-05-04,https://reliefweb.int/disaster/ep-2021-000014-cod,ReliefWeb
+50620,Afghanistan: Drought - 2021-2025,ongoing,DR-2021-000022-AFG,Drought,2021-02-01,2021-02-01,2025-08-05,https://reliefweb.int/disaster/dr-2021-000022-afg,ReliefWeb
+50599,Guinea: Ebola Outbreak - Jan 2021,past,EP-2021-000016-GIN,Epidemic,2021-01-28,2021-01-28,2021-06-21,https://reliefweb.int/disaster/ep-2021-000016-gin,ReliefWeb
+50579,Syria: Floods - Jan 2021,past,FL-2021-000007-SYR,Flood,2021-01-18,2021-01-18,2021-05-06,https://reliefweb.int/disaster/fl-2021-000007-syr,ReliefWeb
+50575,Tropical Cyclone Eloise - Jan 2021,past,TC-2021-000008-MOZ,Tropical Cyclone,2021-01-17,2021-01-17,2021-06-25,https://reliefweb.int/disaster/tc-2021-000008-moz,ReliefWeb
+50573,Indonesia: Earthquake - Jan 2021,past,EQ-2021-000003-IDN,Earthquake,2021-01-15,2021-01-15,2021-04-14,https://reliefweb.int/disaster/eq-2021-000003-idn,ReliefWeb
+50574,Indonesia: Floods and Landslides - Jan 2021,past,FL-2021-000005-IDN,Flood,2021-01-04,2021-01-04,2021-07-08,https://reliefweb.int/disaster/fl-2021-000005-idn,ReliefWeb
+50560,Malaysia: Floods - Jan 2021,past,FL-2021-000001-MYS,Flood,2021-01-01,2021-01-01,2021-02-23,https://reliefweb.int/disaster/fl-2021-000001-mys,ReliefWeb
+50641,St Vincent & the Grenadines: La Soufrière Volcano - Dec 2020,past,VO-2020-000244-VCT,Volcano,2020-12-29,2020-12-29,2021-10-01,https://reliefweb.int/disaster/vo-2020-000244-vct,ReliefWeb
+50628,Zambia: Floods - Dec 2020,past,FF-2020-000240-ZMB,Flash Flood,2020-12-26,2020-12-26,2021-05-04,https://reliefweb.int/disaster/ff-2020-000240-zmb,ReliefWeb
+50539,Tropical Cyclone Yasa - Dec 2020,past,TC-2020-000238-FJI,Tropical Cyclone,2020-12-17,2020-12-17,2021-05-06,https://reliefweb.int/disaster/tc-2020-000238-fji,ReliefWeb
+50536,Sri Lanka: Floods - Dec 2020,past,FL-2020-000237-LKA,Flood,2020-12-02,2020-12-02,2021-03-22,https://reliefweb.int/disaster/fl-2020-000237-lka,ReliefWeb
+50532,Indonesia: Ili Lewotolok Volcano - Nov 2020,past,VO-2020-000236-IDN,Volcano,2020-11-27,2020-11-27,2021-03-22,https://reliefweb.int/disaster/vo-2020-000236-idn,ReliefWeb
+50513,Tropical Cyclone Gati - Nov 2020,past,TC-2020-000232-SOM,Tropical Cyclone,2020-11-22,2020-11-22,2021-01-21,https://reliefweb.int/disaster/tc-2020-000232-som,ReliefWeb
+50506,Hurricane Iota - Nov 2020,past,TC-2020-000227-NIC,Tropical Cyclone,2020-11-15,2020-11-15,2021-05-06,https://reliefweb.int/disaster/tc-2020-000227-nic,ReliefWeb
+50537,Colombia: Floods and Landslides - Nov 2020,past,FL-2020-000242-COL,Flood,2020-11-14,2020-11-14,2022-02-21,https://reliefweb.int/disaster/fl-2020-000242-col,ReliefWeb
+50498,Typhoon Vamco - Nov 2020,past,TC-2020-000225-PHL,Tropical Cyclone,2020-11-10,2020-11-10,2021-05-06,https://reliefweb.int/disaster/tc-2020-000225-phl,ReliefWeb
+50487,Hurricane Eta - Nov 2020,past,TC-2020-000220-HND,Tropical Cyclone,2020-11-02,2020-11-02,2021-11-17,https://reliefweb.int/disaster/tc-2020-000220-hnd,ReliefWeb
+50481,Typhoon Goni - Oct 2020,past,TC-2020-000214-PHL,Tropical Cyclone,2020-10-28,2020-10-28,2021-11-12,https://reliefweb.int/disaster/tc-2020-000214-phl,ReliefWeb
+50494,Somalia: Flash Floods - Oct 2020,past,FF-2020-000221-SOM,Flood,2020-10-24,2020-10-24,2020-12-28,https://reliefweb.int/disaster/ff-2020-000221-som,ReliefWeb
+50474,Typhoon Molave - Oct 2020,past,FL-2020-000211-VNM,Tropical Cyclone,2020-10-24,2020-10-24,2021-04-14,https://reliefweb.int/disaster/fl-2020-000211-vnm,ReliefWeb
+50489,Saint Vincent and the Grenadines: Dengue Outbreak - Oct 2020,past,EP-2020-000217-VCT,Epidemic,2020-10-20,2020-10-20,2020-12-02,https://reliefweb.int/disaster/ep-2020-000217-vct,ReliefWeb
+50460,Syria: Wild Fires - Oct 2020,past,FR-2020-000208-SYR,Wild Fire,2020-10-08,2020-10-08,2020-12-08,https://reliefweb.int/disaster/fr-2020-000208-syr,ReliefWeb
+50470,Lao PDR: Floods and Landslides - Oct 2020,past,FL-2020-000213-LAO,Flood,2020-10-07,2020-10-07,2020-12-22,https://reliefweb.int/disaster/fl-2020-000213-lao,ReliefWeb
+50461,DR Congo: Floods - Oct 2020,past,FL-2020-000206-COD,Flood,2020-10-02,2020-10-02,2020-12-28,https://reliefweb.int/disaster/fl-2020-000206-cod,ReliefWeb
+50466,Cambodia: Floods - Oct 2020,past,FL-2020-000212-KHM,Flood,2020-10-01,2020-10-01,2021-02-25,https://reliefweb.int/disaster/fl-2020-000212-khm,ReliefWeb
+50452,Ecuador: Sangay Volcano - Sep 2020,past,VO-2020-000205-ECU,Volcano,2020-09-20,2020-09-20,2020-12-02,https://reliefweb.int/disaster/vo-2020-000205-ecu,ReliefWeb
+50449,Viet Nam: Floods and Landslides - Sep 2020,past,FL-2020-000210-VNM,Flood,2020-09-16,2020-09-16,2021-05-06,https://reliefweb.int/disaster/fl-2020-000210-vnm,ReliefWeb
+50455,Tunisia: Flash Floods - Sep 2020,past,FF-2020-000204-TUN,Flash Flood,2020-09-12,2020-09-12,2020-11-06,https://reliefweb.int/disaster/ff-2020-000204-tun,ReliefWeb
+50440,Senegal: Floods - Sep 2020,past,FL-2020-000198-SEN,Flood,2020-09-07,2020-09-07,2020-12-02,https://reliefweb.int/disaster/fl-2020-000198-sen,ReliefWeb
+50443,Guinea: Floods - Sep 2020,past,FL-2020-000202-GIN,Flood,2020-09-06,2020-09-06,2020-12-02,https://reliefweb.int/disaster/fl-2020-000202-gin,ReliefWeb
+50438,Burkina Faso: Floods - Sep 2020,past,FL-2020-000200-BFA,Flood,2020-09-05,2020-09-05,2020-12-02,https://reliefweb.int/disaster/fl-2020-000200-bfa,ReliefWeb
+50441,Mauritania: Floods - Sep 2020,past,FL-2020-000199-MRT,Flood,2020-09-01,2020-09-01,2020-12-02,https://reliefweb.int/disaster/fl-2020-000199-mrt,ReliefWeb
+50488,Saint Lucia: Dengue Outbreak - Aug 2020,past,EP-2020-000216-LCA,Epidemic,2020-08-26,2020-08-26,2020-12-02,https://reliefweb.int/disaster/ep-2020-000216-lca,ReliefWeb
+50451,Afghanistan: Flash Floods - Aug 2020,past,FF-2020-000191-AFG,Flash Flood,2020-08-25,2020-08-25,2020-12-22,https://reliefweb.int/disaster/ff-2020-000191-afg,ReliefWeb
+50421,Chad: Floods - Aug 2020,past,FL-2020-000192-TCD,Flood,2020-08-20,2020-08-20,2020-12-08,https://reliefweb.int/disaster/fl-2020-000192-tcd,ReliefWeb
+50435,Yemen: Polio Outbreak - Aug 2020,past,EP-2020-000201-YEM,Epidemic,2020-08-14,2020-08-14,2024-06-10,https://reliefweb.int/disaster/ep-2020-000201-yem,ReliefWeb
+50399,Sudan: Polio Outbreak - Aug 2020,past,EP-2020-000129-SDN,Epidemic,2020-08-09,2020-08-09,2021-05-24,https://reliefweb.int/disaster/ep-2020-000129-sdn,ReliefWeb
+50420,Algeria: Earthquake - Aug 2020,past,EQ-2020-000188-DZA,Earthquake,2020-08-07,2020-08-07,2020-11-06,https://reliefweb.int/disaster/eq-2020-000188-dza,ReliefWeb
+50406,South Sudan: Floods - Aug 2020,past,FL-2020-000193-SSD,Flood,2020-08-07,2020-08-07,2021-05-06,https://reliefweb.int/disaster/fl-2020-000193-ssd,ReliefWeb
+50388,Mauritius: MV Wakashio Oil Spill - Aug 2020,past,AC-2020-000180-MUS,Technological Disaster,2020-08-07,2020-08-07,2020-11-13,https://reliefweb.int/disaster/ac-2020-000180-mus,ReliefWeb
+50412,Pakistan: Floods and Landslides - Aug 2020,past,FL-2020-000185-PAK,Flood,2020-08-06,2020-08-06,2021-01-18,https://reliefweb.int/disaster/fl-2020-000185-pak-0,ReliefWeb
+50384,Lebanon: Beirut Port Explosions - Aug 2020,past,OT-2020-000177-LBN,Technological Disaster,2020-08-04,2020-08-04,2022-04-09,https://reliefweb.int/disaster/ot-2020-000177-lbn,ReliefWeb
+50423,Cameroon: Floods - Aug 2020,past,FL-2020-000195-CMR,Flood,2020-08-01,2020-08-01,2020-12-31,https://reliefweb.int/disaster/fl-2020-000195-cmr,ReliefWeb
+50395,Georgia: Floods - Jul 2020,past,FL-2020-000175-GEO,Flood,2020-07-29,2020-07-29,2021-04-02,https://reliefweb.int/disaster/fl-2020-000175-geo,ReliefWeb
+50382,Sudan: Floods - Jul 2020,past,FL-2020-000176-SDN,Flood,2020-07-29,2020-07-29,2021-10-11,https://reliefweb.int/disaster/fl-2020-000176-sdn,ReliefWeb
+50404,Nigeria: Floods - Jul 2020,past,FL-2020-000196-NGA,Flood,2020-07-25,2020-07-25,2020-12-31,https://reliefweb.int/disaster/fl-2020-000196-nga,ReliefWeb
+50375,Myanmar: Floods and Landslides - Jun 2020,past,FL-2020-000172-MMR,Flood,2020-07-23,2020-07-23,2020-10-26,https://reliefweb.int/disaster/fl-2020-000172-mmr,ReliefWeb
+50403,Niger: Floods - Jul 2020,past,FL-2020-000190-NER,Flood,2020-07-21,2020-07-21,2020-12-02,https://reliefweb.int/disaster/fl-2020-000190-ner,ReliefWeb
+50690,Armenia: Hail Storm - Jul 2020,past,FL-2020-000171-ARM,Severe Local Storm,2020-07-13,2020-07-13,2021-05-18,https://reliefweb.int/disaster/fl-2020-000171-arm,ReliefWeb
+50355,Nepal: Floods and Landslides - Jul 2020,past,FL-2020-000165-NPL,Flood,2020-07-03,2020-07-03,2020-10-20,https://reliefweb.int/disaster/fl-2020-000165-npl,ReliefWeb
+50344,Bangladesh: Floods and Landslides - Jul 2020,past,FL-2020-000161-BGD,Flood,2020-07-01,2020-07-01,2020-12-28,https://reliefweb.int/disaster/fl-2020-000161-bgd,ReliefWeb
+50337,India: Floods and Landslides - Jul 2020,past,FL-2020-000164-IND,Flood,2020-07-01,2020-07-01,2020-11-12,https://reliefweb.int/disaster/fl-2020-000164-ind,ReliefWeb
+50363,Serbia: Floods - Jun 2020,past,FF-2020-000158-SRB,Flood,2020-06-22,2020-06-22,2020-10-22,https://reliefweb.int/disaster/ff-2020-000158-srb,ReliefWeb
+50351,Bosnia and Herzegovina: Floods and Landslides - Jun 2020,past,FF-2020-000153-BIH,Flood,2020-06-22,2020-06-22,2020-09-09,https://reliefweb.int/disaster/ff-2020-000153-bih,ReliefWeb
+50335,Ukraine: Floods - Jun 2020,past,FF-2020-000156-UKR,Flood,2020-06-22,2020-06-22,2020-09-18,https://reliefweb.int/disaster/ff-2020-000156-ukr,ReliefWeb
+50340,Cote d'Ivoire: Floods and Landslides - Jun 2020,past,FL-2020-000154-CIV,Flood,2020-06-17,2020-06-17,2020-11-06,https://reliefweb.int/disaster/fl-2020-000154-civ,ReliefWeb
+50370,Mongolia: Flash Floods - Jun 2020,past,FF-2020-000168-MNG,Flash Flood,2020-06-17,2020-06-17,2020-09-18,https://reliefweb.int/disaster/ff-2020-000168-mng,ReliefWeb
+50316,Tropical Cyclone Cristobal - Jun 2020,past,TC-2020-000146-SLV,Tropical Cyclone,2020-06-03,2020-06-03,2020-07-30,https://reliefweb.int/disaster/tc-2020-000146-slv,ReliefWeb
+50314,DR Congo: Ebola Outbreak - Jun 2020,past,EP-2020-000144-COD,Epidemic,2020-06-01,2020-06-01,2020-12-27,https://reliefweb.int/disaster/ep-2020-000144-cod,ReliefWeb
+50312,Tropical Cyclone Amanda - May 2020,past,TC-2020-000142-SLV,Tropical Cyclone,2020-05-31,2020-05-31,2020-07-30,https://reliefweb.int/disaster/tc-2020-000142-slv,ReliefWeb
+50319,Cuba: Severe Local Storm - May 2020,past,SS-2020-000143-CUB,Severe Local Storm,2020-05-25,2020-05-25,2020-09-09,https://reliefweb.int/disaster/ss-2020-000143-cub,ReliefWeb
+50333,Indonesia: Floods and Landslides - May 2020,past,FF-2020-000140-IDN,Flood,2020-05-21,2020-05-21,2021-01-18,https://reliefweb.int/disaster/ff-2020-000140-idn,ReliefWeb
+50292,Tropical Cyclone Amphan - May 2020,past,TC-2020-000136-MMR,Tropical Cyclone,2020-05-16,2020-05-16,2021-03-22,https://reliefweb.int/disaster/tc-2020-000136-mmr,ReliefWeb
+50304,Tajikistan: Floods and Mudslides - May 2020,past,FF-2020-000138-TJK,Flood,2020-05-14,2020-05-14,2020-07-30,https://reliefweb.int/disaster/ff-2020-000138-tjk,ReliefWeb
+50288,Typhoon Vongfong - May 2020,past,TC-2020-000134-PHL,Tropical Cyclone,2020-05-11,2020-05-11,2020-06-11,https://reliefweb.int/disaster/tc-2020-000134-phl,ReliefWeb
+50285,Uganda: Floods and Landslides - May 2020,past,FL-2020-000132-UGA,Flood,2020-05-04,2020-05-04,2020-12-10,https://reliefweb.int/disaster/fl-2020-000132-uga,ReliefWeb
+50286,Tanzania: Floods - Apr 2020,past,FL-2020-000125-TZA,Flash Flood,2020-04-24,2020-04-24,2020-09-08,https://reliefweb.int/disaster/fl-2020-000125-tza,ReliefWeb
+50282,Ethiopia: Floods - Apr 2020,past,FL-2020-000126-ETH,Flood,2020-04-24,2020-04-24,2021-01-21,https://reliefweb.int/disaster/fl-2020-000126-eth,ReliefWeb
+50234,Somalia: Flash Floods - Apr 2020,past,FF-2020-000055-SOM,Flash Flood,2020-04-23,2020-04-23,2020-11-06,https://reliefweb.int/disaster/ff-2020-000055-som,ReliefWeb
+50259,Kenya: Floods and Landslides - Apr 2020,past,FL-2020-000128-KEN,Flood,2020-04-17,2020-04-17,2020-11-16,https://reliefweb.int/disaster/fl-2020-000128-ken,ReliefWeb
+50209,DR Congo: Floods - Apr 2020,past,FL-2020-000052-COD,Flood,2020-04-16,2020-04-16,2020-07-17,https://reliefweb.int/disaster/fl-2020-000052-cod,ReliefWeb
+50224,Burundi: Floods and Landslides - Apr 2020,past,FL-2020-000054-BDI,Flood,2020-04-13,2020-04-13,2020-07-17,https://reliefweb.int/disaster/fl-2020-000054-bdi,ReliefWeb
+50188,Tropical Cyclone Harold - Apr 2020,past,TC-2020-000049-VUT,Tropical Cyclone,2020-04-05,2020-04-05,2020-09-30,https://reliefweb.int/disaster/tc-2020-000049-vut,ReliefWeb
+50194,Afghanistan: Floods - Mar 2020,past,FL-2020-000050-AFG,Flood,2020-03-28,2020-03-28,2020-10-02,https://reliefweb.int/disaster/fl-2020-000050-afg,ReliefWeb
+50173,Yemen: Floods - Mar 2020,past,FF-2020-000123-YEM,Flash Flood,2020-03-24,2020-03-24,2020-11-06,https://reliefweb.int/disaster/ff-2020-000123-yem,ReliefWeb
+50153,Egypt: Floods - Mar 2020,past,FL-2020-000038-EGY,Flood,2020-03-11,2020-03-11,2020-05-14,https://reliefweb.int/disaster/fl-2020-000038-egy,ReliefWeb
+50138,Iran: Locust Infestation - Mar 2020,past,IN-2020-000041-IRN,Insect Infestation,2020-03-10,2020-03-10,2020-08-06,https://reliefweb.int/disaster/2020-000041-irn,ReliefWeb
+50283,Zimbabwe: Malaria Outbreak - Mar 2020,past,EP-2020-000127-ZWE,Epidemic,2020-03-08,2020-03-08,2020-07-30,https://reliefweb.int/disaster/ep-2020-000127-zwe,ReliefWeb
+50083,Sri Lanka: Drought - Mar 2020,past,DR-2020-000122-LKA,Drought,2020-03-05,2020-03-05,2020-05-26,https://reliefweb.int/disaster/dr-2020-000122-lka,ReliefWeb
+50004,Bolivia: Floods - Feb 2020,past,FL-2019-000034-BOL,Flood,2020-02-09,2020-02-09,2020-03-26,https://reliefweb.int/disaster/fl-2019-000034-bol,ReliefWeb
+49703,South Asia: Locust Infestation - Feb 2020,past,IN-2020-000035-PAK,Insect Infestation,2020-02-01,2020-02-01,2020-11-30,https://reliefweb.int/taxonomy/term/49703,ReliefWeb
+49918,Tanzania: Floods - Jan 2020,past,FL-2020-000029-TZA,Flood,2020-01-27,2020-01-27,2020-03-11,https://reliefweb.int/disaster/fl-2020-000029-tza,ReliefWeb
+49873,Central African Republic: Measles Outbreak - Jan 2020,past,EP-2020-000120-CAF,Epidemic,2020-01-24,2020-01-24,2021-07-02,https://reliefweb.int/disaster/ep-2020-000120-caf,ReliefWeb
+49858,Madagascar: Floods - Jan 2020,past,FL-2020-000019-MDG,Flood,2020-01-21,2020-01-21,2020-07-27,https://reliefweb.int/disaster/fl-2020-000019-mdg,ReliefWeb
+49929,occupied Palestinian territory: Cold Wave - Jan 2020,past,CW-2020-000026-PSE,Cold Wave,2020-01-18,2020-01-18,2020-03-30,https://reliefweb.int/disaster/cw-2020-000026-pse,ReliefWeb
+49783,Afghanistan: Cold Wave - Jan 2020,past,CW-2020-000008-AFG,Cold Wave,2020-01-13,2020-01-13,2020-03-11,https://reliefweb.int/disaster/cw-2020-000008-afg,ReliefWeb
+49778,Pakistan: Cold Wave - Jan 2020,past,CW-2020-000003-PAK,Cold Wave,2020-01-13,2020-01-13,2020-03-20,https://reliefweb.int/disaster/cw-2020-000003-pak,ReliefWeb
+49763,Philippines: Taal Volcano - Jan 2020,past,VO-2020-000002-PHL,Volcano,2020-01-12,2020-01-12,2020-04-06,https://reliefweb.int/disaster/vo-2020-000002-phl,ReliefWeb
+49823,Iran: Floods - Jan 2020,past,FF-2020-000006-IRN,Flood,2020-01-11,2020-01-11,2020-06-24,https://reliefweb.int/disaster/ff-2020-000006-irn,ReliefWeb
+49818,Mozambique: Floods - Dec 2019,past,FL-2020-000011-MOZ,Flood,2019-12-30,2019-12-30,2020-03-26,https://reliefweb.int/disaster/fl-2020-000011-moz,ReliefWeb
+49693,Tropical Cyclone Sarai - Dec 2019,past,TC-2019-000180-FJI,Tropical Cyclone,2019-12-27,2019-12-27,2020-02-12,https://reliefweb.int/disaster/tc-2019-000180-fji,ReliefWeb
+49678,Typhoon Phanfone - Dec 2019,past,TC-2019-000176-PHL,Tropical Cyclone,2019-12-24,2019-12-24,2020-02-25,https://reliefweb.int/disaster/tc-2019-000176-phl,ReliefWeb
+49698,Yemen: Dengue Outbreak - Dec 2019,past,EP-2019-000178-YEM,Epidemic,2019-12-18,2019-12-18,2020-11-06,https://reliefweb.int/disaster/ep-2019-000178-yem,ReliefWeb
+49668,Indonesia: Floods and Landslides - Dec 2019,past,FL-2019-000181-IDN,Flood,2019-12-16,2019-12-16,2020-06-12,https://reliefweb.int/disaster/fl-2019-000181-idn,ReliefWeb
+49633,Philippines: Earthquake - Dec 2019,past,EQ-2019-000168-PHL,Earthquake,2019-12-15,2019-12-15,2020-11-06,https://reliefweb.int/disaster/eq-2019-000168-phl,ReliefWeb
+49578,Tropical Cyclone Pawan - Dec 2019,past,TC-2019-000165-SOM,Tropical Cyclone,2019-12-06,2019-12-06,2020-02-05,https://reliefweb.int/disaster/tc-2019-000165-som,ReliefWeb
+49713,Rwanda: Floods - Dec 2019,past,FL-2019-000170-RWA,Flood,2019-12-06,2019-12-06,2020-03-16,https://reliefweb.int/disaster/fl-2019-000170-rwa,ReliefWeb
+49603,Burundi: Floods and Landslides - Dec 2019,past,FL-2019-000167-BDI,Flood,2019-12-04,2019-12-04,2020-04-23,https://reliefweb.int/disaster/fl-2019-000167-bdi,ReliefWeb
+49573,Sri Lanka: Floods and Landslides - Dec 2019,past,FL-2019-000171-LKA,Flood,2019-12-01,2019-12-01,2020-01-14,https://reliefweb.int/disaster/fl-2019-000171-lka,ReliefWeb
+49568,Typhoon Kammuri - Nov 2019,past,TC-2019-000159-PHL,Tropical Cyclone,2019-11-30,2019-11-30,2020-02-24,https://reliefweb.int/disaster/tc-2019-000159-phl,ReliefWeb
+49583,Malaysia: Floods and Landslides - Nov 2019,past,FL-2019-000162-MYS,Flood,2019-11-26,2019-11-26,2020-01-08,https://reliefweb.int/disaster/fl-2019-000162-mys,ReliefWeb
+49538,Albania: Earthquake - Nov 2019,past,EQ-2019-000157-ALB,Earthquake,2019-11-26,2019-11-26,2020-05-21,https://reliefweb.int/disaster/eq-2019-000157-alb,ReliefWeb
+49518,Djibouti: Floods - Nov 2019,past,FL-2019-000156-DJI,Flood,2019-11-21,2019-11-21,2020-02-24,https://reliefweb.int/disaster/fl-2019-000156-dji,ReliefWeb
+48828,Mongolia: Dzud - Jan 2020,past,CW-2020-000004-MNG,Cold Wave,2019-11-01,2019-11-01,2020-03-25,https://reliefweb.int/disaster/cw-2020-000004-mng,ReliefWeb
+49428,Tropical Cyclone Matmo/Bulbul - Oct 2019,past,TC-2019-000147-BGD,Tropical Cyclone,2019-11-01,2019-11-01,2020-01-20,https://reliefweb.int/disaster/tc-2019-000147-bgd,ReliefWeb
+49364,El Salvador: Floods - Oct 2019,past,FL-2019-000136-SLV,Flood,2019-10-28,2019-10-28,2019-12-05,https://reliefweb.int/disaster/fl-2019-000136-slv,ReliefWeb
+49333,Kenya: Floods and Landslides - Oct 2019,past,FL-2019-000138-KEN,Flood,2019-10-24,2019-10-24,2020-02-24,https://reliefweb.int/disaster/fl-2019-000138-ken,ReliefWeb
+49293,Somalia: Floods - Oct 2019,past,FL-2019-000133-SOM,Flood,2019-10-18,2019-10-18,2020-03-25,https://reliefweb.int/disaster/fl-2019-000133-som,ReliefWeb
+49283,Philippines: Earthquakes - Oct 2019,past,EQ-2019-000140-PHL,Earthquake,2019-10-17,2019-10-17,2020-10-22,https://reliefweb.int/disaster/eq-2019-000140-phl,ReliefWeb
+49388,Uganda: Floods and Landslides - Oct 2019,past,FL-2019-000163-UGA,Flood,2019-10-17,2019-10-17,2020-02-24,https://reliefweb.int/disaster/fl-2019-000163-uga,ReliefWeb
+49373,Tanzania: Floods - Oct 2019,past,FL-2019-000145-TZA,Flood,2019-10-16,2019-10-16,2020-02-03,https://reliefweb.int/disaster/fl-2019-000145-tza,ReliefWeb
+49263,Pacific: Measles Outbreak - Oct 2019,past,EP-2019-000139-WSM,Epidemic,2019-10-16,2019-10-16,2020-03-13,https://reliefweb.int/disaster/ep-2019-000139-wsm,ReliefWeb
+49488,DR Congo: Floods - Oct 2019,past,FL-2019-000153-COD,Flood,2019-10-15,2019-10-15,2020-02-24,https://reliefweb.int/disaster/fl-2019-000153-cod,ReliefWeb
+49323,Cote d'Ivoire: Floods - Oct 2019,past,FL-2019-000131-CIV,Flood,2019-10-11,2019-10-11,2020-01-21,https://reliefweb.int/disaster/fl-2019-000131-civ,ReliefWeb
+49468,Sudan: Rift Valley Fever Outbreak - Oct 2019,past,EP-2019-000150-SDN,Epidemic,2019-10-10,2019-10-10,2020-03-25,https://reliefweb.int/disaster/ep-2019-000150-sdn,ReliefWeb
+49354,Ghana: Floods - Oct 2019,past,FL-2019-000135-GHA,Flood,2019-10-06,2019-10-06,2020-01-20,https://reliefweb.int/disaster/fl-2019-000135-gha,ReliefWeb
+49543,Republic of Congo: Floods - Oct 2019,past,FL-2019-000160-COG,Flood,2019-10-03,2019-10-03,2020-06-10,https://reliefweb.int/disaster/fl-2019-000160-cog,ReliefWeb
+49398,Horn of Africa: Locust Infestation - Oct 2019,past,IN-2019-000149-ETH,Insect Infestation,2019-10-03,2019-10-03,2022-11-11,https://reliefweb.int/disaster/2019-000149-eth,ReliefWeb
+49243,Cameroon/Chad: Floods - Oct 2019,past,FL-2019-000119-CMR,Flood,2019-10-01,2019-10-01,2020-01-21,https://reliefweb.int/disaster/fl-2019-000119-cmr,ReliefWeb
+49593,Bangladesh: Measles Outbreak - Sep 2019,past,EP-2019-000184-BGD,Epidemic,2019-09-30,2019-09-30,2020-03-25,https://reliefweb.int/disaster/ep-2019-000184-bgd,ReliefWeb
+49153,Pakistan: Earthquake - Sep 2019,past,EQ-2019-000117-PAK,Earthquake,2019-09-24,2019-09-24,2019-12-20,https://reliefweb.int/disaster/eq-2019-000117-pak,ReliefWeb
+49063,Philippines/Malaysia: Polio Outbreak - Sep 2019,past,EP-2019-000110-PHL,Epidemic,2019-09-14,2019-09-14,2020-11-30,https://reliefweb.int/disaster/ep-2019-000110-phl,ReliefWeb
+49193,Senegal: Floods - Sep 2019,past,FL-2019-000118-SEN,Flood,2019-09-10,2019-09-10,2020-01-21,https://reliefweb.int/disaster/fl-2019-000118-sen,ReliefWeb
+48988,Sudan: Cholera Outbreak - Sep 2019,past,EP-2019-000113-SDN,Epidemic,2019-09-09,2019-09-09,2020-02-12,https://reliefweb.int/disaster/ep-2019-000113-sdn,ReliefWeb
+49253,Pakistan: Dengue Outbreak - Sep 2019,past,EP-2019-000123-PAK,Epidemic,2019-09-01,2019-09-01,2020-01-06,https://reliefweb.int/disaster/ep-2019-000123-pak,ReliefWeb
+48958,Thailand: Floods and Landslides - Aug 2019,past,FL-2019-000104-THA,Flood,2019-08-29,2019-08-29,2019-10-10,https://reliefweb.int/disaster/fl-2019-000104-tha,ReliefWeb
+48878,Hurricane Dorian - Aug 2019,past,TC-2019-000095-DOM,Tropical Cyclone,2019-08-27,2019-08-27,2020-02-24,https://reliefweb.int/disaster/tc-2019-000095-dom,ReliefWeb
+48923,Niger: Floods - Aug 2019,past,FL-2019-000101-NER,Flood,2019-08-27,2019-08-27,2020-01-08,https://reliefweb.int/disaster/fl-2019-000101-ner,ReliefWeb
+48893,Bolivia: Wild Fires - Aug 2019,past,WF-2019-000096-BOL,Wild Fire,2019-08-26,2019-08-26,2020-01-07,https://reliefweb.int/disaster/wf-2019-000096-bol,ReliefWeb
+49083,Mauritania: Floods - Aug 2019,past,FL-2019-000108-MRT,Flood,2019-08-26,2019-08-26,2020-01-16,https://reliefweb.int/disaster/fl-2019-000108-mrt,ReliefWeb
+48973,Mali: Floods - Aug 2019,past,FL-2019-000100-MLI,Flood,2019-08-24,2019-08-24,2020-01-09,https://reliefweb.int/disaster/fl-2019-000100-mli,ReliefWeb
+48873,Guatemala: Floods and Landslides - Aug 2019,past,FL-2019-000094-GTM,Flood,2019-08-23,2019-08-23,2020-02-12,https://reliefweb.int/disaster/fl-2019-000094-gtm,ReliefWeb
+48963,Lao PDR: Floods - Aug 2019,past,FL-2019-000103-LAO,Flood,2019-08-22,2019-08-22,2019-11-13,https://reliefweb.int/disaster/fl-2019-000103-lao,ReliefWeb
+48908,Central African Republic: Floods - Aug 2019,past,FL-2019-000098-CAF,Flood,2019-08-19,2019-08-19,2020-01-08,https://reliefweb.int/disaster/fl-2019-000098-caf,ReliefWeb
+49108,Ethiopia: Floods - Aug 2019,past,FL-2019-000116-ETH,Flood,2019-08-11,2019-08-11,2020-03-25,https://reliefweb.int/disaster/fl-2019-000116-eth,ReliefWeb
+49508,Sudan: Dengue Fever Outbreak - Aug 2019,past,EP-2019-000155-SDN,Epidemic,2019-08-08,2019-08-08,2020-03-25,https://reliefweb.int/disaster/ep-2019-000155-sdn,ReliefWeb
+48853,Nigeria: Floods - Aug 2019,past,FL-2019-000093-NGA,Flood,2019-08-04,2019-08-04,2020-01-08,https://reliefweb.int/disaster/fl-2019-000093-nga,ReliefWeb
+48754,Sierra Leone: Floods - Aug 2019,past,FL-2019-000089-SLE,Flood,2019-08-02,2019-08-02,2019-10-09,https://reliefweb.int/disaster/fl-2019-000089-sle,ReliefWeb
+48499,Papua New Guinea: Mt. Manam Volcano - Jun 2019,past,VO-2019-000074-PNG,Volcano,2019-07-28,2019-07-28,2019-10-31,https://reliefweb.int/disaster/vo-2019-000074-png,ReliefWeb
+48693,Philippines: Earthquakes - Jul 2019,past,EQ-2019-000086-PHL,Earthquake,2019-07-27,2019-07-27,2019-10-28,https://reliefweb.int/disaster/eq-2019-000086-phl,ReliefWeb
+48648,Pakistan: Floods and Landslides - Jul 2019,past,FL-2019-000087-PAK,Flood,2019-07-15,2019-07-15,2019-10-25,https://reliefweb.int/disaster/fl-2019-000087-pak,ReliefWeb
+48509,Philippines: Dengue Outbreak - Jul 2019,past,EP-2019-000084-PHL,Epidemic,2019-07-15,2019-07-15,2019-12-23,https://reliefweb.int/disaster/ep-2019-000084-phl,ReliefWeb
+48643,Myanmar: Floods - Jul 2019,past,FL-2019-000081-MMR,Flood,2019-07-14,2019-07-14,2019-11-13,https://reliefweb.int/disaster/fl-2019-000081-mmr,ReliefWeb
+48618,Nepal: Floods and Landslides - Jul 2019,past,FL-2019-000083-NPL,Flood,2019-07-11,2019-07-11,2019-10-01,https://reliefweb.int/disaster/fl-2019-000083-npl,ReliefWeb
+49033,Dominican Republic: Dengue Outbreak - July 2019,past,EP-2019-000106-DOM,Epidemic,2019-07-05,2019-07-05,2019-11-04,https://reliefweb.int/disaster/ep-2019-000106-dom,ReliefWeb
+48534,Sri Lanka: Dengue Outbreak - Jul 2019,past,EP-2019-000141-LKA,Epidemic,2019-07-01,2019-07-01,2020-03-25,https://reliefweb.int/disaster/ep-2019-000141-lka,ReliefWeb
+48614,Hungary: Severe Local Storm - Jun 2019,past,FL-2019-000075-HUN,Severe Local Storm,2019-06-27,2019-06-27,2019-09-20,https://reliefweb.int/disaster/fl-2019-000075-hun,ReliefWeb
+48604,Armenia: Hail Storm - Jun 2019,past,OT-2019-000078-ARM,Severe Local Storm,2019-06-27,2019-06-27,2019-09-11,https://reliefweb.int/disaster/ot-2019-000078-arm,ReliefWeb
+48549,India: Floods and Landslides - Jun 2019,past,FL-2019-000084-IND,Flood,2019-06-26,2019-06-26,2019-12-23,https://reliefweb.int/disaster/fl-2019-000084-ind,ReliefWeb
+48569,Viet Nam: Floods and Landslides - Jun 2019,past,FF-2019-000068-VNM,Flood,2019-06-26,2019-06-26,2019-11-13,https://reliefweb.int/disaster/ff-2019-000068-vnm,ReliefWeb
+48489,Papua New Guinea: Mt. Ulawun Volcano - Jun 2019,past,VO-2019-000118-PNG,Volcano,2019-06-25,2019-06-25,2019-11-01,https://reliefweb.int/disaster/vo-2019-000118-png,ReliefWeb
+48479,Bangladesh: Floods and Landslides - Jun 2019,past,FL-2019-000079-BGD,Flood,2019-06-21,2019-06-21,2020-01-21,https://reliefweb.int/disaster/fl-2019-000079-bgd,ReliefWeb
+48494,Gambia: Windstorm Surge - Jun 2019,past,VW-2019-000069-GMB,Severe Local Storm,2019-06-19,2019-06-19,2019-09-06,https://reliefweb.int/disaster/vw-2019-000069-gmb,ReliefWeb
+48529,Central and Latin America: Dengue Outbreak - Jun 2019,past,EP-2019-000072-HND,Epidemic,2019-06-14,2019-06-14,2020-09-08,https://reliefweb.int/disaster/ep-2019-000072-hnd,ReliefWeb
+48369,Yemen: Floods - Jun 2019,past,FF-2019-000054-YEM,Flood,2019-06-10,2019-06-10,2020-01-21,https://reliefweb.int/disaster/ff-2019-000054-yem,ReliefWeb
+48464,South Sudan: Floods - Jun 2019,past,FL-2019-000062-SSD,Flood,2019-06-07,2019-06-07,2020-03-25,https://reliefweb.int/disaster/fl-2019-000062-ssd,ReliefWeb
+48414,Ethiopia: Cholera Outbreak - Jun 2019,past,EP-2019-000080-ETH,Epidemic,2019-06-06,2019-06-06,2020-11-06,https://reliefweb.int/disaster/ep-2019-000080-eth,ReliefWeb
+48419,Philippines: Floods and Landslides - Jun 2019,past,FL-2019-000120-PHL,Flood,2019-06-06,2019-06-06,2020-01-23,https://reliefweb.int/disaster/fl-2019-000120-phl,ReliefWeb
+49223,Burundi: Cholera Outbreak - Jun 2019,past,EP-2019-000124-BDI,Epidemic,2019-06-05,2019-06-05,2020-01-28,https://reliefweb.int/disaster/ep-2019-000124-bdi,ReliefWeb
+48389,Sudan: Floods - Jun 2019,past,FL-2019-000064-SDN,Flood,2019-06-04,2019-06-04,2020-01-08,https://reliefweb.int/disaster/fl-2019-000064-sdn,ReliefWeb
+48454,Uganda: Floods and Landslides - Jun 2019,past,FL-2019-000067-UGA,Flood,2019-06-04,2019-06-04,2019-09-11,https://reliefweb.int/disaster/fl-2019-000067-uga,ReliefWeb
+48404,Serbia: Floods - Jun 2019,past,FL-2019-000052-SRB,Flood,2019-06-03,2019-06-03,2019-09-11,https://reliefweb.int/disaster/fl-2019-000052-srb,ReliefWeb
+48424,Tajikistan: Floods and Mudslides - Jun 2019,past,FL-2019-000058-TJK,Flood,2019-06-01,2019-06-01,2019-08-15,https://reliefweb.int/disaster/fl-2019-000058-tjk,ReliefWeb
+48309,Libya: Floods - May 2019,past,FL-2019-000051-LBY,Flood,2019-05-28,2019-05-28,2019-07-03,https://reliefweb.int/disaster/fl-2019-000051-lby,ReliefWeb
+48354,Central African Republic: Polio Outbreak - May 2019,past,EP-2019-000053-CAF,Epidemic,2019-05-24,2019-05-24,2020-03-10,https://reliefweb.int/disaster/ep-2019-000053-caf,ReliefWeb
+48208,Pakistan: Polio Outbreak - May 2019,past,EP-2019-000116-PAK,Epidemic,2019-05-14,2019-05-14,2021-02-08,https://reliefweb.int/disaster/ep-2019-000116-pak,ReliefWeb
+48263,Georgia: Floods - May 2019,past,FL-2019-000047-GEO,Flood,2019-05-12,2019-05-12,2019-07-03,https://reliefweb.int/disaster/fl-2019-000047-geo,ReliefWeb
+48268,Tanzania: Floods - May 2019,past,FL-2019-000048-TZA,Flood,2019-05-08,2019-05-08,2019-07-03,https://reliefweb.int/disaster/fl-2019-000048-tza,ReliefWeb
+48409,Burundi: Malaria Outbreak - May 2019,past,EP-2019-000060-BDI,Epidemic,2019-05-05,2019-05-05,2020-07-17,https://reliefweb.int/disaster/ep-2019-000060-bdi,ReliefWeb
+48168,DPR Korea: Drought - Apr 2019,past,DR-2019-000042-PRK,Drought,2019-04-30,2019-04-30,2019-10-09,https://reliefweb.int/disaster/dr-2019-000042-prk,ReliefWeb
+48113,Tropical Cyclone Fani - Apr 2019,past,TC-2019-000041-IND,Tropical Cyclone,2019-04-28,2019-04-28,2019-07-24,https://reliefweb.int/disaster/tc-2019-000041-ind,ReliefWeb
+48078,Tropical Cyclone Kenneth - Apr 2019,past,TC-2019-000038-MOZ,Tropical Cyclone,2019-04-23,2019-04-23,2020-10-20,https://reliefweb.int/disaster/tc-2019-000038-moz,ReliefWeb
+47958,Syria: Floods - Mar 2019,past,FL-2019-000031-SYR,Flood,2019-03-31,2019-03-31,2019-07-03,https://reliefweb.int/disaster/fl-2019-000031-syr,ReliefWeb
+47878,Mozambique: Cholera Outbreak - Mar 2019,past,EP-2019-000026-MOZ,Epidemic,2019-03-27,2019-03-27,2019-07-30,https://reliefweb.int/disaster/ep-2019-000026-moz,ReliefWeb
+47698,Colombia: Floods and Landslides - Mar 2019,past,FL-2019-000020-COL,Flood,2019-03-26,2019-03-26,2019-09-11,https://reliefweb.int/disaster/fl-2019-000020-col,ReliefWeb
+47913,Iraq: Floods - Mar 2019,past,FL-2019-000030-IRQ,Flood,2019-03-23,2019-03-23,2019-06-28,https://reliefweb.int/disaster/fl-2019-000030-irq,ReliefWeb
+47833,Iran: Floods - Mar 2019,past,FL-2019-000022-IRN,Flood,2019-03-19,2019-03-19,2019-12-04,https://reliefweb.int/disaster/fl-2019-000022-irn,ReliefWeb
+48098,Indonesia: Floods and Landslides in Papua Province - Mar 2019,past,FF-2019-000029-IDN,Flash Flood,2019-03-16,2019-03-16,2019-07-03,https://reliefweb.int/disaster/ff-2019-000029-idn,ReliefWeb
+47733,Tropical Cyclone Idai - Mar 2019,past,TC-2019-000021-MOZ,Tropical Cyclone,2019-03-06,2019-03-06,2020-11-12,https://reliefweb.int/disaster/tc-2019-000021-moz,ReliefWeb
+47748,Southeast Asia: Drought - 2019-2020,past,DR-2019-000113-PHL,Drought,2019-03-05,2019-03-05,2020-07-15,https://reliefweb.int/disaster/dr-2019-000113-phl,ReliefWeb
+47683,Afghanistan: Flash Floods - Mar 2019,past,FF-2019-000018-AFG,Flash Flood,2019-03-01,2019-03-01,2019-06-28,https://reliefweb.int/disaster/ff-2019-000018-afg,ReliefWeb
+47983,Bolivia: Floods - Feb 2019,past,FL-2019-000032-BOL,Flood,2019-02-27,2019-02-27,2019-05-28,https://reliefweb.int/disaster/fl-2019-000032-bol,ReliefWeb
+47918,Paraguay: Floods - Mar 2019,past,FL-2019-000033-PRY,Flood,2019-02-13,2019-02-13,2019-09-11,https://reliefweb.int/disaster/fl-2019-000033-pry,ReliefWeb
+47533,Peru: Floods and Landslides - Feb 2019,past,FL-2019-000015-PER,Flood,2019-02-13,2019-02-13,2019-06-12,https://reliefweb.int/disaster/fl-2019-000015,ReliefWeb
+47508,Moldova: Cold Wave - Jan 2019,past,CW-2019-000013-MDA,Cold Wave,2019-02-06,2019-02-06,2019-03-18,https://reliefweb.int/disaster/cw-2019-000013-mda,ReliefWeb
+47523,Philippines: Measles Outbreak - Feb 2019,past,EP-2019-000112-PHL,Epidemic,2019-02-06,2019-02-06,2020-09-11,https://reliefweb.int/disaster/ep-2019-000112-phl,ReliefWeb
+48038,Sri Lanka: Drought - Jan 2019,past,DR-2019-000034-LKA,Drought,2019-01-27,2019-01-27,2019-10-25,https://reliefweb.int/disaster/dr-2019-000034-lka,ReliefWeb
+47458,Cuba: Severe Local Storm - Jan 2019,past,ST-2019-000111-CUB,Severe Local Storm,2019-01-27,2019-01-27,2019-06-12,https://reliefweb.int/disaster/st-2019-000111-cub,ReliefWeb
+47434,Argentina: Floods - Jan 2019,past,FL-2019-000009-ARG,Flood,2019-01-23,2019-01-23,2019-03-19,https://reliefweb.int/disaster/fl-2019-000009-arg,ReliefWeb
+48163,Kenya: Cholera Outbreak - Jan 2019,past,EP-2019-000109-KEN,Epidemic,2019-01-22,2019-01-22,2020-03-10,https://reliefweb.int/disaster/ep-2019-000109-ken,ReliefWeb
+47534,Malawi: Floods - Jan 2019,past,FL-2019-000014-MWI,Flood,2019-01-22,2019-01-22,2019-06-12,https://reliefweb.int/disaster/fl-2019-000014-mwi,ReliefWeb
+47453,Nigeria: Lassa Fever Outbreak - Jan 2019,past,EP-2019-000012-NGA,Epidemic,2019-01-21,2019-01-21,2020-09-25,https://reliefweb.int/disaster/ep-2019-000012-nga,ReliefWeb
+47344,Tropical Depression Amang - Jan 2019,past,EC-2019-000006-PHL,Tropical Cyclone,2019-01-18,2019-01-18,2019-02-05,https://reliefweb.int/disaster/ec-2019-000006-phl,ReliefWeb
+47483,Algeria: Cold Wave - Jan 2019,past,CW-2019-000010-DZA,Cold Wave,2019-01-11,2019-01-11,2019-03-06,https://reliefweb.int/disaster/cw-2019-000010-dza,ReliefWeb
+47713,Ukraine: Measles Outbreak - Jan 2019,past,EP-2019-000017-UKR,Epidemic,2019-01-07,2019-01-07,2019-04-23,https://reliefweb.int/disaster/ep-2019-000017-ukr,ReliefWeb
+47314,Middle East: Floods and Cold Wave - Dec 2018,past,ST-2019-000002-LBN,Severe Local Storm,2019-01-07,2019-01-07,2019-03-26,https://reliefweb.int/disaster/st-2019-000002-lbn,ReliefWeb
+47224,Tropical Depression Usman - Dec 2018,past,EC-2018-000426-PHL,Tropical Cyclone,2018-12-25,2018-12-25,2019-03-05,https://reliefweb.int/disaster/ec-2018-000426-phl,ReliefWeb
+47703,South Sudan: Measles Outbreak - Dec 2018,past,EP-2018-000430-SSD,Epidemic,2018-12-23,2018-12-23,2021-09-09,https://reliefweb.int/disaster/ep-2018-000430-ssd,ReliefWeb
+47214,Sri Lanka: Floods - Dec 2018,past,FL-2018-000425-LKA,Flood,2018-12-22,2018-12-22,2019-01-29,https://reliefweb.int/disaster/fl-2018-000425-lka,ReliefWeb
+47209,Indonesia: Tsunami - Dec 2018,past,TS-2018-000423-IDN,Tsunami,2018-12-22,2018-12-22,2019-03-20,https://reliefweb.int/disaster/ts-2018-000423-idn,ReliefWeb
+47463,Southern Africa: Drought - 2018-2022,past,DR-2018-000429-ZWE,Drought,2018-11-26,2018-11-26,2023-02-01,https://reliefweb.int/disaster/dr-2018-000429-zwe,ReliefWeb
+47058,Iraq: Floods - Nov 2018,past,FL-2018-000414-IRQ,Flood,2018-11-22,2018-11-22,2019-01-30,https://reliefweb.int/disaster/fl-2018-000414-irq,ReliefWeb
+47294,India: Floods - Nov 2018,past,TC-2018-000413-IND,Flood,2018-11-16,2018-11-16,2019-02-14,https://reliefweb.int/disaster/tc-2018-000413-ind,ReliefWeb
+47028,Madagascar: Measles Outbreak - Oct 2018,past,EP-2018-000417-MDG,Epidemic,2018-10-26,2018-10-26,2019-06-12,https://reliefweb.int/disaster/ep-2018-000417-mdg,ReliefWeb
+46903,Paraguay: Floods - Nov 2018,past,FL-2018-000419-PRY,Flood,2018-10-26,2018-10-26,2019-01-30,https://reliefweb.int/disaster/fl-2018-000419-pry,ReliefWeb
+47589,Pacific: Dengue Outbreak - Oct 2018,past,EP-2018-000431-PLW,Epidemic,2018-10-25,2018-10-25,2020-04-06,https://reliefweb.int/disaster/ep-2018-000431-plw,ReliefWeb
+46963,Russian Federation: Floods - Oct 2018,past,FL-2018-000360-RUS,Flood,2018-10-24,2018-10-24,2018-12-17,https://reliefweb.int/disaster/fl-2018-000360-rus,ReliefWeb
+46838,Trinidad and Tobago: Floods - Oct 2018,past,FL-2018-000194-TTO,Flood,2018-10-18,2018-10-18,2018-12-20,https://reliefweb.int/disaster/fl-2018-000194-tto,ReliefWeb
+46818,Indonesia: Floods and Landslides - Oct 2018,past,FL-2019-000011-IDN,Flood,2018-10-13,2018-10-13,2019-04-26,https://reliefweb.int/disaster/fl-2019-000011-idn,ReliefWeb
+46769,Tropical Cyclone Luban - Oct 2018,past,TC-2018-000163-YEM,Tropical Cyclone,2018-10-10,2018-10-10,2019-01-30,https://reliefweb.int/disaster/tc-2018-000163-yem,ReliefWeb
+46714,Haiti: Earthquake - Oct 2018,past,EQ-2018-000160-HTI,Earthquake,2018-10-07,2018-10-07,2018-11-27,https://reliefweb.int/disaster/eq-2018-000160-hti,ReliefWeb
+46734,Honduras: Floods - Oct 2018,past,FL-2018-000164-HND,Flood,2018-10-05,2018-10-05,2018-12-04,https://reliefweb.int/disaster/fl-2018-000164-hnd,ReliefWeb
+46794,Costa Rica: Floods - Oct 2018,past,FL-2018-000165-CRI,Flood,2018-10-05,2018-10-05,2018-12-04,https://reliefweb.int/disaster/fl-2018-000165-cri,ReliefWeb
+46739,El Salvador: Floods - Oct 2018,past,TC-2018-000167-SLV,Flood,2018-10-05,2018-10-05,2018-12-04,https://reliefweb.int/disaster/tc-2018-000167-slv,ReliefWeb
+46669,Indonesia: Tsunami/Earthquakes - Sep 2018,past,EQ-2018-000156-IDN,Tsunami,2018-09-28,2018-09-28,2019-02-14,https://reliefweb.int/disaster/eq-2018-000156-idn,ReliefWeb
+46699,Tunisia: Flash Floods - Sep 2018,past,FF-2018-000158-TUN,Flash Flood,2018-09-22,2018-09-22,2018-11-08,https://reliefweb.int/disaster/ff-2018-000158-tun,ReliefWeb
+46689,Madagascar: Plague Outbreak - Sep 2018,past,EP-2018-000418-MDG,Epidemic,2018-09-21,2018-09-21,2019-04-23,https://reliefweb.int/disaster/ep-2018-000418-mdg,ReliefWeb
+46539,Typhoon Mangkhut - Sep 2018,past,TC-2018-000149-PHL,Tropical Cyclone,2018-09-07,2018-09-07,2019-06-12,https://reliefweb.int/disaster/tc-2018-000149-phl,ReliefWeb
+46549,Zimbabwe: Cholera Outbreak - Sep 2018,past,EP-2018-000150-ZWE,Epidemic,2018-09-06,2018-09-06,2019-06-25,https://reliefweb.int/disaster/ep-2018-000150-zwe,ReliefWeb
+46674,Pakistan: Drought - 2018-2019,past,DR-2018-000428-PAK,Drought,2018-09-06,2018-09-06,2019-12-18,https://reliefweb.int/disaster/dr-2018-000428-pak,ReliefWeb
+46629,Ghana: Floods - Aug 2018,past,FL-2018-000154-GHA,Flood,2018-08-31,2018-08-31,2018-11-06,https://reliefweb.int/disaster/fl-2018-000154-gha,ReliefWeb
+46459,Madagascar: Drought - 2018-2024,ongoing,DR-2018-000141-MDG,Drought,2018-08-30,2018-08-30,2024-06-14,https://reliefweb.int/disaster/dr-2018-000141-mdg,ReliefWeb
+46619,Dominican Republic/Haiti: Cholera Outbreak - Aug 2018,past,EP-2018-000145-DOM,Epidemic,2018-08-25,2018-08-25,2018-12-03,https://reliefweb.int/disaster/ep-2018-000145-dom,ReliefWeb
+46469,DPR Korea: Floods - Aug 2018,past,FL-2018-000144-PRK,Flood,2018-08-24,2018-08-24,2018-11-09,https://reliefweb.int/disaster/fl-2018-000144-prk,ReliefWeb
+46519,Armenia: Hail Storm - Aug 2018,past,OT-2018-000146-ARM,Severe Local Storm,2018-08-17,2018-08-17,2018-10-03,https://reliefweb.int/disaster/ot-2018-000146-arm,ReliefWeb
+46484,Mali: Floods - Aug 2018,past,FL-2018-000140-MLI,Flood,2018-08-07,2018-08-07,2018-11-08,https://reliefweb.int/disaster/fl-2018-000140-mli,ReliefWeb
+46344,DPR Korea: Heat Wave - Aug 2018,past,HT-2018-000126-PRK,Heat Wave,2018-08-02,2018-08-02,2018-10-09,https://reliefweb.int/disaster/ht-2018-000126-prk,ReliefWeb
+46339,DR Congo: Ebola Outbreak - Aug 2018,past,EP-2018-000129-COD,Epidemic,2018-08-01,2018-08-01,2020-06-29,https://reliefweb.int/disaster/ep-2018-000129-cod,ReliefWeb
+46434,Horn of Africa: Polio Outbreak - Aug 2018,past,EP-2018-000161-SOM,Epidemic,2018-08-01,2018-08-01,2024-06-10,https://reliefweb.int/disaster/ep-2018-000161-som,ReliefWeb
+46309,Indonesia: Earthquakes - Jul 2018,past,EQ-2018-000122-IDN,Earthquake,2018-07-29,2018-07-29,2019-05-29,https://reliefweb.int/disaster/eq-2018-000122-idn,ReliefWeb
+46299,Central America and the Caribbean: Drought - Jul 2018,past,DR-2018-000106-SLV,Drought,2018-07-24,2018-07-24,2020-02-27,https://reliefweb.int/disaster/dr-2018-000106-slv,ReliefWeb
+46364,Sudan: Floods - Jul 2018,past,FL-2018-000128-SDN,Flash Flood,2018-07-23,2018-07-23,2018-11-23,https://reliefweb.int/disaster/fl-2018-000128-sdn,ReliefWeb
+46264,Lao PDR/Cambodia: Floods - Jul 2018,past,FF-2018-000118-LAO,Flood,2018-07-23,2018-07-23,2019-01-15,https://reliefweb.int/disaster/ff-2018-000118-lao,ReliefWeb
+47803,Asia: Armyworm Infestation - Jul 2018,past,IN-2018-000432-IND,Insect Infestation,2018-07-18,2018-07-18,2020-02-26,https://reliefweb.int/disaster/2018-000432-ind,ReliefWeb
+46464,Cameroon: Cholera Outbreak - Jul 2018,ongoing,EP-2018-000142-CMR,Epidemic,2018-07-15,2018-07-15,2024-12-23,https://reliefweb.int/disaster/ep-2018-000142-cmr,ReliefWeb
+46479,Nigeria: Floods - Jul 2018,past,FL-2018-000120-NGA,Flood,2018-07-13,2018-07-13,2019-02-12,https://reliefweb.int/disaster/fl-2018-000120-nga,ReliefWeb
+46359,Niger: Cholera Outbreak - Jul 2018,past,EP-2018-000132-NER,Epidemic,2018-07-13,2018-07-13,2019-02-06,https://reliefweb.int/disaster/ep-2018-000132-ner,ReliefWeb
+46239,China: Floods - Jul 2018,past,TC-2018-000110-CHN,Flood,2018-07-07,2018-07-07,2018-10-01,https://reliefweb.int/disaster/tc-2018-000110-chn,ReliefWeb
+46274,Georgia: Floods - Jul 2018,past,FL-2018-000112-GEO,Flood,2018-07-05,2018-07-05,2018-09-17,https://reliefweb.int/disaster/fl-2018-000112-geo,ReliefWeb
+46234,Mongolia: Flash Floods - Jul 2018,past,FL-2018-000092-MNG,Flash Flood,2018-07-03,2018-07-03,2018-08-07,https://reliefweb.int/disaster/fl-2018-000092-mng,ReliefWeb
+46224,Guinea-Bissau: Severe Local Storm - Jun 2018,past,ST-2018-000083-GNB,Severe Local Storm,2018-06-27,2018-06-27,2018-10-03,https://reliefweb.int/disaster/st-2018-000083-gnb,ReliefWeb
+46199,Papua New Guinea: Polio Outbreak - Jun 2018,past,EP-2018-000080-PNG,Epidemic,2018-06-25,2018-06-25,2019-01-16,https://reliefweb.int/disaster/ep-2018-000080-png,ReliefWeb
+46104,Côte d'Ivoire: Floods - Jun 2018,past,FL-2018-000077-CIV,Flood,2018-06-18,2018-06-18,2018-09-28,https://reliefweb.int/disaster/fl-2018-000077-civ,ReliefWeb
+45989,Myanmar: Floods and Landslides - Jun 2018,past,FL-2018-000124-MMR,Flood,2018-06-17,2018-06-17,2018-11-07,https://reliefweb.int/disaster/fl-2018-000124-mmr,ReliefWeb
+46124,Philippines: Floods and Landslides - Jun 2018,past,TC-2018-000113-PHL,Flood,2018-06-13,2018-06-13,2018-12-04,https://reliefweb.int/disaster/tc-2018-000113-phl,ReliefWeb
+45984,India: Floods and Landslides - Jun 2018,past,FL-2018-000134-IND,Flood,2018-06-05,2018-06-05,2019-01-09,https://reliefweb.int/disaster/fl-2018-000134-ind,ReliefWeb
+45934,Guatemala: Fuego Volcano - Jun 2018,past,VO-2018-000066-GTM,Volcano,2018-06-03,2018-06-03,2020-02-12,https://reliefweb.int/disaster/vo-2018-000066-gtm,ReliefWeb
+45919,Chad: Measles Outbreak - May 2018,past,EP-2018-000075-TCD,Epidemic,2018-05-30,2018-05-30,2021-02-23,https://reliefweb.int/disaster/ep-2018-000075-tcd,ReliefWeb
+45829,Tropical Cyclone Mekunu - May 2018,past,TC-2018-000062-YEM,Tropical Cyclone,2018-05-23,2018-05-23,2018-07-31,https://reliefweb.int/disaster/tc-2018-000062-yem,ReliefWeb
+45809,Sri Lanka: Floods and Landslides - May 2018,past,FL-2018-000060-LKA,Flood,2018-05-21,2018-05-21,2018-07-18,https://reliefweb.int/disaster/fl-2018-000060-lka,ReliefWeb
+45784,Tropical Cyclone Sagar - May 2018,past,TC-2018-000059-SOM,Tropical Cyclone,2018-05-19,2018-05-19,2018-08-28,https://reliefweb.int/disaster/tc-2018-000059-som,ReliefWeb
+45874,Mauritania: Drought - May 2018,past,DR-2018-000063-MRT,Drought,2018-05-10,2018-05-10,2019-02-06,https://reliefweb.int/disaster/dr-2018-000063-mrt,ReliefWeb
+45724,DR Congo: Ebola Outbreak - May 2018,past,EP-2018-000049-COD,Epidemic,2018-05-08,2018-05-08,2018-07-24,https://reliefweb.int/disaster/ep-2018-000049-cod,ReliefWeb
+45924,Tajikistan: Floods - May 2018,past,FL-2018-000065-TJK,Flood,2018-05-05,2018-05-05,2018-06-13,https://reliefweb.int/disaster/fl-2018-000065-tjk,ReliefWeb
+45789,El Salvador: Earthquake - May 2018,past,EQ-2018-000053-SLV,Earthquake,2018-05-05,2018-05-05,2018-06-27,https://reliefweb.int/disaster/eq-2018-000053-slv,ReliefWeb
+45774,Burundi: Floods - Apr 2018,past,FL-2018-000054-BDI,Flood,2018-05-04,2018-05-04,2018-07-30,https://reliefweb.int/disaster/fl-2018-000054-bdi,ReliefWeb
+45604,Bangladesh: Floods and Landslides - Apr 2018,past,FL-2018-000105-BGD,Flood,2018-04-18,2018-04-18,2018-11-07,https://reliefweb.int/disaster/fl-2018-000105-bgd,ReliefWeb
+45654,Tanzania: Floods - Apr 2018,past,FL-2018-000043-TZA,Flood,2018-04-18,2018-04-18,2018-06-27,https://reliefweb.int/disaster/fl-2018-000043-tza,ReliefWeb
+45579,Somalia: Flash Floods - Apr 2018,past,FF-2018-000041-SOM,Flash Flood,2018-04-10,2018-04-10,2018-09-06,https://reliefweb.int/disaster/ff-2018-000041-som,ReliefWeb
+45599,Ethiopia: Floods and Landslides - Apr 2018,past,FF-2018-000042-ETH,Flash Flood,2018-04-10,2018-04-10,2018-11-08,https://reliefweb.int/disaster/ff-2018-000042-eth,ReliefWeb
+45494,Colombia: Floods - Apr 2018,past,FL-2018-000058-COL,Flood,2018-04-06,2018-04-06,2018-08-28,https://reliefweb.int/disaster/fl-2018-000058-col,ReliefWeb
+45704,Afghanistan: Drought - 2018-2019,past,DR-2018-000052-AFG,Drought,2018-04-01,2018-04-01,2020-03-01,https://reliefweb.int/disaster/dr-2018-000052-afg,ReliefWeb
+45619,Russian Federation: Floods - Mar 2018,past,FL-2018-000046-RUS,Flood,2018-03-27,2018-03-27,2018-06-13,https://reliefweb.int/disaster/fl-2018-000046-rus,ReliefWeb
+45404,Uruguay: Drought - Mar 2018,past,DR-2018-000033-URY,Drought,2018-03-21,2018-03-21,2018-06-13,https://reliefweb.int/disaster/dr-2018-000033-ury,ReliefWeb
+45669,Fiji: Meningitis Outbreak - Mar 2018,past,EP-2018-000076-FJI,Epidemic,2018-03-20,2018-03-20,2018-09-06,https://reliefweb.int/disaster/ep-2018-000076-fji,ReliefWeb
+45444,Belarus: Floods - Mar 2018,past,FL-2018-000034-BLR,Flood,2018-03-19,2018-03-19,2018-06-11,https://reliefweb.int/disaster/fl-2018-000034-blr,ReliefWeb
+45424,Vanuatu: Monaro Volcano - Mar 2018,past,VO-2018-000044-VUT,Volcano,2018-03-18,2018-03-18,2018-12-05,https://reliefweb.int/disaster/vo-2018-000044-vut,ReliefWeb
+45414,Rwanda: Floods - Mar 2018,past,FL-2018-000029-RWA,Flood,2018-03-03,2018-03-03,2018-06-11,https://reliefweb.int/disaster/fl-2018-000029-rwa,ReliefWeb
+45374,Kenya: Floods - Mar 2018,past,FF-2018-000030-KEN,Flash Flood,2018-03-01,2018-03-01,2018-10-03,https://reliefweb.int/disaster/ff-2018-000030-ken,ReliefWeb
+45224,Papua New Guinea: Earthquakes - Feb 2018,past,EQ-2018-000020-PNG,Earthquake,2018-02-25,2018-02-25,2018-07-17,https://reliefweb.int/disaster/eq-2018-000020-png,ReliefWeb
+45409,Botswana: Floods - Feb 2018,past,FL-2018-000028-BWA,Flood,2018-02-23,2018-02-23,2018-06-11,https://reliefweb.int/disaster/fl-2018-000028-bwa,ReliefWeb
+45229,Uganda: Cholera Outbreak - Feb 2018,past,EP-2018-000021-UGA,Epidemic,2018-02-23,2018-02-23,2018-09-04,https://reliefweb.int/disaster/ep-2018-000021-uga,ReliefWeb
+45174,DR Congo: Polio Outbreak - Feb 2018,past,EP-2018-000104-COD,Epidemic,2018-02-13,2018-02-13,2020-12-22,https://reliefweb.int/disaster/ep-2018-000104-cod,ReliefWeb
+45109,Tropical Cyclone Gita - Feb 2018,past,TC-2018-000102-TON,Tropical Cyclone,2018-02-08,2018-02-08,2018-05-04,https://reliefweb.int/disaster/tc-2018-000102-ton,ReliefWeb
+44979,Mongolia: Dzud - Jan 2018,past,CW-2018-000011-MNG,Cold Wave,2018-01-24,2018-01-24,2018-04-30,https://reliefweb.int/disaster/cw-2018-000011-mng,ReliefWeb
+44959,DR Congo: Floods - Jan 2018,past,FL-2018-000004-COD,Flood,2018-01-22,2018-01-22,2018-05-25,https://reliefweb.int/disaster/fl-2018-000004-cod,ReliefWeb
+45054,Argentina: Floods - Jan 2018,past,FL-2018-000014-ARG,Flood,2018-01-20,2018-01-20,2018-05-24,https://reliefweb.int/disaster/fl-2018-000014-arg,ReliefWeb
+44899,Tropical Cyclone Berguitta - Jan 2018,past,TC-2018-000007-MUS,Tropical Cyclone,2018-01-16,2018-01-16,2018-03-09,https://reliefweb.int/disaster/tc-2018-000007-mus,ReliefWeb
+44909,Philippines: Mayon Volcano - Jan 2018,past,VO-2018-000005-PHL,Volcano,2018-01-14,2018-01-14,2018-04-04,https://reliefweb.int/disaster/vo-2018-000005-phl,ReliefWeb
+44994,Morocco: Cold Wave - Jan 2018,past,CW-2018-000008-MAR,Cold Wave,2018-01-05,2018-01-05,2018-03-09,https://reliefweb.int/disaster/cw-2018-000008-mar,ReliefWeb
+44829,Papua New Guinea: Kadovar Volcano - Jan 2018,past,VO-2018-000002-PNG,Volcano,2018-01-05,2018-01-05,2018-05-04,https://reliefweb.int/disaster/vo-2018-000002-png,ReliefWeb
+44809,Tropical Cyclone Ava - Jan 2018,past,TC-2018-000001-MDG,Tropical Cyclone,2018-01-04,2018-01-04,2018-02-15,https://reliefweb.int/disaster/tc-2018-000001-mdg,ReliefWeb
+44814,Bolivia: Floods - Jan 2018,past,FL-2018-000015-BOL,Flood,2018-01-01,2018-01-01,2018-06-13,https://reliefweb.int/disaster/fl-2018-000015-bol,ReliefWeb
+44724,Tropical Cyclone Tembin - Dec 2017,past,TC-2017-000182-PHL,Tropical Cyclone,2017-12-20,2017-12-20,2018-04-18,https://reliefweb.int/disaster/tc-2017-000182-phl,ReliefWeb
+44689,Tropical Storm Kai-Tak - Dec 2017,past,TC-2017-000180-PHL,Tropical Cyclone,2017-12-13,2017-12-13,2018-02-15,https://reliefweb.int/disaster/tc-2017-000180-phl,ReliefWeb
+44629,Bangladesh: Diphtheria Outbreak - 2017-2019,past,EP-2017-000177-BGD,Epidemic,2017-12-06,2017-12-06,2019-10-29,https://reliefweb.int/disaster/ep-2017-000177-bgd,ReliefWeb
+44639,Albania: Floods - Nov 2017,past,FL-2017-000174-ALB,Flood,2017-11-30,2017-11-30,2018-02-09,https://reliefweb.int/disaster/fl-2017-000174-alb,ReliefWeb
+44624,Yemen: Diphtheria Outbreak - Nov 2017,past,EP-2017-000175-YEM,Epidemic,2017-11-27,2017-11-27,2021-07-02,https://reliefweb.int/disaster/ep-2017-000175-yem,ReliefWeb
+44464,Iran/Iraq: Earthquake - Nov 2017,past,EQ-2017-000165-IRN,Earthquake,2017-11-12,2017-11-12,2018-02-09,https://reliefweb.int/disaster/eq-2017-000165-irn,ReliefWeb
+44414,Typhoon Damrey - Nov 2017,past,TC-2017-000159-VNM,Tropical Cyclone,2017-11-04,2017-11-04,2018-04-12,https://reliefweb.int/disaster/tc-2017-000159-vnm,ReliefWeb
+44929,Pacific: Dengue Outbreak - 2017-2018,past,EP-2017-000184-WSM,Epidemic,2017-10-30,2017-10-30,2018-08-30,https://reliefweb.int/disaster/ep-2017-000184-wsm,ReliefWeb
+44439,Honduras: Floods - Oct 2017,past,FL-2017-000160-HND,Flood,2017-10-23,2017-10-23,2018-01-15,https://reliefweb.int/disaster/fl-2017-000160-hnd,ReliefWeb
+44199,Tropical Storm Nate - Oct 2017,past,TC-2017-000148-NIC,Tropical Cyclone,2017-10-04,2017-10-04,2018-04-12,https://reliefweb.int/disaster/tc-2017-000148-nic,ReliefWeb
+44644,Zambia: Cholera Outbreak - Oct 2017,past,EP-2017-000178-ZMB,Epidemic,2017-10-04,2017-10-04,2018-04-12,https://reliefweb.int/disaster/ep-2017-000178-zmb,ReliefWeb
+44344,Burkina Faso: Dengue Outbreak - Sep 2017,past,EP-2017-000162-BFA,Epidemic,2017-09-28,2017-09-28,2018-02-15,https://reliefweb.int/disaster/ep-2017-000162-bfa,ReliefWeb
+44224,Togo: Floods - Sep 2017,past,FL-2017-000149-TGO,Flood,2017-09-25,2017-09-25,2017-11-27,https://reliefweb.int/disaster/fl-2017-000149-tgo,ReliefWeb
+44109,Vanuatu: Monaro Volcano - Sep 2017,past,VO-2017-000140-VUT,Volcano,2017-09-23,2017-09-23,2018-04-27,https://reliefweb.int/disaster/vo-2017-000140-vut,ReliefWeb
+44054,Indonesia: Mt Agung Volcano - Sep 2017,past,VO-2017-000141-IDN,Volcano,2017-09-22,2017-09-22,2018-04-12,https://reliefweb.int/disaster/vo-2017-000141-idn,ReliefWeb
+44029,Mexico: Earthquakes - Sep 2017,past,EQ-2017-000138-MEX,Earthquake,2017-09-19,2017-09-19,2018-04-12,https://reliefweb.int/disaster/eq-2017-000138-mex,ReliefWeb
+44024,South Sudan: Floods - Sep 2017,past,FL-2017-000137-SSD,Flood,2017-09-19,2017-09-19,2017-11-27,https://reliefweb.int/disaster/fl-2017-000137-ssd,ReliefWeb
+44009,Hurricane Maria - Sep 2017,past,TC-2017-000136-ATG,Tropical Cyclone,2017-09-18,2017-09-18,2018-05-24,https://reliefweb.int/disaster/tc-2017-000136-atg,ReliefWeb
+44189,Rwanda: Severe Local Storms - Sep 2017,past,ST-2017-000143-RWA,Severe Local Storm,2017-09-17,2017-09-17,2017-12-08,https://reliefweb.int/disaster/st-2017-000143-rwa,ReliefWeb
+44114,Nigeria: Yellow Fever Outbreak - Sep 2017,past,EP-2017-000169-NGA,Epidemic,2017-09-15,2017-09-15,2023-10-24,https://reliefweb.int/disaster/ep-2017-000169-nga,ReliefWeb
+44149,Madagascar: Plague Outbreak - Sep 2017,past,EP-2017-000144-MDG,Epidemic,2017-09-13,2017-09-13,2018-05-24,https://reliefweb.int/disaster/ep-2017-000144-mdg,ReliefWeb
+44469,Bangladesh: Measles Outbreak - 2017-2018,past,EP-2017-000187-BGD,Epidemic,2017-09-06,2017-09-06,2019-11-08,https://reliefweb.int/disaster/ep-2017-000187-bgd,ReliefWeb
+43824,Hurricane Irma - Sep 2017,past,TC-2017-000125-DOM,Tropical Cyclone,2017-09-04,2017-09-04,2018-05-24,https://reliefweb.int/disaster/tc-2017-000125-dom,ReliefWeb
+43984,Pakistan: Dengue Outbreak - Sep 2017,past,EP-2017-000133-PAK,Epidemic,2017-09-03,2017-09-03,2017-12-08,https://reliefweb.int/disaster/ep-2017-000133-pak,ReliefWeb
+44084,Ethiopia: Floods - Aug 2017,past,FL-2017-000139-ETH,Flood,2017-08-28,2017-08-28,2017-12-08,https://reliefweb.int/disaster/fl-2017-000139-eth,ReliefWeb
+43979,Central African Republic: Floods - Aug 2017,past,FL-2017-000134-CAF,Flood,2017-08-23,2017-08-23,2017-11-28,https://reliefweb.int/disaster/fl-2017-000134-caf,ReliefWeb
+44409,Papua New Guinea: Measles Outbreak - Aug 2017,past,EP-2017-000158-PNG,Epidemic,2017-08-23,2017-08-23,2017-12-20,https://reliefweb.int/disaster/ep-2017-000158-png,ReliefWeb
+43749,Chad: Cholera Outbreak - Aug 2017,past,EP-2017-000129-TCD,Epidemic,2017-08-15,2017-08-15,2018-02-06,https://reliefweb.int/disaster/ep-2017-000129-tcd,ReliefWeb
+43634,DR Congo: Landslide - Aug 2017,past,LS-2017-000118-COD,Land Slide,2017-08-15,2017-08-15,2017-10-24,https://reliefweb.int/disaster/ls-2017-000118-cod,ReliefWeb
+43554,Sierra Leone: Mudslides - Aug 2017,past,MS-2017-000109-SLE,Mud Slide,2017-08-14,2017-08-14,2017-10-17,https://reliefweb.int/disaster/ms-2017-000109-sle,ReliefWeb
+43854,Nigeria: Floods - Aug 2017,past,FL-2017-000126-NGA,Flood,2017-08-11,2017-08-11,2017-10-20,https://reliefweb.int/disaster/fl-2017-000126-nga,ReliefWeb
+43514,Tropical Cyclone Franklin - Aug 2017,past,TC-2017-000105-MEX,Tropical Cyclone,2017-08-08,2017-08-08,2017-08-22,https://reliefweb.int/disaster/tc-2017-000105-mex,ReliefWeb
+43779,Cameroon: Flash Floods - Aug 2017,past,FF-2017-000122-CMR,Flash Flood,2017-08-04,2017-08-04,2017-10-20,https://reliefweb.int/disaster/ff-2017-000122-cmr,ReliefWeb
+43539,Tunisia: Forest Fires - Aug 2017,past,WF-2017-000106-TUN,Wild Fire,2017-07-31,2017-07-31,2017-10-20,https://reliefweb.int/disaster/wf-2017-000106-tun,ReliefWeb
+43309,Sri Lanka: Dengue Outbreak - Jul 2017,past,EP-2017-000086-LKA,Epidemic,2017-07-11,2017-07-11,2018-04-12,https://reliefweb.int/disaster/ep-2017-000086-lka,ReliefWeb
+43809,Sudan: Acute Watery Diarrhoea (AWD) Outbreak - Jul 2017,past,EP-2017-000124-SDN,Epidemic,2017-07-10,2017-07-10,2018-07-03,https://reliefweb.int/disaster/ep-2017-000124-sdn,ReliefWeb
+43399,Ghana: Floods - Jul 2017,past,FL-2017-000095-GHA,Flood,2017-07-10,2017-07-10,2017-09-28,https://reliefweb.int/disaster/fl-2017-000095-gha,ReliefWeb
+43249,Philippines: Earthquakes - Jul 2017,past,EQ-2017-000080-PHL,Earthquake,2017-07-06,2017-07-06,2018-04-12,https://reliefweb.int/disaster/eq-2017-000080-phl,ReliefWeb
+43344,Myanmar: Floods and Landslides - Jul 2017,past,FL-2017-000091-MMR,Flood,2017-07-05,2017-07-05,2018-04-12,https://reliefweb.int/disaster/fl-2017-000091-mmr,ReliefWeb
+43349,Guinea: Floods - Jul 2017,past,FL-2017-000083-GIN,Flood,2017-07-04,2017-07-04,2017-10-12,https://reliefweb.int/disaster/fl-2017-000083-gin,ReliefWeb
+43199,DPR Korea: Drought - Jun 2017,past,DR-2017-000087-PRK,Drought,2017-06-27,2017-06-27,2017-11-30,https://reliefweb.int/disaster/dr-2017-000087-prk,ReliefWeb
+43274,Tajikistan: Floods and Mudslides - Jun 2017,past,FL-2017-000079-TJK,Flood,2017-06-26,2017-06-26,2017-08-02,https://reliefweb.int/disaster/fl-2017-000079-tjk,ReliefWeb
+43134,China: Floods and Landslides - Jun 2017,past,FL-2017-000075-CHN,Flood,2017-06-24,2017-06-24,2017-11-28,https://reliefweb.int/disaster/fl-2017-000075-chn,ReliefWeb
+44034,Hungary: Severe Local Storm - Jun 2017,past,OT-2017-000074-HUN,Severe Local Storm,2017-06-21,2017-06-21,2017-10-03,https://reliefweb.int/disaster/ot-2017-000074-hun,ReliefWeb
+43254,Sudan: Floods - Jun 2017,past,FL-2017-000088-SDN,Flood,2017-06-20,2017-06-20,2017-12-08,https://reliefweb.int/disaster/fl-2017-000088-sdn,ReliefWeb
+43294,Nigeria: Hepatitis E Outbreak - Jun 2017,past,EP-2017-000085-NGA,Epidemic,2017-06-18,2017-06-18,2018-07-25,https://reliefweb.int/disaster/ep-2017-000085-nga,ReliefWeb
+43559,Mali: Floods - Jun 2017,past,FL-2017-000110-MLI,Flood,2017-06-17,2017-06-17,2017-10-20,https://reliefweb.int/disaster/fl-2017-000110-mli,ReliefWeb
+43169,Niger: Floods - Jun 2017,past,FL-2017-000078-NER,Flood,2017-06-16,2017-06-16,2018-04-12,https://reliefweb.int/disaster/fl-2017-000078-ner,ReliefWeb
+42934,Bangladesh: Floods and Landslides - Jun 2017,past,LS-2017-000068-BGD,Land Slide,2017-06-13,2017-06-13,2018-04-12,https://reliefweb.int/disaster/ls-2017-000068-bgd,ReliefWeb
+42899,Syria: Polio Outbreak - Jun 2017,past,EP-2017-000066-SYR,Epidemic,2017-06-08,2017-06-08,2018-11-30,https://reliefweb.int/disaster/ep-2017-000066-syr,ReliefWeb
+43154,Nigeria: Cholera Outbreak - Jun 2017,ongoing,EP-2017-000077-NGA,Epidemic,2017-06-07,2017-06-07,2025-03-27,https://reliefweb.int/disaster/ep-2017-000077-nga,ReliefWeb
+43264,Viet Nam: Floods and Landslides - Jun 2017,past,FF-2017-000101-VNM,Flood,2017-06-05,2017-06-05,2018-04-12,https://reliefweb.int/disaster/ff-2017-000101-vnm,ReliefWeb
+43054,Guatemala: Floods and Landslides - Jun 2017,past,FL-2017-000130-GTM,Flood,2017-06-01,2017-06-01,2017-12-29,https://reliefweb.int/disaster/fl-2017-000130-gtm,ReliefWeb
+43314,Nepal: Floods and Landslides - Jun 2017,past,FL-2017-000107-NPL,Flood,2017-06-01,2017-06-01,2018-04-12,https://reliefweb.int/disaster/fl-2017-000107-npl,ReliefWeb
+42784,Tropical Cyclone Mora - May 2017,past,TC-2017-000058-BGD,Tropical Cyclone,2017-05-27,2017-05-27,2018-04-12,https://reliefweb.int/disaster/tc-2017-000058-bgd,ReliefWeb
+42759,Sri Lanka: Floods and Landslides - May 2017,past,FL-2017-000057-LKA,Flood,2017-05-25,2017-05-25,2018-04-12,https://reliefweb.int/disaster/fl-2017-000057-lka,ReliefWeb
+43374,Thailand: Floods - May 2017,past,FL-2017-000053-THA,Flash Flood,2017-05-18,2017-05-18,2017-11-28,https://reliefweb.int/disaster/fl-2017-000053-tha,ReliefWeb
+42749,Burkina Faso: Floods - May 2017,past,FL-2017-000054-BFA,Flood,2017-05-15,2017-05-15,2017-08-02,https://reliefweb.int/disaster/fl-2017-000054-bfa,ReliefWeb
+42639,Ethiopia: Measles Outbreak - May 2017,past,EP-2017-000069-ETH,Epidemic,2017-05-12,2017-05-12,2018-10-15,https://reliefweb.int/disaster/ep-2017-000069-eth,ReliefWeb
+42474,DR Congo: Ebola Outbreak - May 2017,past,EP-2017-000048-COD,Epidemic,2017-05-11,2017-05-11,2018-04-12,https://reliefweb.int/disaster/ep-2017-000048-cod,ReliefWeb
+42714,Russian Federation: Floods - May 2017,past,FL-2017-000052-RUS,Flood,2017-05-10,2017-05-10,2017-07-04,https://reliefweb.int/disaster/fl-2017-000052-rus,ReliefWeb
+42884,India: Floods and Landslides - May 2017,past,FL-2017-000064-IND,Flood,2017-05-07,2017-05-07,2018-04-12,https://reliefweb.int/disaster/fl-2017-000064-ind,ReliefWeb
+42269,Tropical Cyclone Donna - May 2017,past,TC-2017-000045-VUT,Tropical Cyclone,2017-05-04,2017-05-04,2018-04-12,https://reliefweb.int/disaster/tc-2017-000045-vut,ReliefWeb
+42544,Kyrgyzstan: Earthquake - May 2017,past,EQ-2017-000050-KGZ,Earthquake,2017-05-03,2017-05-03,2017-06-07,https://reliefweb.int/disaster/eq-2017-000050-kgz,ReliefWeb
+42039,East Africa: Armyworm Infestation - Mar 2017,past,IN-2017-000041-KEN,Insect Infestation,2017-04-25,2017-04-25,2020-01-13,https://reliefweb.int/disaster/2017-000041-ken,ReliefWeb
+42114,Haiti: Floods - Apr 2017,past,FL-2017-000043-HTI,Flood,2017-04-20,2017-04-20,2017-07-21,https://reliefweb.int/disaster/fl-2017-000043-hti,ReliefWeb
+42519,Tajikistan: Measles Outbreak - Apr 2017,past,EP-2017-000047-TJK,Epidemic,2017-04-15,2017-04-15,2017-07-04,https://reliefweb.int/disaster/ep-2017-000047-tjk,ReliefWeb
+41984,Niger: Hepatitis E Outbreak - Apr 2017,past,EP-2017-000042-NER,Epidemic,2017-04-12,2017-04-12,2018-01-18,https://reliefweb.int/disaster/ep-2017-000042-ner,ReliefWeb
+41709,Rwanda: Severe Local Storm - Apr 2017,past,ST-2017-000035-RWA,Severe Local Storm,2017-04-01,2017-04-01,2017-06-06,https://reliefweb.int/disaster/st-2017-000035-rwa,ReliefWeb
+41674,Colombia: Mudslides - Mar 2017,past,MS-2017-000033-COL,Mud Slide,2017-03-31,2017-03-31,2018-04-12,https://reliefweb.int/disaster/ms-2017-000033-col,ReliefWeb
+41509,Niger: Meningitis Outbreak - Mar 2017,past,EP-2017-000037-NER,Epidemic,2017-03-29,2017-03-29,2017-07-21,https://reliefweb.int/disaster/ep-2017-000037-ner-0,ReliefWeb
+41504,Nigeria: Meningitis Outbreak - Mar 2017,past,EP-2017-000030-NGA,Epidemic,2017-03-24,2017-03-24,2018-04-12,https://reliefweb.int/disaster/ep-2017-000030-nga,ReliefWeb
+43174,Peru: Dengue Outbreak - Mar 2017,past,EP-2017-000089-PER,Epidemic,2017-03-21,2017-03-21,2017-11-01,https://reliefweb.int/disaster/ep-2017-000089,ReliefWeb
+41524,Central African Republic: Severe Local Storm - Mar 2017,past,VW-2017-000029-CAF,Severe Local Storm,2017-03-16,2017-03-16,2017-05-25,https://reliefweb.int/disaster/vw-2017-000029-caf,ReliefWeb
+41624,Burundi: Malaria Outbreak - Mar 2017,past,EP-2017-000034-BDI,Epidemic,2017-03-13,2017-03-13,2017-12-08,https://reliefweb.int/disaster/ep-2017-000034-bdi,ReliefWeb
+40889,Tropical Cyclone Enawo - Mar 2017,past,TC-2017-000023-MDG,Tropical Cyclone,2017-03-03,2017-03-03,2018-04-12,https://reliefweb.int/disaster/tc-2017-000023-mdg,ReliefWeb
+42319,West Africa: Armyworm Infestation - Mar 2017,past,IN-2017-000055-GHA,Insect Infestation,2017-03-01,2017-03-01,2018-05-21,https://reliefweb.int/disaster/2017-000055-gha,ReliefWeb
+40388,Philippines: Earthquakes - Feb 2017,past,EQ-2017-000016-PHL,Earthquake,2017-02-10,2017-02-10,2018-04-12,https://reliefweb.int/disaster/eq-2017-000016-phl,ReliefWeb
+40618,Guinea: Measles Outbreak - Feb 2017,past,EP-2017-000022-GIN,Epidemic,2017-02-08,2017-02-08,2017-05-22,https://reliefweb.int/disaster/ep-2017-000022-gin,ReliefWeb
+41669,Peru: Floods and Landslides - Feb 2017,past,FL-2017-000014-PER,Flood,2017-02-01,2017-02-01,2018-04-12,https://reliefweb.int/disaster/fl-2017-000014,ReliefWeb
+40184,Afghanistan: Avalanches and Floods - Jan 2017,past,AV-2017-000013-AFG,Snow Avalanche,2017-01-25,2017-01-25,2017-05-23,https://reliefweb.int/disaster/av-2017-000013-afg,ReliefWeb
+39919,Philippines: Floods and Landslides - Jan 2017,past,FL-2017-000010-PHL,Flood,2017-01-16,2017-01-16,2017-04-17,https://reliefweb.int/disaster/fl-2017-000010-phl,ReliefWeb
+39914,Algeria: Cold Wave - Jan 2017,past,CW-2017-000011-DZA,Cold Wave,2017-01-16,2017-01-16,2018-08-01,https://reliefweb.int/disaster/cw-2017-000011-dza,ReliefWeb
+39904,Morocco: Cold Wave - Jan 2017,past,CW-2017-000008-MAR,Cold Wave,2017-01-15,2017-01-15,2018-05-22,https://reliefweb.int/disaster/cw-2017-000008-mar,ReliefWeb
+40159,Pakistan: Floods and Heavy Snowfalls - Jan 2017,past,FL-2017-000017-PAK,Flood,2017-01-13,2017-01-13,2017-04-24,https://reliefweb.int/disaster/fl-2017-000017-pak,ReliefWeb
+39364,Brazil: Yellow Fever Outbreak - Jan 2017,past,EP-2017-000026-BRA,Epidemic,2017-01-13,2017-01-13,2018-04-12,https://reliefweb.int/disaster/ep-2017-000026-bra,ReliefWeb
+39799,Southern Africa: Armyworm Infestation - Jan 2017,past,IN-2017-000019-ZMB,Insect Infestation,2017-01-09,2017-01-09,2020-01-13,https://reliefweb.int/disaster/2017-000019-zmb,ReliefWeb
+39754,FYR Macedonia: Cold Wave - Jan 2017,past,CW-2017-000007-MKD,Cold Wave,2017-01-05,2017-01-05,2017-03-20,https://reliefweb.int/disaster/cw-2017-000007-mkd,ReliefWeb
+39744,Belarus: Cold Wave - Jan 2017,past,CW-2017-000005-BLR,Cold Wave,2017-01-05,2017-01-05,2017-03-20,https://reliefweb.int/disaster/cw-2017-000005-blr,ReliefWeb
+39944,Southern Africa: Floods - Jan 2017,past,FL-2017-000012-MOZ,Flood,2017-01-01,2017-01-01,2017-06-12,https://reliefweb.int/disaster/fl-2017-000012-moz,ReliefWeb
+39329,Thailand: Floods - Dec 2016,past,FL-2017-000004-THA,Flood,2016-12-31,2016-12-31,2017-02-15,https://reliefweb.int/disaster/fl-2017-000004-tha,ReliefWeb
+39264,Malaysia: Floods - Dec 2016,past,FL-2017-000002-MYS,Flood,2016-12-26,2016-12-26,2017-04-24,https://reliefweb.int/disaster/fl-2017-000002-mys,ReliefWeb
+39094,Typhoon Nock-ten - Dec 2016,past,TC-2016-000134-PHL,Tropical Cyclone,2016-12-21,2016-12-21,2018-07-31,https://reliefweb.int/disaster/tc-2016-000134-phl,ReliefWeb
+38979,Mongolia: Dzud - Dec 2016,past,CW-2017-000001-MNG,Cold Wave,2016-12-17,2016-12-17,2018-04-12,https://reliefweb.int/disaster/cw-2017-000001-mng,ReliefWeb
+42169,Nigeria: Lassa Fever Outbreak - Dec 2016,past,EP-2016-000141-NGA,Epidemic,2016-12-16,2016-12-16,2018-06-08,https://reliefweb.int/disaster/ep-2016-000141-nga,ReliefWeb
+38929,Tropical Depression TD04F - Dec 2016,past,TC-2016-000132-FJI,Flood,2016-12-16,2016-12-16,2018-04-12,https://reliefweb.int/disaster/tc-2016-000132-fji,ReliefWeb
+38824,Somalia: Measles Outbreak - Dec 2016,ongoing,EP-2016-000131-SOM,Epidemic,2016-12-13,2016-12-13,2024-01-02,https://reliefweb.int/disaster/ep-2016-000131-som,ReliefWeb
+38774,Solomon Islands: Earthquake - Dec 2016,past,EQ-2016-000128-SLB,Earthquake,2016-12-09,2016-12-09,2017-03-20,https://reliefweb.int/disaster/eq-2016-000128-slb,ReliefWeb
+38659,Indonesia: Earthquake - Dec 2016,past,EQ-2016-000127-IDN,Earthquake,2016-12-07,2016-12-07,2018-04-12,https://reliefweb.int/disaster/eq-2016-000127-idn,ReliefWeb
+39314,South America: Floods and Landslides - Dec 2016,past,FL-2016-000137-ARG,Flood,2016-12-01,2016-12-01,2017-08-22,https://reliefweb.int/disaster/fl-2016-000137-arg,ReliefWeb
+38869,Saint Vincent and the Grenadines: Floods - Nov 2016,past,FL-2016-000130-VCT,Flood,2016-11-29,2016-11-29,2017-02-22,https://reliefweb.int/disaster/fl-2016-000130-vct,ReliefWeb
+38326,Hurricane Otto - Nov 2016,past,TC-2016-000119-PAN,Tropical Cyclone,2016-11-21,2016-11-21,2017-02-23,https://reliefweb.int/disaster/tc-2016-000119-pan,ReliefWeb
+38444,DR Congo: Floods - Nov 2016,past,FL-2016-000124-COD,Flood,2016-11-09,2016-11-09,2017-02-24,https://reliefweb.int/disaster/fl-2016-000124-cod,ReliefWeb
+38384,Serbia: Floods - Nov 2016,past,FL-2016-000122-SRB,Flood,2016-11-07,2016-11-07,2017-02-15,https://reliefweb.int/disaster/fl-2016-000122-srb,ReliefWeb
+38271,Albania: Floods - Nov 2016,past,FL-2016-000117-ALB,Flood,2016-11-07,2016-11-07,2017-02-15,https://reliefweb.int/disaster/fl-2016-000117-alb,ReliefWeb
+38874,Chile: Wild Fires - Nov 2016,past,WF-2016-000138-CHL,Wild Fire,2016-11-03,2016-11-03,2019-03-22,https://reliefweb.int/disaster/wf-2016-000138-chl,ReliefWeb
+37871,Dominican Republic: Floods and Landslides - Nov 2016,past,FL-2016-000123-DOM,Flood,2016-11-01,2016-11-01,2018-04-12,https://reliefweb.int/disaster/fl-2016-000123-dom,ReliefWeb
+37816,Ghana: Cholera Outbreak - Oct 2016,past,EP-2016-000115-GHA,Epidemic,2016-10-26,2016-10-26,2017-02-01,https://reliefweb.int/disaster/ep-2016-000115-gha,ReliefWeb
+37941,Egypt: Floods - Oct 2016,past,FL-2016-000114-EGY,Flood,2016-10-26,2016-10-26,2017-02-06,https://reliefweb.int/disaster/fl-2016-000114-egy,ReliefWeb
+37466,Typhoon Haima - Oct 2016,past,TC-2016-000110-PHL,Tropical Cyclone,2016-10-14,2016-10-14,2018-04-12,https://reliefweb.int/disaster/tc-2016-000110-phl,ReliefWeb
+37386,Typhoon Sarika - Oct 2016,past,TC-2016-000108-PHL,Tropical Cyclone,2016-10-12,2016-10-12,2018-04-12,https://reliefweb.int/disaster/tc-2016-000108-phl,ReliefWeb
+37806,Pacific: Dengue Outbreak - Oct 2016,past,EP-2016-000112-SLB,Epidemic,2016-10-08,2016-10-08,2017-07-28,https://reliefweb.int/disaster/ep-2016-000112-slb,ReliefWeb
+37281,Yemen: Cholera Outbreak - Oct 2016,past,EP-2016-000107-YEM,Epidemic,2016-10-06,2016-10-06,2023-10-24,https://reliefweb.int/disaster/ep-2016-000107-yem,ReliefWeb
+37966,Nigeria: Measles Outbreak - Oct 2016,past,EP-2016-000126-NGA,Epidemic,2016-10-04,2016-10-04,2022-12-21,https://reliefweb.int/disaster/ep-2016-000126-nga,ReliefWeb
+37141,Hurricane Matthew - Sep 2016,past,TC-2016-000106-HTI,Tropical Cyclone,2016-09-30,2016-09-30,2019-03-07,https://reliefweb.int/disaster/tc-2016-000106-hti,ReliefWeb
+37051,Niger: Rift Valley Fever Outbreak - Sep 2016,past,EP-2016-000105-NER,Epidemic,2016-09-27,2016-09-27,2016-11-29,https://reliefweb.int/disaster/ep-2016-000105-ner,ReliefWeb
+37491,Sri Lanka: Drought - 2016-2017,past,DR-2016-000139-LKA,Drought,2016-09-26,2016-09-26,2018-01-11,https://reliefweb.int/disaster/dr-2016-000139-lka,ReliefWeb
+36741,Benin: Cholera Outbreak - Sep 2016,past,EP-2016-000099-BEN,Epidemic,2016-09-12,2016-09-12,2016-11-29,https://reliefweb.int/disaster/ep-2016-000099-ben,ReliefWeb
+36681,Tanzania: Earthquake - Sept 2016,past,EQ-2016-000098-TZA,Earthquake,2016-09-10,2016-09-10,2018-05-22,https://reliefweb.int/disaster/eq-2016-000098-tza,ReliefWeb
+36951,Senegal: Floods - Sep 2016,past,FL-2016-000102-SEN,Flood,2016-09-05,2016-09-05,2016-11-29,https://reliefweb.int/disaster/fl-2016-000102-sen,ReliefWeb
+39014,Chad: Hepatitis E Outbreak - Sep 2016,past,EP-2016-000140-TCD,Epidemic,2016-09-01,2016-09-01,2018-04-12,https://reliefweb.int/disaster/ep-2016-000140-tcd,ReliefWeb
+36506,DPR Korea: Floods - Aug 2016,past,FL-2016-000097-PRK,Flood,2016-08-29,2016-08-29,2017-02-24,https://reliefweb.int/disaster/fl-2016-000097-prk,ReliefWeb
+36376,Nigeria: Polio Outbreak - Aug 2016,past,EP-2016-000101-NGA,Epidemic,2016-08-18,2016-08-18,2020-11-03,https://reliefweb.int/disaster/ep-2016-000101-nga,ReliefWeb
+35946,Peru: Earthquake - Aug 2016,past,EQ-2016-000083-PER,Earthquake,2016-08-14,2016-08-14,2018-04-12,https://reliefweb.int/disaster/eq-2016-000083,ReliefWeb
+36206,Lao PDR: Floods - Aug 2016,past,FF-2016-000093-LAO,Flood,2016-08-11,2016-08-11,2016-09-19,https://reliefweb.int/disaster/ff-2016-000093-lao,ReliefWeb
+35876,Central African Republic: Cholera Outbreak - Aug 2016,past,EP-2016-000082-CAF,Epidemic,2016-08-10,2016-08-10,2017-04-04,https://reliefweb.int/disaster/ep-2016-000082-caf,ReliefWeb
+35951,Philippines: Floods and Landslides - Aug 2016,past,FL-2016-000084-PHL,Flood,2016-08-08,2016-08-08,2018-04-12,https://reliefweb.int/disaster/fl-2016-000084-phl,ReliefWeb
+35786,FYR Macedonia: Flash Floods - Aug 2016,past,FF-2016-000079-MKD,Flash Flood,2016-08-06,2016-08-06,2016-10-07,https://reliefweb.int/disaster/ff-2016-000079-mkd,ReliefWeb
+36926,Viet Nam: Floods and Landslides - Aug 2016,past,TC-2016-000111-VNM,Flood,2016-08-05,2016-08-05,2017-06-28,https://reliefweb.int/disaster/tc-2016-000111-vnm,ReliefWeb
+35606,Hurricane Earl - Aug 2016,past,TC-2016-000078-BLZ,Tropical Cyclone,2016-08-01,2016-08-01,2016-12-16,https://reliefweb.int/disaster/tc-2016-000078-blz,ReliefWeb
